@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastSync": "2026-12-08T17:29:38.324Z"
+    "lastSync": "2026-12-09T19:46:26.379Z"
   },
   "objects": [
     {
@@ -22142,7 +22142,7 @@
       "credit_eligible": "No especificado",
       "custom1": "0.00",
       "custom_tags": [],
-      "deleted_at": "2026-12-03T19:58:45",
+      "deleted_at": "2026-12-09T14:08:13",
       "depth_measure": "0.00",
       "description": "                ALQUILER - DEPARTAMENTO DE 2 AMBIENTES CON DOBLE BALCÓN Y PARRILLA\n\nExcelente departamento de 2 ambientes al contrafrente, ubicado en un importante edificio de San Martín.\nLa propiedad cuenta con un amplio y luminoso living comedor con salida a balcón corrido con parrilla. Cocina integrada, equipada con muebles bajo mesada y alacenas, y espacio destinado para lavarropas.Dispone de un cómodo dormitorio con placard de frente integral y salida a un segundo balcón privado. Además, cuenta con baño completo con ducha.\n\nUbicación: Mitre 3565, entre Cerrito y Salguero, San Martín.\nExcelente ubicación, a pocos metros de la plaza y cercano a comercios, medios de transporte y principales puntos de interés de la zona.\n\n\n\nRequisitos Alquiler :\n*- Contrato por dos años*- Ajuste Trimestral por IPC *- Mascotas: Pequeña*- Garantía : Fianza         \n\n\r\n\r\n            ",
       "development": null,
@@ -22255,9 +22255,19 @@
       "photos": [
         {
           "description": null,
-          "image": "https://static.tokkobroker.com/pictures/93998472726241845249112986835938939547876442328035830794917677966084818277554.jpg",
+          "image": "https://static.tokkobroker.com/pictures/4206134_80504852749309105216978701199846104314395791010034309299000967641155463423629.jpg",
           "is_blueprint": false,
           "is_front_cover": true,
+          "order": 1,
+          "original": "https://static.tokkobroker.com/original_pictures/4206134_8050485274930910521697870119984610431439579101003430929900096764115546.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/4206134_80504852749309105216978701199846104314395791010034309299000967641155463423629_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/4206134_80504852749309105216978701199846104314395791010034309299000967641155463423629_thu.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/93998472726241845249112986835938939547876442328035830794917677966084818277554.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
           "order": 0,
           "original": "https://static.tokkobroker.com/original_pictures/93998472726241845249112986835938939547876442328035830794917677966084818277554.jpg",
           "social_media_url": "https://static.tokkobroker.com/sm_pics/82628423_og.jpg",
@@ -22637,7 +22647,7 @@
       "web_price": true,
       "zip_code": null,
       "zonification": "",
-      "_last_changed": "2026-12-04T06:39:06.862Z",
+      "_last_changed": "2026-12-09T19:46:26.379Z",
       "enhanced_description": "<h3>Descripción de la Propiedad</h3>\n<p>Excelente departamento de 2 ambientes al contrafrente, ubicado en un importante edificio de San Martín.</p>\n\n<h3>Ambientes</h3>\n<ul>\n<li>Amplio y luminoso living comedor con salida a balcón corrido con parrilla</li>\n<li>Cocina integrada equipada con muebles bajo mesada y alacenas</li>\n<li>Espacio destinado para lavarropas</li>\n<li>Cómodo dormitorio con placard de frente integral y salida a segundo balcón privado</li>\n<li>Baño completo con ducha</li>\n</ul>\n\n<h3>Ubicación</h3>\n<p>Mitre 3565, entre Cerrito y Salguero, San Martín.</p>\n<p>Excelente ubicación, a pocos metros de la plaza y cercano a comercios, medios de transporte y principales puntos de interés de la zona.</p>\n\n<h3>Requisitos de Alquiler</h3>\n<ul>\n<li>Contrato por dos años</li>\n<li>Ajuste trimestral por IPC</li>\n<li>Mascotas: pequeña</li>\n<li>Garantía: fianza</li>\n</ul>"
     },
     {
@@ -49546,6 +49556,821 @@
       "zonification": "",
       "_last_changed": "2026-11-30T17:56:27.000Z",
       "enhanced_description": "<h3>Propiedad en Venta</h3>\n<p>Se ofrece en venta una casa ubicada en la calle Salguero 3181, San Andrés, partido de General San Martín.</p>\n\n<h3>Características de la vivienda</h3>\n<ul>\n<li>Amplio garage con cochera cubierta y descubierta</li>\n<li>Un dormitorio con placard empotrado</li>\n<li>Espacioso living con buena iluminación natural</li>\n<li>Cocina integrada al comedor diario, equipada con muebles bajos y alacenas</li>\n<li>Quincho con parrilla y lavadero</li>\n<li>Patio trasero con jardín</li>\n<li>Terraza</li>\n</ul>\n\n<h3>Estado de la propiedad</h3>\n<p>La casa se encuentra en muy buen estado de conservación, lista para ser habitada sin necesidad de refacciones inmediatas.</p>\n\n<h3>Potencial de ampliación</h3>\n<p>Debido a su distribución y espacio, la propiedad ofrece grandes posibilidades para futuras ampliaciones o modificaciones según las necesidades del comprador.</p>\n\n<h3>Ubicación</h3>\n<p>Situada en la zona Agustiniano, a pocas cuadras del Colegio Agustiniano y cercana a la plaza Alem, lo que proporciona un entorno tranquilo y familiar.</p>\n\n<h3>Precio</h3>\n<p>USD 150.000 libre de gastos</p>\n\n<p>Para más información coordinar una visita.</p>"
+    },
+    {
+      "address": "25 de mayo 2036 6° B - San Martin",
+      "address_complement": "",
+      "age": -1,
+      "apartment_door": "",
+      "appartments_per_floor": 0,
+      "bathroom_amount": 2,
+      "block_number": "",
+      "branch": {
+        "address": "Alte Brown 3295",
+        "alternative_phone": "77170405",
+        "alternative_phone_area": "11",
+        "alternative_phone_country_code": "+549",
+        "alternative_phone_extension": "",
+        "branch_type": "Internal",
+        "contact_time": "De Lun a Vie de 10 a 13  y de 14 a 18.30",
+        "created_date": "2018-11-23T15:14:30",
+        "deleted_at": null,
+        "display_name": "Dinal",
+        "email": "info@dinalpropiedades.com",
+        "geo_lat": "-34.554152901810376",
+        "geo_long": "-58.56033015478516",
+        "gm_location_type": "BY_HAND",
+        "id": 7883,
+        "is_default": false,
+        "logo": "https://static.tokkobroker.com/branch_logos/7883/px%20(1).jpg",
+        "name": "Villa Ballester",
+        "pdf_footer_text": "",
+        "phone": "77170405",
+        "phone_area": "011",
+        "phone_country_code": "",
+        "phone_extension": "",
+        "use_pdf_footer": false
+      },
+      "building": "",
+      "cleaning_tax": "0.00",
+      "common_area": "0.00",
+      "covered_parking_lot": 0,
+      "created_at": "2024-10-02T12:48:23",
+      "credit_eligible": "No especificado",
+      "custom1": "0.00",
+      "custom_tags": [],
+      "deleted_at": "2026-12-09T19:36:31",
+      "depth_measure": "0.00",
+      "description": "                                                        VENTA – DEPARTAMENTO 3 AMBIENTES CON BALCÓN Y PARRILLA | 25 DE MAYO 2036 – SAN MARTÍN\nExcelente oportunidad de inversión o vivienda.\nEdificio en construcción ubicado en calle 25 de Mayo 2036, en pleno corazón de San Martín, en una zona estratégica con excelente conectividad y cercanía a los principales puntos de interés de la ciudad.\nA solo:\n* 4 cuadras de la Estación San Martín del Ferrocarril Mitre.* 5 cuadras de Av. Presidente Perón.* 8 cuadras de Av. Balbín y Metrobus.* Fácil acceso a General Paz y principales vías de circulación.\nCercano al centro comercial, colegios, UNSAM, Tribunales de San Martín y una amplia variedad de servicios.\n\nUNIDAD DE 3 AMBIENTES AL FRENTE – 75 M²\nCaracterísticas:\n* 2 dormitorios con placard.* Dormitorio principal en suite.* Amplio living comedor integrado.* Cocina completamente equipada.* 2 baños modernos.* Balcón propio con parrilla.* Excelente distribución y aprovechamiento de los espacios.\n\nUna excelente propuesta para quienes buscan vivir en una ubicación privilegiada, con ambientes modernos, espacios al aire libre y excelente conectividad.\n¡Consultanos para conocer más detalles y coordinar una visita!\n        \n        \n        \n            \r\n\r\n            ",
+      "development": {
+        "address": "25 de mayo  2036",
+        "branch": {
+          "address": "Alte Brown 3295",
+          "alternative_phone": "77170405",
+          "alternative_phone_area": "11",
+          "alternative_phone_country_code": "+549",
+          "alternative_phone_extension": "",
+          "branch_type": "Internal",
+          "contact_time": "De Lun a Vie de 10 a 13  y de 14 a 18.30",
+          "created_date": "2018-11-23T15:14:30",
+          "deleted_at": null,
+          "display_name": "Dinal",
+          "email": "info@dinalpropiedades.com",
+          "geo_lat": "-34.554152901810376",
+          "geo_long": "-58.56033015478516",
+          "gm_location_type": "BY_HAND",
+          "id": 7883,
+          "is_default": false,
+          "logo": "https://static.tokkobroker.com/branch_logos/7883/px%20(1).jpg",
+          "name": "Villa Ballester",
+          "pdf_footer_text": "",
+          "phone": "77170405",
+          "phone_area": "011",
+          "phone_country_code": "",
+          "phone_extension": "",
+          "use_pdf_footer": false
+        },
+        "construction_date": "2027-07-01",
+        "construction_status": 4,
+        "custom_tags": [],
+        "deleted_at": "2026-11-04T17:56:09",
+        "description": "25 DE MAYO 2036 – SAN MARTÍN\n\nEdificio en construcción, ubicado en el corazón de San Martín, en una zona estratégica y de fácil acceso.\n\n A 5 cuadras de Av. Perón\n A 8 cuadras de Av. Balbín y Metrobus\n Salida directa a General Paz y Av. 25 de Mayo\n A 4 cuadras de la Estación Mitre\n Cercano a Centro Comercial, Colegios, UNSAM y Tribunales\n\nDepartamentos desde 48 m² hasta 97 m², diseñados para brindar comodidad, funcionalidad y calidad.\n\n Cocina amplia con muebles completos\n Living comedor luminoso\n Baños completos\n Terminaciones de categoría\n\n\n\n\nCALIDAD CONSTRUCTIVA Y TERMINACIONES\n\nLa propiedad se desarrolla con materiales de primera calidad, priorizando el confort, la durabilidad y la eficiencia.\n\nESTRUCTURA Y AISLACIÓN\n\n* Mampostería divisoria entre unidades en ladrillo cerámico hueco.\n* Muros exteriores con aislación térmica equivalente a doble muro.\n* Fachadas con terminación en revoque pintado y revestimiento acrílico de primera calidad.\n\nABERTURAS Y TERMINACIONES\n\n* Aberturas de aluminio con doble vidriado hermético (DVH).\n* Pisos de porcelanato rectificado o de calidad equivalente.\n* Dormitorios con frente de placard.\n* Cielorrasos de yeso armado o aplicado.\n* Paredes interiores con terminación en yeso.\n* Puertas interiores tipo placa de MDF.\n\nCOCINA\n\n* Muebles de cocina en melamina de primera calidad, con cantos de PVC y herrajes de cierre suave.\n* Mesada de granito.\n* Bacha de acero inoxidable y grifería monocomando.\n* Cocina eléctrica.\n\nBAÑOS\n\n* Baños completos con revestimiento de piso a techo.\n* Vanitory, espejo, griferías y accesorios.\n\nINSTALACIONES Y CONFORT\n\n* Instalaciones de agua fría y caliente mediante sistema de termofusión.\n* Termotanque eléctrico para agua caliente.\n* Preinstalación para aire acondicionado en estar y dormitorio.\n* Canalizaciones previstas para TV por cable.\n* Portero eléctrico.\n\nIMPORTANTE\nEn caso de contar con suministro de gas natural, los artefactos eléctricos podrán reemplazarse por sus equivalentes a gas, según las condiciones técnicas del proyecto.\n\n\n Consultanos y conocé más sobre este proyecto",
+        "display_on_web": true,
+        "excel_extra_headers": "[]",
+        "fake_address": "",
+        "files": [],
+        "financing_details": "",
+        "geo_lat": "-34.5743996",
+        "geo_long": "-58.5343414",
+        "id": 62322,
+        "is_starred_on_web": false,
+        "links": [],
+        "location": {
+          "divisions": [],
+          "full_location": "Argentina | G.B.A. Zona Norte | General San Martin | General San Martin | B.San Martin",
+          "id": 25015,
+          "name": "B.San Martin",
+          "parent_division": "/api/v1/location/25014/",
+          "short_location": "General San Martin | General San Martin | B.San Martin",
+          "state": null,
+          "type": "Barrio",
+          "weight": 244,
+          "zip_code": null
+        },
+        "name": "25 de Mayo 2036 - San Martin ",
+        "photos": [
+          {
+            "description": null,
+            "image": "https://static.tokkobroker.com/dev_pictures/62322_15090269368252696789696719808827363834728659242180121373874875304806753959956.jpg",
+            "is_blueprint": false,
+            "is_front_cover": true,
+            "order": 0,
+            "original": "https://static.tokkobroker.com/dev_original_pictures/62322_15090269368252696789696719808827363834728659242180121373874875304806.jpg",
+            "social_media_url": "https://static.tokkobroker.com/sm_pics/62322_15090269368252696789696719808827363834728659242180121373874875304806753959956_og.jpg",
+            "thumb": "https://static.tokkobroker.com/dev_thumbs/62322_15090269368252696789696719808827363834728659242180121373874875304806753959956_t.jpg"
+          },
+          {
+            "description": null,
+            "image": "https://static.tokkobroker.com/dev_pictures/62322_78962042185429987683663875352439913100107267859817120532369397971402853437152.jpg",
+            "is_blueprint": false,
+            "is_front_cover": false,
+            "order": 1,
+            "original": "https://static.tokkobroker.com/dev_original_pictures/62322_78962042185429987683663875352439913100107267859817120532369397971402.jpg",
+            "social_media_url": "https://static.tokkobroker.com/sm_pics/62322_78962042185429987683663875352439913100107267859817120532369397971402853437152_og.jpg",
+            "thumb": "https://static.tokkobroker.com/dev_thumbs/62322_78962042185429987683663875352439913100107267859817120532369397971402853437152_t.jpg"
+          },
+          {
+            "description": null,
+            "image": "https://static.tokkobroker.com/dev_pictures/62322_36034624868236692467579724992548771261914084800315401349743929776958098787700.jpg",
+            "is_blueprint": false,
+            "is_front_cover": false,
+            "order": 2,
+            "original": "https://static.tokkobroker.com/dev_original_pictures/62322_36034624868236692467579724992548771261914084800315401349743929776958.jpg",
+            "social_media_url": "https://static.tokkobroker.com/sm_pics/62322_36034624868236692467579724992548771261914084800315401349743929776958098787700_og.jpg",
+            "thumb": "https://static.tokkobroker.com/dev_thumbs/62322_36034624868236692467579724992548771261914084800315401349743929776958098787700_t.jpg"
+          },
+          {
+            "description": null,
+            "image": "https://static.tokkobroker.com/dev_pictures/62322_10704240699642198401553232630988095593303043606768172651463963704673002149027.jpg",
+            "is_blueprint": false,
+            "is_front_cover": false,
+            "order": 3,
+            "original": "https://static.tokkobroker.com/dev_original_pictures/62322_10704240699642198401553232630988095593303043606768172651463963704673.jpg",
+            "social_media_url": "https://static.tokkobroker.com/sm_pics/62322_107042406996421984015532326309880955933030436067681726514639637046730021490275_og.jpg",
+            "thumb": "https://static.tokkobroker.com/dev_thumbs/62322_107042406996421984015532326309880955933030436067681726514639637046730021490275_.jpg"
+          },
+          {
+            "description": null,
+            "image": "https://static.tokkobroker.com/dev_pictures/62322_10673770397157600869307725904817105368434622869090025332192374681104508708147.jpg",
+            "is_blueprint": false,
+            "is_front_cover": false,
+            "order": 4,
+            "original": "https://static.tokkobroker.com/dev_original_pictures/62322_10673770397157600869307725904817105368434622869090025332192374681104.jpg",
+            "social_media_url": "https://static.tokkobroker.com/sm_pics/62322_106737703971576008693077259048171053684346228690900253321923746811045087081470_og.jpg",
+            "thumb": "https://static.tokkobroker.com/dev_thumbs/62322_106737703971576008693077259048171053684346228690900253321923746811045087081470_.jpg"
+          },
+          {
+            "description": null,
+            "image": "https://static.tokkobroker.com/dev_pictures/62322_72958939773433800781689683467259036332888384506645391409111737466866715738261.jpg",
+            "is_blueprint": false,
+            "is_front_cover": false,
+            "order": 5,
+            "original": "https://static.tokkobroker.com/dev_original_pictures/62322_72958939773433800781689683467259036332888384506645391409111737466866.jpg",
+            "social_media_url": "https://static.tokkobroker.com/sm_pics/62322_72958939773433800781689683467259036332888384506645391409111737466866715738261_og.jpg",
+            "thumb": "https://static.tokkobroker.com/dev_thumbs/62322_72958939773433800781689683467259036332888384506645391409111737466866715738261_t.jpg"
+          },
+          {
+            "description": null,
+            "image": "https://static.tokkobroker.com/dev_pictures/62322_59410887468830782635788154229473708766533516591922195968243574733805292179521.jpg",
+            "is_blueprint": false,
+            "is_front_cover": false,
+            "order": 6,
+            "original": "https://static.tokkobroker.com/dev_original_pictures/62322_59410887468830782635788154229473708766533516591922195968243574733805.jpg",
+            "social_media_url": "https://static.tokkobroker.com/sm_pics/62322_59410887468830782635788154229473708766533516591922195968243574733805292179521_og.jpg",
+            "thumb": "https://static.tokkobroker.com/dev_thumbs/62322_59410887468830782635788154229473708766533516591922195968243574733805292179521_t.jpg"
+          },
+          {
+            "description": null,
+            "image": "https://static.tokkobroker.com/dev_pictures/62322_16840195882180396007625129157389998785037981724995620810064442861720103208079.jpg",
+            "is_blueprint": false,
+            "is_front_cover": false,
+            "order": 7,
+            "original": "https://static.tokkobroker.com/dev_original_pictures/62322_16840195882180396007625129157389998785037981724995620810064442861720.jpg",
+            "social_media_url": "https://static.tokkobroker.com/sm_pics/62322_16840195882180396007625129157389998785037981724995620810064442861720103208079_og.jpg",
+            "thumb": "https://static.tokkobroker.com/dev_thumbs/62322_16840195882180396007625129157389998785037981724995620810064442861720103208079_t.jpg"
+          },
+          {
+            "description": null,
+            "image": "https://static.tokkobroker.com/dev_pictures/62322_11569707213400053548886284285358884590613195376278196695851632791717199317431.jpg",
+            "is_blueprint": false,
+            "is_front_cover": false,
+            "order": 8,
+            "original": "https://static.tokkobroker.com/dev_original_pictures/62322_11569707213400053548886284285358884590613195376278196695851632791717.jpg",
+            "social_media_url": "https://static.tokkobroker.com/sm_pics/62322_115697072134000535488862842853588845906131953762781966958516327917171993174315_og.jpg",
+            "thumb": "https://static.tokkobroker.com/dev_thumbs/62322_115697072134000535488862842853588845906131953762781966958516327917171993174315_.jpg"
+          },
+          {
+            "description": null,
+            "image": "https://static.tokkobroker.com/dev_pictures/62322_66691254940147227115325239790463056566432111047377804291319946107123282622203.jpg",
+            "is_blueprint": false,
+            "is_front_cover": false,
+            "order": 9,
+            "original": "https://static.tokkobroker.com/dev_original_pictures/62322_66691254940147227115325239790463056566432111047377804291319946107123.jpg",
+            "social_media_url": "https://static.tokkobroker.com/sm_pics/62322_66691254940147227115325239790463056566432111047377804291319946107123282622203_og.jpg",
+            "thumb": "https://static.tokkobroker.com/dev_thumbs/62322_66691254940147227115325239790463056566432111047377804291319946107123282622203_t.jpg"
+          },
+          {
+            "description": null,
+            "image": "https://static.tokkobroker.com/dev_pictures/62322_11106120037474477679051879919864834070208430384006436060467556940120282720813.jpg",
+            "is_blueprint": false,
+            "is_front_cover": false,
+            "order": 10,
+            "original": "https://static.tokkobroker.com/dev_original_pictures/62322_11106120037474477679051879919864834070208430384006436060467556940120.jpg",
+            "social_media_url": "https://static.tokkobroker.com/sm_pics/62322_11106120037474477679051879919864834070208430384006436060467556940120282720813_og.jpg",
+            "thumb": "https://static.tokkobroker.com/dev_thumbs/62322_11106120037474477679051879919864834070208430384006436060467556940120282720813_t.jpg"
+          },
+          {
+            "description": null,
+            "image": "https://static.tokkobroker.com/dev_pictures/62322_12828631964459820991636100131099063070670971772582360761345323123889146932709.jpg",
+            "is_blueprint": false,
+            "is_front_cover": false,
+            "order": 11,
+            "original": "https://static.tokkobroker.com/dev_original_pictures/62322_12828631964459820991636100131099063070670971772582360761345323123889.jpg",
+            "social_media_url": "https://static.tokkobroker.com/sm_pics/62322_12828631964459820991636100131099063070670971772582360761345323123889146932709_og.jpg",
+            "thumb": "https://static.tokkobroker.com/dev_thumbs/62322_12828631964459820991636100131099063070670971772582360761345323123889146932709_t.jpg"
+          },
+          {
+            "description": null,
+            "image": "https://static.tokkobroker.com/dev_pictures/62322_19813604212653902188665351889318887502072431738318490330442889304125549485406.jpg",
+            "is_blueprint": false,
+            "is_front_cover": false,
+            "order": 12,
+            "original": "https://static.tokkobroker.com/dev_original_pictures/62322_19813604212653902188665351889318887502072431738318490330442889304125.jpg",
+            "social_media_url": "https://static.tokkobroker.com/sm_pics/62322_19813604212653902188665351889318887502072431738318490330442889304125549485406_og.jpg",
+            "thumb": "https://static.tokkobroker.com/dev_thumbs/62322_19813604212653902188665351889318887502072431738318490330442889304125549485406_t.jpg"
+          },
+          {
+            "description": null,
+            "image": "https://static.tokkobroker.com/dev_pictures/62322_19167293923104465853878708289209916619259822436770132014514339461847750760352.jpg",
+            "is_blueprint": false,
+            "is_front_cover": false,
+            "order": 13,
+            "original": "https://static.tokkobroker.com/dev_original_pictures/62322_19167293923104465853878708289209916619259822436770132014514339461847.jpg",
+            "social_media_url": "https://static.tokkobroker.com/sm_pics/62322_19167293923104465853878708289209916619259822436770132014514339461847750760352_og.jpg",
+            "thumb": "https://static.tokkobroker.com/dev_thumbs/62322_19167293923104465853878708289209916619259822436770132014514339461847750760352_t.jpg"
+          },
+          {
+            "description": null,
+            "image": "https://static.tokkobroker.com/dev_pictures/62322_55227898556348006374375181125280213568990052371040871797621135038395695016988.jpg",
+            "is_blueprint": false,
+            "is_front_cover": false,
+            "order": 14,
+            "original": "https://static.tokkobroker.com/dev_original_pictures/62322_55227898556348006374375181125280213568990052371040871797621135038395.jpg",
+            "social_media_url": "https://static.tokkobroker.com/sm_pics/62322_55227898556348006374375181125280213568990052371040871797621135038395695016988_og.jpg",
+            "thumb": "https://static.tokkobroker.com/dev_thumbs/62322_55227898556348006374375181125280213568990052371040871797621135038395695016988_t.jpg"
+          }
+        ],
+        "publication_title": "Edificio en San Martin ",
+        "reference_code": "DBU62322",
+        "resource_uri": "/api/v1/development/62322/",
+        "tags": [
+          {
+            "id": 1,
+            "name": "Agua Corriente",
+            "type": 1
+          },
+          {
+            "id": 2,
+            "name": "Cloaca",
+            "type": 1
+          },
+          {
+            "id": 5,
+            "name": "Electricidad",
+            "type": 1
+          },
+          {
+            "id": 6,
+            "name": "Pavimento",
+            "type": 1
+          },
+          {
+            "id": 35,
+            "name": "Parrilla",
+            "type": 3
+          },
+          {
+            "id": 931,
+            "name": "Potencial alto para alquilar",
+            "type": 9
+          },
+          {
+            "id": 1529,
+            "name": "Venta Directa",
+            "type": 9
+          },
+          {
+            "id": 1839,
+            "name": "Financiado",
+            "type": 9
+          }
+        ],
+        "type": {
+          "code": "BU",
+          "id": 2,
+          "name": "Edificio"
+        },
+        "users_in_charge": {
+          "cellphone": "5491124012673",
+          "email": "belenvitale89@gmail.com",
+          "id": 114098,
+          "name": "Belen Vitale",
+          "phone": "",
+          "picture": "https://static.tokkobroker.com/static/img/user.png",
+          "position": ""
+        },
+        "videos": [],
+        "web_url": "https://grupodinal.com/project/25-de-mayo-2036/"
+      },
+      "development_excel_extra_data": "[]",
+      "dining_room": 0,
+      "disposition": "Frente",
+      "down_payment": "0.00",
+      "expenses": 0,
+      "extra_attributes": [],
+      "fake_address": "25 de mayo 2036 6° B - San Martin",
+      "files": [],
+      "fire_insurance_cost": "0.00",
+      "floor": "",
+      "floors_amount": 10,
+      "front_measure": "0.00",
+      "geo_lat": "-34.5757521",
+      "geo_long": "-58.5370965",
+      "gm_location_type": "APPROXIMATE",
+      "guests_amount": 0,
+      "has_temporary_rent": false,
+      "id": 6458675,
+      "internal_data": {
+        "commission": "",
+        "cotization_users": [
+          {
+            "cellphone": "",
+            "email": "sabrina@dinalpropiedades.com",
+            "id": 69093,
+            "name": "Sabrina Campagna",
+            "phone": "1140225101",
+            "picture": "https://static.tokkobroker.com/static/img/user_disabled.png",
+            "position": ""
+          }
+        ],
+        "internal_comments": "ES DE PINTOS.- ESTA A LA VENTA EL 2°B Y 3°B ",
+        "key_location": "Unknown",
+        "legally_checked": 3,
+        "legally_checked_text": "",
+        "maintenance_user": "",
+        "network_information": "",
+        "producer_comision": "0.00",
+        "property_owners": [
+          {
+            "birthdate": null,
+            "cellphone": "1127221280",
+            "created_at": "2024-12-26T15:38:49",
+            "document_number": "",
+            "email": "matiaspintos@grupodinal.com",
+            "id": 49030861,
+            "name": "Pintos Matias",
+            "other_email": "",
+            "other_phone": "",
+            "phone": "",
+            "updated_at": "2026-04-15T20:56:20",
+            "work_email": "matiaspintos@grupodinal.com"
+          }
+        ],
+        "transaction_requirements": ""
+      },
+      "iptu": 0,
+      "iptu_type": "No informado",
+      "is_denounced": false,
+      "is_starred_on_web": false,
+      "lead_receiver_user": {
+        "cellphone": "",
+        "email": "sabrina@dinalpropiedades.com",
+        "id": 69093,
+        "name": "Sabrina Campagna",
+        "phone": "1140225101",
+        "picture": "https://static.tokkobroker.com/static/img/user_disabled.png",
+        "position": ""
+      },
+      "legally_checked": "Desconocido",
+      "links": [],
+      "livable_area": "0.00",
+      "living_amount": 0,
+      "location": {
+        "divisions": [
+          {
+            "id": 25014,
+            "name": "San Martin",
+            "resource_uri": "/api/v1/location/25014/"
+          },
+          {
+            "id": 25030,
+            "name": "Jose León Suarez",
+            "resource_uri": "/api/v1/location/25030/"
+          },
+          {
+            "id": 25033,
+            "name": "San Andrés",
+            "resource_uri": "/api/v1/location/25033/"
+          },
+          {
+            "id": 25034,
+            "name": "Villa Ballester",
+            "resource_uri": "/api/v1/location/25034/"
+          },
+          {
+            "id": 25038,
+            "name": "Villa Lynch",
+            "resource_uri": "/api/v1/location/25038/"
+          },
+          {
+            "id": 51870,
+            "name": "Ciudad Jardín El Libertador",
+            "resource_uri": "/api/v1/location/51870/"
+          },
+          {
+            "id": 51871,
+            "name": "Villa Ayacucho",
+            "resource_uri": "/api/v1/location/51871/"
+          },
+          {
+            "id": 51872,
+            "name": "Villa Bernardo Monteagudo",
+            "resource_uri": "/api/v1/location/51872/"
+          },
+          {
+            "id": 51873,
+            "name": "Villa Chacabuco",
+            "resource_uri": "/api/v1/location/51873/"
+          },
+          {
+            "id": 51874,
+            "name": "Villa Coronel José M. Zapiola",
+            "resource_uri": "/api/v1/location/51874/"
+          },
+          {
+            "id": 51875,
+            "name": "Villa General Antonio J. de Sucre",
+            "resource_uri": "/api/v1/location/51875/"
+          },
+          {
+            "id": 51876,
+            "name": "Villa General Eugenio Necochea",
+            "resource_uri": "/api/v1/location/51876/"
+          },
+          {
+            "id": 51877,
+            "name": "Villa General José Tomás Guido",
+            "resource_uri": "/api/v1/location/51877/"
+          },
+          {
+            "id": 51878,
+            "name": "Villa General Juan G. Las Heras",
+            "resource_uri": "/api/v1/location/51878/"
+          },
+          {
+            "id": 51879,
+            "name": "Villa Godoy Cruz",
+            "resource_uri": "/api/v1/location/51879/"
+          },
+          {
+            "id": 51880,
+            "name": "Villa Granaderos de San Martín",
+            "resource_uri": "/api/v1/location/51880/"
+          },
+          {
+            "id": 51881,
+            "name": "Villa Gregoria Matorras",
+            "resource_uri": "/api/v1/location/51881/"
+          },
+          {
+            "id": 51882,
+            "name": "Villa Juan Martín de Pueyrredón",
+            "resource_uri": "/api/v1/location/51882/"
+          },
+          {
+            "id": 51883,
+            "name": "Villa Marqués Alejandro María de Aguado",
+            "resource_uri": "/api/v1/location/51883/"
+          },
+          {
+            "id": 51884,
+            "name": "Villa María Irene de los Remedios de Escalada",
+            "resource_uri": "/api/v1/location/51884/"
+          },
+          {
+            "id": 51885,
+            "name": "Villa Parque Presidente Figueroa Alcorta",
+            "resource_uri": "/api/v1/location/51885/"
+          },
+          {
+            "id": 51886,
+            "name": "Villa Parque San Lorenzo",
+            "resource_uri": "/api/v1/location/51886/"
+          },
+          {
+            "id": 51887,
+            "name": "Villa Yapeyú",
+            "resource_uri": "/api/v1/location/51887/"
+          },
+          {
+            "id": 254227,
+            "name": "Loma Hermosa",
+            "resource_uri": "/api/v1/location/254227/"
+          },
+          {
+            "id": 254580,
+            "name": "Villa Bonich",
+            "resource_uri": "/api/v1/location/254580/"
+          }
+        ],
+        "full_location": "Argentina | G.B.A. Zona Norte | General San Martin ",
+        "id": 25013,
+        "name": "General San Martin",
+        "parent_division": null,
+        "short_location": "Argentina | G.B.A. Zona Norte | General San Martin ",
+        "state": "/api/v1/state/147/",
+        "type": "Área",
+        "weight": 2250,
+        "zip_code": null
+      },
+      "location_level": null,
+      "lot_number": "",
+      "occupation": [],
+      "operations": [
+        {
+          "operation_id": 1,
+          "operation_type": "Venta",
+          "prices": [
+            {
+              "currency": "USD",
+              "is_promotional": false,
+              "period": 0,
+              "price": 123000
+            }
+          ]
+        }
+      ],
+      "orientation": "Oeste",
+      "parking_lot_amount": 0,
+      "parking_lot_condition": null,
+      "parking_lot_type": null,
+      "photos": [
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/6458675_71708776909562050648451241382920727022387540896095937736001294473787224779228.jpg",
+          "is_blueprint": false,
+          "is_front_cover": true,
+          "order": 0,
+          "original": "https://static.tokkobroker.com/original_pictures/6458675_7170877690956205064845124138292072702238754089609593773600129447378722.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/6458675_71708776909562050648451241382920727022387540896095937736001294473787224779228_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/6458675_71708776909562050648451241382920727022387540896095937736001294473787224779228_thu.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/6458675_77585288949093925064207167267452609301104978500281350894991208253327471347846.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 1,
+          "original": "https://static.tokkobroker.com/original_pictures/6458675_7758528894909392506420716726745260930110497850028135089499120825332747.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/6458675_77585288949093925064207167267452609301104978500281350894991208253327471347846_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/6458675_77585288949093925064207167267452609301104978500281350894991208253327471347846_thu.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/6458675_11210477522933249631139993498521728277291673172405032291213276585956189598164.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 2,
+          "original": "https://static.tokkobroker.com/original_pictures/6458675_1121047752293324963113999349852172827729167317240503229121327658595618.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/6458675_11210477522933249631139993498521728277291673172405032291213276585956189598164_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/6458675_11210477522933249631139993498521728277291673172405032291213276585956189598164_thu.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/6458675_36735767797468987610613821108003824312090649617501976145896657676889777342937.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 3,
+          "original": "https://static.tokkobroker.com/original_pictures/6458675_3673576779746898761061382110800382431209064961750197614589665767688977.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/6458675_36735767797468987610613821108003824312090649617501976145896657676889777342937_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/6458675_36735767797468987610613821108003824312090649617501976145896657676889777342937_thu.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/6458675_37317783652777574938336324643014913968163708007931297553400317104374167913323.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 4,
+          "original": "https://static.tokkobroker.com/original_pictures/6458675_3731778365277757493833632464301491396816370800793129755340031710437416.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/6458675_37317783652777574938336324643014913968163708007931297553400317104374167913323_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/6458675_37317783652777574938336324643014913968163708007931297553400317104374167913323_thu.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/6458675_75785572101782094629545289184444767698607731327277267808337856080694967638819.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 5,
+          "original": "https://static.tokkobroker.com/original_pictures/6458675_7578557210178209462954528918444476769860773132727726780833785608069496.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/6458675_75785572101782094629545289184444767698607731327277267808337856080694967638819_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/6458675_75785572101782094629545289184444767698607731327277267808337856080694967638819_thu.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/6458675_77331892494297807222605524442823459473951988390849865925973315982098068299798.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 6,
+          "original": "https://static.tokkobroker.com/original_pictures/6458675_7733189249429780722260552444282345947395198839084986592597331598209806.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/6458675_77331892494297807222605524442823459473951988390849865925973315982098068299798_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/6458675_77331892494297807222605524442823459473951988390849865925973315982098068299798_thu.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/6458675_68994913108898124581747648734544605941126752610330122748024121025574284109254.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 7,
+          "original": "https://static.tokkobroker.com/original_pictures/6458675_6899491310889812458174764873454460594112675261033012274802412102557428.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/6458675_68994913108898124581747648734544605941126752610330122748024121025574284109254_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/6458675_68994913108898124581747648734544605941126752610330122748024121025574284109254_thu.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/6458675_47299214847602624384383474504657622031335596515604763939329136394171419138788.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 8,
+          "original": "https://static.tokkobroker.com/original_pictures/6458675_4729921484760262438438347450465762203133559651560476393932913639417141.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/6458675_47299214847602624384383474504657622031335596515604763939329136394171419138788_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/6458675_47299214847602624384383474504657622031335596515604763939329136394171419138788_thu.jpg"
+        }
+      ],
+      "portal_footer": "",
+      "price_m2_currency": null,
+      "private_area": "0.00",
+      "producer": {
+        "cellphone": "",
+        "email": "sabrina@dinalpropiedades.com",
+        "id": 69093,
+        "name": "Sabrina Campagna",
+        "phone": "1140225101",
+        "picture": "https://static.tokkobroker.com/static/img/user_disabled.png",
+        "position": ""
+      },
+      "property_condition": "---",
+      "public_url": "https://ficha.info/p/eBgmldr8znzg3a",
+      "publication_title": "Departamento en venta de 3 ambientes en San Martín",
+      "quality_level": null,
+      "real_address": "25 de mayo 2036 6° B - San Martin",
+      "reference_code": "DAP6458675",
+      "rent_price_m2": null,
+      "rich_description": "                                                        <div>VENTA – DEPARTAMENTO 3 AMBIENTES CON BALCÓN Y PARRILLA | 25 DE MAYO 2036 – SAN MARTÍN<div><br></div><div><span style=\"font-weight: bold;\">Excelente oportunidad de inversión o vivienda.</span></div><div><br></div><div>Edificio en construcción ubicado en calle 25 de Mayo 2036, en pleno corazón de San Martín, en una zona estratégica con excelente conectividad y cercanía a los principales puntos de interés de la ciudad.</div><div><br></div><div>A solo:</div><div><br></div><div>* 4 cuadras de la Estación San Martín del Ferrocarril Mitre.</div><div>* 5 cuadras de Av. Presidente Perón.</div><div>* 8 cuadras de Av. Balbín y Metrobus.</div><div>* Fácil acceso a General Paz y principales vías de circulación.</div><div><br></div><div>Cercano al centro comercial, colegios, UNSAM, Tribunales de San Martín y una amplia variedad de servicios.</div><div><br></div><div><br></div><div><span style=\"font-weight: bold;\">UNIDAD DE 3 AMBIENTES AL FRENTE – 75 M²</span></div><div><span style=\"font-weight: bold;\"><br></span></div><div><span style=\"text-decoration-line: underline;\">Características:</span></div><div><br></div><div>* 2 dormitorios con placard.</div><div>* Dormitorio principal en suite.</div><div>* Amplio living comedor integrado.</div><div>* Cocina completamente equipada.</div><div>* 2 baños modernos.</div><div>* Balcón propio con parrilla.</div><div>* Excelente distribución y aprovechamiento de los espacios.</div><div><br></div><div><br></div><div>Una excelente propuesta para quienes buscan vivir en una ubicación privilegiada, con ambientes modernos, espacios al aire libre y excelente conectividad.</div><div><br></div><div>¡Consultanos para conocer más detalles y coordinar una visita!</div><div><br></div></div>        <br>        <br>        <br>            \r\n\r\n            ",
+      "roofed_surface": "67.00",
+      "room_amount": 3,
+      "sale_price_m2": 1835.82,
+      "semiroofed_surface": "8.00",
+      "seo_description": "",
+      "seo_keywords": "",
+      "situation": "---",
+      "status": 2,
+      "suite_amount": 2,
+      "suites_with_closets": 0,
+      "surface": "0.00",
+      "surface_measurement": "M2",
+      "tags": [
+        {
+          "id": 1,
+          "name": "Agua Corriente",
+          "type": 1
+        },
+        {
+          "id": 2,
+          "name": "Cloaca",
+          "type": 1
+        },
+        {
+          "id": 3,
+          "name": "Gas Natural",
+          "type": 1
+        },
+        {
+          "id": 5,
+          "name": "Electricidad",
+          "type": 1
+        },
+        {
+          "id": 6,
+          "name": "Pavimento",
+          "type": 1
+        },
+        {
+          "id": 10,
+          "name": "Balcón",
+          "type": 2
+        },
+        {
+          "id": 12,
+          "name": "Cocina",
+          "type": 2
+        },
+        {
+          "id": 14,
+          "name": "Comedor diario",
+          "type": 2
+        },
+        {
+          "id": 18,
+          "name": "Hall",
+          "type": 2
+        },
+        {
+          "id": 22,
+          "name": "Living comedor",
+          "type": 2
+        },
+        {
+          "id": 25,
+          "name": "Terraza",
+          "type": 2
+        },
+        {
+          "id": 35,
+          "name": "Parrilla",
+          "type": 3
+        },
+        {
+          "id": 40,
+          "name": "Solarium",
+          "type": 3
+        },
+        {
+          "id": 41,
+          "name": "SUM",
+          "type": 3
+        },
+        {
+          "id": 46,
+          "name": "Apto mascotas",
+          "type": 3
+        },
+        {
+          "id": 203,
+          "name": "Preinstalación de aire acondicionado",
+          "type": 3
+        },
+        {
+          "id": 1390,
+          "name": "Luminoso",
+          "type": 3
+        },
+        {
+          "id": 1443,
+          "name": "Agua Potable",
+          "type": 1
+        },
+        {
+          "id": 1517,
+          "name": "Deck",
+          "type": 3
+        },
+        {
+          "id": 1526,
+          "name": "Seguridad portería",
+          "type": 3
+        },
+        {
+          "id": 1547,
+          "name": "Ascensor",
+          "type": 3
+        },
+        {
+          "id": 1573,
+          "name": "Alumbrado público",
+          "type": 1
+        }
+      ],
+      "toilet_amount": 0,
+      "total_area": "0.00",
+      "total_suites": 1,
+      "total_surface": "75.00",
+      "transaction_requirements": "",
+      "tv_rooms": 0,
+      "type": {
+        "code": "AP",
+        "id": 2,
+        "name": "Departamento"
+      },
+      "uncovered_parking_lot": 0,
+      "unroofed_surface": "0.00",
+      "videos": [
+        {
+          "description": "",
+          "id": 1159913,
+          "order": 1,
+          "player_url": "https://www.youtube.com/embed/ue-DM8gy_-g",
+          "provider": "youtube",
+          "provider_id": 2,
+          "title": "Avances de obra Septiembre 2024",
+          "url": "https://www.youtube.com/watch?v=ue-DM8gy_-g",
+          "video_id": "ue-DM8gy_-g"
+        }
+      ],
+      "web_price": true,
+      "zip_code": null,
+      "zonification": "",
+      "_last_changed": "2024-10-02T12:48:23",
+      "enhanced_description": "<h3>Ubicación</h3>\n<p>Edificio en construcción ubicado en calle 25 de Mayo 2036, en pleno corazón de San Martín, en una zona estratégica con excelente conectividad y cercanía a los principales puntos de interés de la ciudad.</p>\n<p>A solo:</p>\n<ul>\n<li>4 cuadras de la Estación San Martín del Ferrocarril Mitre</li>\n<li>5 cuadras de Av. Presidente Perón</li>\n<li>8 cuadras de Av. Balbín y Metrobus</li>\n<li>Fácil acceso a General Paz y principales vías de circulación</li>\n</ul>\n<p>Cercano al centro comercial, colegios, UNSAM, Tribunales de San Martín y una amplia variedad de servicios.</p>\n\n<h3>Departamento 3 Ambientes</h3>\n<p>Unidad al frente de 75 m²</p>\n<ul>\n<li>2 dormitorios con placard</li>\n<li>Dormitorio principal en suite</li>\n<li>Amplio living comedor integrado</li>\n<li>Cocina completamente equipada</li>\n<li>2 baños modernos</li>\n<li>Balcón propio con parrilla</li>\n<li>Excelente distribución y aprovechamiento de los espacios</li>\n</ul>\n\n<h3>Acerca de la Propiedad</h3>\n<p>Una excelente propuesta para quienes buscan vivir en una ubicación privilegiada, con ambientes modernos, espacios al aire libre y excelente conectividad. Excelente oportunidad de inversión o vivienda.</p>"
     },
     {
       "address": "ALQUILER Lincoln al 3967 1° B - San Martin",
