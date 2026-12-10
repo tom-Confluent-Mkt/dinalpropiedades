@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastSync": "2026-12-09T19:46:26.379Z"
+    "lastSync": "2026-12-10T21:42:31.458Z"
   },
   "objects": [
     {
@@ -3779,7 +3779,7 @@
       "credit_eligible": "No especificado",
       "custom1": "0.00",
       "custom_tags": [],
-      "deleted_at": "2026-12-03T17:44:05",
+      "deleted_at": "2026-12-10T19:54:29",
       "depth_measure": "0.00",
       "description": "                ALQUILER DEPARTAMENTO DE 2 AMBIENTES EN PLENO CENTRO DE SAN MARTÍN – 45 M² TOTALES\nExcelente ubicación, a solo 2 cuadras de la estación de San Martín, a metros de la peatonal y del centro comercial. Próximo a la UNSAM y a los Tribunales de San Martín.\nLa propiedad cuenta con un amplio y luminoso living comedor con salida al balcón . Cocina integrada, equipada con muebles bajo mesada y alacenas. Baño completo y un amplio dormitorio con placard y pisos flotantes.\n\nCONDICIONES DE ALQUILER:\n* Contrato por 2 años.* Actualización trimestral por IPC.* Garantía propietaria o seguro de fianza.* Mascotas: consultar.\n\r\n\r\n            ",
       "development": null,
@@ -3808,24 +3808,24 @@
         "key_location": "In our posession",
         "key_reference_code": "san martin",
         "legally_checked": 3,
-        "legally_checked_text": "",
+        "legally_checked_text": "Es de Susana Albiero ",
         "maintenance_user": "",
         "network_information": "",
         "producer_comision": "0.00",
         "property_owners": [
           {
             "birthdate": null,
-            "cellphone": "15 2452 4209",
-            "created_at": "2019-05-08T13:15:57",
+            "cellphone": "5491158707661",
+            "created_at": "2026-12-10T19:54:27",
             "document_number": "",
-            "email": "cristianjlozano@gmail.com",
-            "id": 11238664,
-            "name": "Cristian Javier Lozano",
+            "email": "",
+            "id": 82523424,
+            "name": "Susana Albiero",
             "other_email": "",
             "other_phone": "",
             "phone": "",
-            "updated_at": "2019-05-08T18:11:49",
-            "work_email": "cristianjlozano@gmail.com"
+            "updated_at": "2026-12-10T19:54:27",
+            "work_email": ""
           }
         ],
         "transaction_requirements": ""
@@ -3835,13 +3835,13 @@
       "is_denounced": false,
       "is_starred_on_web": false,
       "lead_receiver_user": {
-        "cellphone": "1135204481",
-        "email": "Nicolas@dinalpropiedades.com",
-        "id": 12881,
-        "name": "Nicolás Vedovaldi",
-        "phone": "47545733",
-        "picture": "https://static.tokkobroker.com/static/img/user_disabled.png",
-        "position": ""
+        "cellphone": "1549801590",
+        "email": "romina@lenerconstructora.com",
+        "id": 12887,
+        "name": "Jorge",
+        "phone": "",
+        "picture": "https://static.tokkobroker.com/static/img/user.png",
+        "position": "Marketing"
       },
       "legally_checked": "Desconocido",
       "links": [],
@@ -4006,16 +4006,16 @@
       "price_m2_currency": null,
       "private_area": "0.00",
       "producer": {
-        "cellphone": "1135204481",
-        "email": "Nicolas@dinalpropiedades.com",
-        "id": 12881,
-        "name": "Nicolás Vedovaldi",
-        "phone": "47545733",
-        "picture": "https://static.tokkobroker.com/static/img/user_disabled.png",
-        "position": ""
+        "cellphone": "1549801590",
+        "email": "romina@lenerconstructora.com",
+        "id": 12887,
+        "name": "Jorge",
+        "phone": "",
+        "picture": "https://static.tokkobroker.com/static/img/user.png",
+        "position": "Marketing"
       },
       "property_condition": "Muy bueno",
-      "public_url": "https://ficha.info/p/eitbMddvVehZ5a",
+      "public_url": "https://ficha.info/p/eitbMddv1ehZ2a",
       "publication_title": "Dpto 2 ambientes en Alquiler",
       "quality_level": null,
       "real_address": "ALQUILER - Saavedra 2054 6°B - San Martin",
@@ -4088,7 +4088,7 @@
       "web_price": true,
       "zip_code": null,
       "zonification": "",
-      "_last_changed": "2026-12-04T06:39:06.862Z",
+      "_last_changed": "2026-12-10T21:42:31.458Z",
       "enhanced_description": "<h3>Descripción de la Propiedad</h3>\n<p>Alquiler de departamento de 2 ambientes en pleno centro de San Martín. Superficie total de 45 m².</p>\n\n<h3>Características Principales</h3>\n<ul>\n<li>Amplio y luminoso living comedor con salida al balcón</li>\n<li>Cocina integrada equipada con muebles bajo mesada y alacenas</li>\n<li>Baño completo</li>\n<li>Amplio dormitorio con placard y pisos flotantes</li>\n</ul>\n\n<h3>Ubicación</h3>\n<p>Excelente ubicación a solo 2 cuadras de la estación de San Martín, a metros de la peatonal y del centro comercial. Próximo a la UNSAM y a los Tribunales de San Martín.</p>\n\n<h3>Condiciones de Alquiler</h3>\n<ul>\n<li>Contrato por 2 años</li>\n<li>Actualización trimestral por IPC</li>\n<li>Garantía propietaria o seguro de fianza</li>\n<li>Mascotas: consultar</li>\n</ul>"
     },
     {
@@ -49599,7 +49599,7 @@
       "credit_eligible": "No especificado",
       "custom1": "0.00",
       "custom_tags": [],
-      "deleted_at": "2026-12-09T19:36:31",
+      "deleted_at": "2026-12-09T19:56:20",
       "depth_measure": "0.00",
       "description": "                                                        VENTA – DEPARTAMENTO 3 AMBIENTES CON BALCÓN Y PARRILLA | 25 DE MAYO 2036 – SAN MARTÍN\nExcelente oportunidad de inversión o vivienda.\nEdificio en construcción ubicado en calle 25 de Mayo 2036, en pleno corazón de San Martín, en una zona estratégica con excelente conectividad y cercanía a los principales puntos de interés de la ciudad.\nA solo:\n* 4 cuadras de la Estación San Martín del Ferrocarril Mitre.* 5 cuadras de Av. Presidente Perón.* 8 cuadras de Av. Balbín y Metrobus.* Fácil acceso a General Paz y principales vías de circulación.\nCercano al centro comercial, colegios, UNSAM, Tribunales de San Martín y una amplia variedad de servicios.\n\nUNIDAD DE 3 AMBIENTES AL FRENTE – 75 M²\nCaracterísticas:\n* 2 dormitorios con placard.* Dormitorio principal en suite.* Amplio living comedor integrado.* Cocina completamente equipada.* 2 baños modernos.* Balcón propio con parrilla.* Excelente distribución y aprovechamiento de los espacios.\n\nUna excelente propuesta para quienes buscan vivir en una ubicación privilegiada, con ambientes modernos, espacios al aire libre y excelente conectividad.\n¡Consultanos para conocer más detalles y coordinar una visita!\n        \n        \n        \n            \r\n\r\n            ",
       "development": {
@@ -49931,7 +49931,7 @@
       "iptu": 0,
       "iptu_type": "No informado",
       "is_denounced": false,
-      "is_starred_on_web": false,
+      "is_starred_on_web": true,
       "lead_receiver_user": {
         "cellphone": "",
         "email": "sabrina@dinalpropiedades.com",
@@ -50369,7 +50369,7 @@
       "web_price": true,
       "zip_code": null,
       "zonification": "",
-      "_last_changed": "2024-10-02T12:48:23",
+      "_last_changed": "2026-12-10T21:42:31.458Z",
       "enhanced_description": "<h3>Ubicación</h3>\n<p>Edificio en construcción ubicado en calle 25 de Mayo 2036, en pleno corazón de San Martín, en una zona estratégica con excelente conectividad y cercanía a los principales puntos de interés de la ciudad.</p>\n<p>A solo:</p>\n<ul>\n<li>4 cuadras de la Estación San Martín del Ferrocarril Mitre</li>\n<li>5 cuadras de Av. Presidente Perón</li>\n<li>8 cuadras de Av. Balbín y Metrobus</li>\n<li>Fácil acceso a General Paz y principales vías de circulación</li>\n</ul>\n<p>Cercano al centro comercial, colegios, UNSAM, Tribunales de San Martín y una amplia variedad de servicios.</p>\n\n<h3>Departamento 3 Ambientes</h3>\n<p>Unidad al frente de 75 m²</p>\n<ul>\n<li>2 dormitorios con placard</li>\n<li>Dormitorio principal en suite</li>\n<li>Amplio living comedor integrado</li>\n<li>Cocina completamente equipada</li>\n<li>2 baños modernos</li>\n<li>Balcón propio con parrilla</li>\n<li>Excelente distribución y aprovechamiento de los espacios</li>\n</ul>\n\n<h3>Acerca de la Propiedad</h3>\n<p>Una excelente propuesta para quienes buscan vivir en una ubicación privilegiada, con ambientes modernos, espacios al aire libre y excelente conectividad. Excelente oportunidad de inversión o vivienda.</p>"
     },
     {
@@ -50414,9 +50414,9 @@
       "credit_eligible": "No especificado",
       "custom1": "0.00",
       "custom_tags": [],
-      "deleted_at": "2026-09-25T20:14:32",
+      "deleted_at": "2026-12-09T19:49:50",
       "depth_measure": "0.00",
-      "description": "                                                                                                                                                                                        Edificio ubicado sobre calle Lincoln 3967,  en el corazón de San Martín, a 2 cuadras de Perdriel, a 4 cuadras del centro comercial, a 2 cuadras de Av. Balbín (ex R8), salida directa a General Paz. Cercanía con la estación del Tren Mitre. Zona de Colegios, UNSAM y Tribunales de San Martín\n\n\nCaracterísticas Principales:\n\n\nUbicación: 1° Piso, disposición al frente\n\nAmbientes: 1 habitación y 1 baño completo\n\nCocina-Living-Comedor: Integrado, con muebles de excelente calidad en alto y bajo mesada\n\n\nVentajas Adicionales:\n\n\nEspacios Modernos y Funcionales: Diseñados para maximizar el confort y la practicidad\n\nExcelente Ubicación: Cercano a transporte público, centros comerciales, colegios y otros puntos de interés\n\nLuminosidad y Amplitud: Grandes ventanales que permiten una excelente entrada de luz natural\n\nCondiciones alquiler :\nContrato: 2 años\nAjuste: Trimestral por IPC \nMascotas: No se aceptan\nGarantía: Propietaria o Fianza\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n        \n        \n        \n        \n        \n        \n            \n            \n            \n\n            \n\n            \n\n            \r\n\r\n            ",
+      "description": "                                                                                                                                                                                                        Edificio ubicado sobre calle Lincoln 3967,  en el corazón de San Martín, a 2 cuadras de Perdriel, a 4 cuadras del centro comercial, a 2 cuadras de Av. Balbín (ex R8), salida directa a General Paz. Cercanía con la estación del Tren Mitre. Zona de Colegios, UNSAM y Tribunales de San Martín\n\n\nCaracterísticas Principales:\n\n\nUbicación: 1° Piso, disposición al frente\n\nAmbientes: 1 habitación y 1 baño completo\n\nCocina-Living-Comedor: Integrado, con muebles de excelente calidad en alto y bajo mesada\n\n\nVentajas Adicionales:\n\n\nEspacios Modernos y Funcionales: Diseñados para maximizar el confort y la practicidad\n\nExcelente Ubicación: Cercano a transporte público, centros comerciales, colegios y otros puntos de interés\n\nLuminosidad y Amplitud: Grandes ventanales que permiten una excelente entrada de luz natural\n\nCondiciones alquiler :\nContrato: 2 años\nAjuste: Trimestral por IPC \nMascotas: No se aceptan\nGarantía: Propietaria o Fianza\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n        \n        \n        \n        \n        \n        \n            \n            \n            \n\n            \n\n            \n\n            \n\n            \r\n\r\n            ",
       "development": null,
       "development_excel_extra_data": "[]",
       "dining_room": 0,
@@ -50931,7 +50931,7 @@
       "real_address": "ALQUILER Lincoln 3967  1° B - San Martin",
       "reference_code": "DAP6458708",
       "rent_price_m2": 18518.52,
-      "rich_description": "                                                                                                                                                                                        <p>Edificio ubicado sobre calle Lincoln 3967,&nbsp; en el corazón de San Martín, a 2 cuadras de Perdriel, a 4 cuadras del centro comercial, a 2 cuadras de Av. Balbín (ex R8), salida directa a General Paz. Cercanía con la estación del Tren Mitre. Zona de Colegios, UNSAM y Tribunales de San Martín</p><p><br></p><p><span style=\"font-weight: bold; text-decoration-line: underline;\">Características Principales:</span></p><p><br></p><p>Ubicación: 1° Piso, disposición al frente<br></p><p>Ambientes: 1 habitación y 1 baño completo<br></p><p>Cocina-Living-Comedor: Integrado, con muebles de excelente calidad en alto y bajo mesada</p><p><br></p><p><span style=\"font-weight: bold; text-decoration-line: underline;\">Ventajas Adicionales:</span></p><p><br></p><p>Espacios Modernos y Funcionales: Diseñados para maximizar el confort y la practicidad<br></p><p>Excelente Ubicación: Cercano a transporte público, centros comerciales, colegios y otros puntos de interés<br></p><p>Luminosidad y Amplitud: Grandes ventanales que permiten una excelente entrada de luz natural</p><div><br></div><p><span style=\"font-weight: bold; text-decoration-line: underline;\">Condiciones alquiler :</span></p><p>Contrato: 2 años</p><p>Ajuste: Trimestral por IPC&nbsp;</p><p>Mascotas: No se aceptan</p><p>Garantía: Propietaria o Fianza</p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><br>        <br>        <br>        <br>        <br>        <br>        <br>            <br>            <br>            <br><br>            <br><br>            <br><br>            \r\n\r\n            ",
+      "rich_description": "                                                                                                                                                                                                        <p>Edificio ubicado sobre calle Lincoln 3967,&nbsp; en el corazón de San Martín, a 2 cuadras de Perdriel, a 4 cuadras del centro comercial, a 2 cuadras de Av. Balbín (ex R8), salida directa a General Paz. Cercanía con la estación del Tren Mitre. Zona de Colegios, UNSAM y Tribunales de San Martín</p><p><br></p><p><span style=\"font-weight: bold; text-decoration-line: underline;\">Características Principales:</span></p><p><br></p><p>Ubicación: 1° Piso, disposición al frente<br></p><p>Ambientes: 1 habitación y 1 baño completo<br></p><p>Cocina-Living-Comedor: Integrado, con muebles de excelente calidad en alto y bajo mesada</p><p><br></p><p><span style=\"font-weight: bold; text-decoration-line: underline;\">Ventajas Adicionales:</span></p><p><br></p><p>Espacios Modernos y Funcionales: Diseñados para maximizar el confort y la practicidad<br></p><p>Excelente Ubicación: Cercano a transporte público, centros comerciales, colegios y otros puntos de interés<br></p><p>Luminosidad y Amplitud: Grandes ventanales que permiten una excelente entrada de luz natural</p><div><br></div><p><span style=\"font-weight: bold; text-decoration-line: underline;\">Condiciones alquiler :</span></p><p>Contrato: 2 años</p><p>Ajuste: Trimestral por IPC&nbsp;</p><p><span style=\"font-weight: bold;\">Mascotas: No se aceptan</span></p><p>Garantía: Propietaria o Fianza</p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><br>        <br>        <br>        <br>        <br>        <br>        <br>            <br>            <br>            <br><br>            <br><br>            <br><br>            <br><br>            \r\n\r\n            ",
       "roofed_surface": "40.50",
       "room_amount": 2,
       "sale_price_m2": null,
@@ -51050,7 +51050,7 @@
       "web_price": true,
       "zip_code": null,
       "zonification": "",
-      "_last_changed": "2026-11-30T17:56:27.000Z",
+      "_last_changed": "2026-12-10T21:42:31.458Z",
       "enhanced_description": "<h3>Ubicación</h3>\n<p>Edificio ubicado sobre calle Lincoln 3967, en el corazón de San Martín, a 2 cuadras de Perdriel, a 4 cuadras del centro comercial, a 2 cuadras de Av. Balbín (ex R8), salida directa a General Paz. Cercanía con la estación del Tren Mitre. Zona de Colegios, UNSAM y Tribunales de San Martín.</p>\n\n<h3>Características Principales</h3>\n<ul>\n<li>Ubicación: 1° Piso, disposición al frente</li>\n<li>Ambientes: 1 habitación y 1 baño completo</li>\n<li>Cocina-Living-Comedor: Integrado, con muebles de excelente calidad en alto y bajo mesada</li>\n</ul>\n\n<h3>Ventajas Adicionales</h3>\n<ul>\n<li>Espacios modernos y funcionales diseñados para maximizar el confort y la practicidad</li>\n<li>Excelente ubicación cercano a transporte público, centros comerciales, colegios y otros puntos de interés</li>\n<li>Luminosidad y amplitud con grandes ventanales que permiten una excelente entrada de luz natural</li>\n</ul>\n\n<h3>Condiciones de Alquiler</h3>\n<ul>\n<li>Contrato: 2 años</li>\n<li>Ajuste: Trimestral por IPC</li>\n<li>Mascotas: No se aceptan</li>\n<li>Garantía: Propietaria o Fianza</li>\n</ul>"
     },
     {
@@ -67429,7 +67429,7 @@
       "credit_eligible": "No especificado",
       "custom1": "0.00",
       "custom_tags": [],
-      "deleted_at": "2026-09-03T20:32:10",
+      "deleted_at": "2026-12-09T20:57:18",
       "depth_measure": "0.00",
       "description": "                                                    Oportunidad! Moderno Departamento de 2 Ambientes con Balcón y Parrilla – \n\n\n¡Descubrí tu próximo hogar!\nEste luminoso y moderno departamento de 2 ambientes ubicado en el 5° piso... ofrece el equilibrio ideal entre confort, diseño y funcionalidad, en una ubicación privilegiada.\n\n\nCaracterísticas Principales:\n •\tSuperficie total: 56,3 m²\n •\tDormitorio: 1 amplio dormitorio con placard.\n •\tCocina: Totalmente equipada .-\n •\tLiving-Comedor:  Espacioso y con excelente entrada de luz natural.\n •\tBalcón:  con parrilla\n •\tBaño: Moderno, completo y funcional.\n\n\n¡No dejes pasar esta oportunidad!\nContáctanos para más información .-\n\n\n\n\n\n\n        \n        \n        \r\n            ",
       "development": {
@@ -67932,63 +67932,123 @@
       "photos": [
         {
           "description": null,
-          "image": "https://static.tokkobroker.com/pictures/6918798_23711011289913749738460432060674426184177565884014412031640629902306632969140.jpg",
+          "image": "https://static.tokkobroker.com/pictures/6918798_104282732717240797118785225023153262019477583384130811815492846264813370502766.jpg",
           "is_blueprint": false,
           "is_front_cover": true,
-          "order": 1,
-          "original": "https://static.tokkobroker.com/original_pictures/6918798_23711011289913749738460432060674426184177565884014412031640629902306632969140.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/98271638_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/6918798_23711011289913749738460432060674426184177565884014412031640629902306632969140_thumb.jpg"
+          "order": 4,
+          "original": "https://static.tokkobroker.com/original_pictures/6918798_1042827327172407971187852250231532620194775833841308118154928462648133.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/6918798_104282732717240797118785225023153262019477583384130811815492846264813370502766_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/6918798_104282732717240797118785225023153262019477583384130811815492846264813370502766_th.jpg"
         },
         {
           "description": null,
-          "image": "https://static.tokkobroker.com/pictures/6918798_70696564197766970198208932916911489082037353533893893322078137901182731025559.jpg",
+          "image": "https://static.tokkobroker.com/pictures/6918798_46517104459541648155757767356940203214035040268714285823104475112137694372117.jpg",
           "is_blueprint": false,
           "is_front_cover": false,
           "order": 0,
-          "original": "https://static.tokkobroker.com/original_pictures/6918798_70696564197766970198208932916911489082037353533893893322078137901182731025559.jpg",
-          "social_media_url": null,
-          "thumb": "https://static.tokkobroker.com/thumbs/6918798_70696564197766970198208932916911489082037353533893893322078137901182731025559_thumb.jpg"
+          "original": "https://static.tokkobroker.com/original_pictures/6918798_4651710445954164815575776735694020321403504026871428582310447511213769.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/6918798_46517104459541648155757767356940203214035040268714285823104475112137694372117_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/6918798_46517104459541648155757767356940203214035040268714285823104475112137694372117_thu.jpg"
         },
         {
           "description": null,
-          "image": "https://static.tokkobroker.com/pictures/6918798_22598753531405551035421394164552695181229304476203823302680906505675555291157.jpg",
+          "image": "https://static.tokkobroker.com/pictures/6918798_28338389565426579610721596609238581854421925280357565134813928474587778201990.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 1,
+          "original": "https://static.tokkobroker.com/original_pictures/6918798_2833838956542657961072159660923858185442192528035756513481392847458777.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/6918798_28338389565426579610721596609238581854421925280357565134813928474587778201990_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/6918798_28338389565426579610721596609238581854421925280357565134813928474587778201990_thu.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/6918798_5282786794412865863670074523891305665184168071393354413747068381773113995047.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 2,
+          "original": "https://static.tokkobroker.com/original_pictures/6918798_5282786794412865863670074523891305665184168071393354413747068381773113.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/6918798_5282786794412865863670074523891305665184168071393354413747068381773113995047_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/6918798_5282786794412865863670074523891305665184168071393354413747068381773113995047_thum.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/6918798_87717407359537631863950568908637434421031005681445416598440069794369829769089.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 3,
+          "original": "https://static.tokkobroker.com/original_pictures/6918798_8771740735953763186395056890863743442103100568144541659844006979436982.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/6918798_87717407359537631863950568908637434421031005681445416598440069794369829769089_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/6918798_87717407359537631863950568908637434421031005681445416598440069794369829769089_thu.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/6918798_71014014765524096744302494737903201102247028196280956449035956802651410201429.jpg",
           "is_blueprint": false,
           "is_front_cover": false,
           "order": 5,
-          "original": "https://static.tokkobroker.com/original_pictures/6918798_2259875353140555103542139416455269518122930447620382330268090650567555.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/6918798_22598753531405551035421394164552695181229304476203823302680906505675555291157_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/6918798_22598753531405551035421394164552695181229304476203823302680906505675555291157_thu.jpg"
+          "original": "https://static.tokkobroker.com/original_pictures/6918798_7101401476552409674430249473790320110224702819628095644903595680265141.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/6918798_71014014765524096744302494737903201102247028196280956449035956802651410201429_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/6918798_71014014765524096744302494737903201102247028196280956449035956802651410201429_thu.jpg"
         },
         {
           "description": null,
-          "image": "https://static.tokkobroker.com/pictures/6918798_52449933532821894593999415023381090352035830934954029251605218442601211673705.jpg",
+          "image": "https://static.tokkobroker.com/pictures/6918798_44636299914548919459122038085225913120943364228515052644723841637638416111624.jpg",
           "is_blueprint": false,
           "is_front_cover": false,
           "order": 6,
-          "original": "https://static.tokkobroker.com/original_pictures/6918798_5244993353282189459399941502338109035203583093495402925160521844260121.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/6918798_52449933532821894593999415023381090352035830934954029251605218442601211673705_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/6918798_52449933532821894593999415023381090352035830934954029251605218442601211673705_thu.jpg"
+          "original": "https://static.tokkobroker.com/original_pictures/6918798_4463629991454891945912203808522591312094336422851505264472384163763841.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/6918798_44636299914548919459122038085225913120943364228515052644723841637638416111624_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/6918798_44636299914548919459122038085225913120943364228515052644723841637638416111624_thu.jpg"
         },
         {
           "description": null,
-          "image": "https://static.tokkobroker.com/pictures/6918798_102520683672955289899493792077389161720324203499028141263800009520005334926698.jpg",
+          "image": "https://static.tokkobroker.com/pictures/6918798_41831483449275087757471996886384502738850974737125147797700226058640365637245.jpg",
           "is_blueprint": false,
           "is_front_cover": false,
           "order": 7,
-          "original": "https://static.tokkobroker.com/original_pictures/6918798_1025206836729552898994937920773891617203242034990281412638000095200053.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/6918798_102520683672955289899493792077389161720324203499028141263800009520005334926698_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/6918798_102520683672955289899493792077389161720324203499028141263800009520005334926698_th.jpg"
+          "original": "https://static.tokkobroker.com/original_pictures/6918798_4183148344927508775747199688638450273885097473712514779770022605864036.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/6918798_41831483449275087757471996886384502738850974737125147797700226058640365637245_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/6918798_41831483449275087757471996886384502738850974737125147797700226058640365637245_thu.jpg"
         },
         {
           "description": null,
-          "image": "https://static.tokkobroker.com/pictures/6918798_1036300191468920775826727465833530356349186960244495635554945670644320287611.jpg",
+          "image": "https://static.tokkobroker.com/pictures/6918798_67711419434217493688646506289720434447722189083212361018559573026266027138172.jpg",
           "is_blueprint": false,
           "is_front_cover": false,
-          "order": 7,
-          "original": "https://static.tokkobroker.com/original_pictures/6918798_1036300191468920775826727465833530356349186960244495635554945670644320.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/6918798_1036300191468920775826727465833530356349186960244495635554945670644320287611_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/6918798_1036300191468920775826727465833530356349186960244495635554945670644320287611_thum.jpg"
+          "order": 8,
+          "original": "https://static.tokkobroker.com/original_pictures/6918798_6771141943421749368864650628972043444772218908321236101855957302626602.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/6918798_67711419434217493688646506289720434447722189083212361018559573026266027138172_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/6918798_67711419434217493688646506289720434447722189083212361018559573026266027138172_thu.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/6918798_93872918222383524078088616119235268546890691295232533442100509799119774049980.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 9,
+          "original": "https://static.tokkobroker.com/original_pictures/6918798_9387291822238352407808861611923526854689069129523253344210050979911977.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/6918798_93872918222383524078088616119235268546890691295232533442100509799119774049980_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/6918798_93872918222383524078088616119235268546890691295232533442100509799119774049980_thu.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/6918798_64025738608384717894934865036565217715391189438546395772424642625084857312599.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 10,
+          "original": "https://static.tokkobroker.com/original_pictures/6918798_6402573860838471789493486503656521771539118943854639577242464262508485.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/6918798_64025738608384717894934865036565217715391189438546395772424642625084857312599_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/6918798_64025738608384717894934865036565217715391189438546395772424642625084857312599_thu.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/6918798_17710065457271014956449043999041102104773038691540517339971475439308945547399.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 11,
+          "original": "https://static.tokkobroker.com/original_pictures/6918798_1771006545727101495644904399904110210477303869154051733997147543930894.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/6918798_17710065457271014956449043999041102104773038691540517339971475439308945547399_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/6918798_17710065457271014956449043999041102104773038691540517339971475439308945547399_thu.jpg"
         }
       ],
       "portal_footer": "",
@@ -68082,7 +68142,7 @@
       "web_price": true,
       "zip_code": null,
       "zonification": "",
-      "_last_changed": "2026-11-30T17:56:27.000Z",
+      "_last_changed": "2026-12-10T21:42:31.458Z",
       "enhanced_description": "<h3>Oportunidad: Moderno Departamento de 2 Ambientes con Balcón y Parrilla</h3>\n\n<p>Descubrí tu próximo hogar. Este luminoso y moderno departamento de 2 ambientes ubicado en el 5° piso ofrece el equilibrio ideal entre confort, diseño y funcionalidad, en una ubicación privilegiada.</p>\n\n<h3>Características Principales</h3>\n\n<ul>\n<li>Superficie total: 56,3 m²</li>\n<li>Dormitorio: 1 amplio dormitorio con placard</li>\n<li>Cocina: Totalmente equipada</li>\n<li>Living-Comedor: Espacioso y con excelente entrada de luz natural</li>\n<li>Balcón: con parrilla</li>\n<li>Baño: Moderno, completo y funcional</li>\n</ul>\n\n<p>No dejes pasar esta oportunidad. Contáctanos para más información.</p>"
     },
     {
@@ -70684,7 +70744,7 @@
       "enhanced_description": "<h3>Monoambiente en Venta</h3>\n\n<p>Excelente oportunidad para quienes buscan su primera vivienda o desean invertir con renta asegurada. Ubicado en un 6° piso al contrafrente, este monoambiente se destaca por su luminosidad, tranquilidad y funcionalidad.</p>\n\n<h3>Detalles del inmueble</h3>\n\n<ul>\n<li>Ambiente amplio con distribución eficiente</li>\n<li>Cocina integrada, con mobiliario contemporáneo</li>\n<li>Baño completo, en excelente estado</li>\n<li>Gran ventanal con salida al balcón, que brinda luz natural durante todo el día</li>\n<li>Orientación contrafrente, ideal para quienes valoran el silencio y la privacidad</li>\n</ul>\n\n<h3>Amenities del edificio</h3>\n\n<ul>\n<li>Terraza verde con espacios de descanso</li>\n<li>Parrilla de uso común</li>\n</ul>\n\n<h3>Ubicación</h3>\n\n<p>Ubicación privilegiada sobre la calle Pueyrredón al 3400, San Martín, con acceso inmediato a medios de transporte, centros comerciales, instituciones educativas y servicios esenciales.</p>\n\n<h3>Estado actual</h3>\n\n<p>Actualmente se encuentra alquilado.</p>"
     },
     {
-      "address": "Cochabamba  al 2100",
+      "address": "Cochabamba  2176 1°B",
       "address_complement": "",
       "age": -1,
       "apartment_door": "B",
@@ -70725,7 +70785,7 @@
       "credit_eligible": "No especificado",
       "custom1": "0.00",
       "custom_tags": [],
-      "deleted_at": "2026-09-03T20:32:36",
+      "deleted_at": "2026-12-09T21:01:37",
       "depth_measure": "0.00",
       "description": "Oportunidad! Moderno Departamento de 2 Ambientes con Balcón y Parrilla .-\n            \r\n        \r\n\r\n\r\n¡Descubrí tu próximo hogar!\n\r\nEste luminoso y moderno departamento de 2 ambientes ofrece el equilibrio ideal entre confort, diseño y funcionalidad, en una ubicación privilegiada.\r\n\nCaracterísticas Principales:\n\r\n • Superficie total: 56,3 m²\r\n • Dormitorio: 1 amplio dormitorio con placard.\r\n • Cocina: Totalmente equipada .-\r\n • Living-Comedor:  Espacioso y con excelente entrada de luz natural.\r\n • Balcón:  con parrilla\r\n • Baño: Moderno, completo y funcional.\r\n\n¡No dejes pasar esta oportunidad!\r\nContáctanos para más información .-\r\n\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\n",
       "development": {
@@ -71009,7 +71069,7 @@
       "down_payment": "0.00",
       "expenses": 0,
       "extra_attributes": [],
-      "fake_address": "Cochabamba  al 2100",
+      "fake_address": "Cochabamba  2176 1°B",
       "files": [],
       "fire_insurance_cost": "0.00",
       "floor": "1",
@@ -71228,63 +71288,83 @@
       "photos": [
         {
           "description": null,
-          "image": "https://static.tokkobroker.com/pictures/6990045_10896486913172310788906422105586254632338892882785942823469363526264366799996.jpg",
+          "image": "https://static.tokkobroker.com/pictures/6990045_57126077550314561251139381568931736460175896774151401633294246490424336821244.jpg",
           "is_blueprint": false,
           "is_front_cover": true,
-          "order": 1,
-          "original": "https://static.tokkobroker.com/original_pictures/6990045_10896486913172310788906422105586254632338892882785942823469363526264366799996.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/99964590_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/6990045_10896486913172310788906422105586254632338892882785942823469363526264366799996_thumb.jpg"
+          "order": 4,
+          "original": "https://static.tokkobroker.com/original_pictures/6990045_5712607755031456125113938156893173646017589677415140163329424649042433.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/6990045_57126077550314561251139381568931736460175896774151401633294246490424336821244_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/6990045_57126077550314561251139381568931736460175896774151401633294246490424336821244_thu.jpg"
         },
         {
           "description": null,
-          "image": "https://static.tokkobroker.com/pictures/6990045_71475358045340696355974719301445967340058453126760316738249344340588956790324.jpg",
+          "image": "https://static.tokkobroker.com/pictures/6990045_24838777018105445223824396555252151547231955101247106278166669291754554263458.jpg",
           "is_blueprint": false,
           "is_front_cover": false,
           "order": 0,
-          "original": "https://static.tokkobroker.com/original_pictures/6990045_71475358045340696355974719301445967340058453126760316738249344340588956790324.jpg",
-          "social_media_url": null,
-          "thumb": "https://static.tokkobroker.com/thumbs/6990045_71475358045340696355974719301445967340058453126760316738249344340588956790324_thumb.jpg"
+          "original": "https://static.tokkobroker.com/original_pictures/6990045_2483877701810544522382439655525215154723195510124710627816666929175455.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/6990045_24838777018105445223824396555252151547231955101247106278166669291754554263458_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/6990045_24838777018105445223824396555252151547231955101247106278166669291754554263458_thu.jpg"
         },
         {
           "description": null,
-          "image": "https://static.tokkobroker.com/pictures/6990045_11635899410589503957168731171873405701353275986578791941564208049717132608211.jpg",
+          "image": "https://static.tokkobroker.com/pictures/6990045_50174351773375372853084341236629809955354442186039737789819863508161055473811.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 1,
+          "original": "https://static.tokkobroker.com/original_pictures/6990045_5017435177337537285308434123662980995535444218603973778981986350816105.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/6990045_50174351773375372853084341236629809955354442186039737789819863508161055473811_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/6990045_50174351773375372853084341236629809955354442186039737789819863508161055473811_thu.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/6990045_40520154650952949135661798208777172719080300819296973124649483216416447001404.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 2,
+          "original": "https://static.tokkobroker.com/original_pictures/6990045_4052015465095294913566179820877717271908030081929697312464948321641644.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/6990045_40520154650952949135661798208777172719080300819296973124649483216416447001404_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/6990045_40520154650952949135661798208777172719080300819296973124649483216416447001404_thu.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/6990045_12150606179818296637676412576059775320340010254905441376434610139601347089746.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 3,
+          "original": "https://static.tokkobroker.com/original_pictures/6990045_1215060617981829663767641257605977532034001025490544137643461013960134.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/6990045_12150606179818296637676412576059775320340010254905441376434610139601347089746_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/6990045_12150606179818296637676412576059775320340010254905441376434610139601347089746_thu.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/6990045_48758996146261942287599674382482932975585773208601792558895761776002401461827.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 5,
+          "original": "https://static.tokkobroker.com/original_pictures/6990045_4875899614626194228759967438248293297558577320860179255889576177600240.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/6990045_48758996146261942287599674382482932975585773208601792558895761776002401461827_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/6990045_48758996146261942287599674382482932975585773208601792558895761776002401461827_thu.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/6990045_75539938227972554605911977705179060924247420790501864387658902825223082366968.jpg",
           "is_blueprint": false,
           "is_front_cover": false,
           "order": 6,
-          "original": "https://static.tokkobroker.com/original_pictures/6990045_1163589941058950395716873117187340570135327598657879194156420804971713.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/6990045_11635899410589503957168731171873405701353275986578791941564208049717132608211_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/6990045_11635899410589503957168731171873405701353275986578791941564208049717132608211_thu.jpg"
+          "original": "https://static.tokkobroker.com/original_pictures/6990045_7553993822797255460591197770517906092424742079050186438765890282522308.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/6990045_75539938227972554605911977705179060924247420790501864387658902825223082366968_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/6990045_75539938227972554605911977705179060924247420790501864387658902825223082366968_thu.jpg"
         },
         {
           "description": null,
-          "image": "https://static.tokkobroker.com/pictures/6990045_6907813851042089441066190716285132422749986991967961515668990076359184816154.jpg",
+          "image": "https://static.tokkobroker.com/pictures/6990045_17784968191153361196260134138096156949551673056871283925873175828375719574577.jpg",
           "is_blueprint": false,
           "is_front_cover": false,
-          "order": 8,
-          "original": "https://static.tokkobroker.com/original_pictures/6990045_6907813851042089441066190716285132422749986991967961515668990076359184.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/6990045_6907813851042089441066190716285132422749986991967961515668990076359184816154_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/6990045_6907813851042089441066190716285132422749986991967961515668990076359184816154_thum.jpg"
-        },
-        {
-          "description": null,
-          "image": "https://static.tokkobroker.com/pictures/6990045_51610693970322622698194900957337346419481223691570711150527643242416265318904.jpg",
-          "is_blueprint": false,
-          "is_front_cover": false,
-          "order": 8,
-          "original": "https://static.tokkobroker.com/original_pictures/6990045_5161069397032262269819490095733734641948122369157071115052764324241626.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/6990045_51610693970322622698194900957337346419481223691570711150527643242416265318904_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/6990045_51610693970322622698194900957337346419481223691570711150527643242416265318904_thu.jpg"
-        },
-        {
-          "description": null,
-          "image": "https://static.tokkobroker.com/pictures/6990045_45595413483205170688795691833217609408975781172987874500947430383006199588899.jpg",
-          "is_blueprint": false,
-          "is_front_cover": false,
-          "order": 9,
-          "original": "https://static.tokkobroker.com/original_pictures/6990045_4559541348320517068879569183321760940897578117298787450094743038300619.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/6990045_45595413483205170688795691833217609408975781172987874500947430383006199588899_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/6990045_45595413483205170688795691833217609408975781172987874500947430383006199588899_thu.jpg"
+          "order": 7,
+          "original": "https://static.tokkobroker.com/original_pictures/6990045_1778496819115336119626013413809615694955167305687128392587317582837571.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/6990045_17784968191153361196260134138096156949551673056871283925873175828375719574577_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/6990045_17784968191153361196260134138096156949551673056871283925873175828375719574577_thu.jpg"
         }
       ],
       "portal_footer": "",
@@ -71378,7 +71458,7 @@
       "web_price": true,
       "zip_code": null,
       "zonification": "",
-      "_last_changed": "2026-11-30T17:56:27.000Z",
+      "_last_changed": "2026-12-10T21:42:31.458Z",
       "enhanced_description": "<h3>Oportunidad: Moderno Departamento de 2 Ambientes con Balcón y Parrilla</h3>\n\n<p>Descubrí tu próximo hogar. Este luminoso y moderno departamento de 2 ambientes ofrece el equilibrio ideal entre confort, diseño y funcionalidad, en una ubicación privilegiada.</p>\n\n<h3>Características Principales</h3>\n\n<ul>\n<li>Superficie total: 56,3 m²</li>\n<li>Dormitorio: 1 amplio dormitorio con placard</li>\n<li>Cocina: Totalmente equipada</li>\n<li>Living-Comedor: Espacioso y con excelente entrada de luz natural</li>\n<li>Balcón: Con parrilla</li>\n<li>Baño: Moderno, completo y funcional</li>\n</ul>\n\n<p>No dejes pasar esta oportunidad. Contáctanos para más información.</p>"
     },
     {
@@ -73289,7 +73369,7 @@
       "enhanced_description": "<h3>Cochera cubierta en San Martín</h3>\n\n<p><strong>Ubicación:</strong> Cochabamba N° 2150 entre Matheu (56) y Mitre (54)</p>\n\n<h3>Descripción</h3>\n<p>Cochera cubierta ubicada en excelente zona de San Martín. Fácil acceso y muy buena ubicación.</p>\n\n<h3>Valor</h3>\n<p>U$S 15.000</p>"
     },
     {
-      "address": "Cochabamba  al 2100 9°B",
+      "address": "Cochabamba  2176 9°B - San Martin",
       "address_complement": "",
       "age": -1,
       "apartment_door": "",
@@ -73330,9 +73410,9 @@
       "credit_eligible": "No especificado",
       "custom1": "0.00",
       "custom_tags": [],
-      "deleted_at": "2026-12-03T20:55:16",
+      "deleted_at": "2026-12-09T21:11:47",
       "depth_measure": "0.00",
-      "description": "                Oportunidad! Moderno Departamento de 2 Ambientes con Balcón y Parrilla –\n ¡Descubrí tu próximo hogar!\nEste luminoso y moderno departamento de 2 ambientes ofrece el equilibrio ideal entre confort, diseño y funcionalidad, en una ubicación privilegiada.\nCaracterísticas Principales:\n • Superficie total: 56,3 m² • Dormitorio: 1 amplio dormitorio con placard. • Cocina: Totalmente equipada .- • Living-Comedor:  Espacioso y con excelente entrada de luz natural. • Balcón:  con parrilla • Baño: Moderno, completo y funcional.\n¡No dejes pasar esta oportunidad!Contáctanos para más información .-\n\n\r\n            ",
+      "description": "                                Oportunidad! Moderno Departamento de 2 Ambientes con Balcón y Parrilla \n\nEste luminoso y moderno departamento de 2 ambientes ofrece el equilibrio ideal entre confort, diseño y funcionalidad, en una ubicación privilegiada.\n\nCaracterísticas Principales:\n\n • Superficie total: 56 m²\n • Dormitorio: 1 amplio dormitorio con placard.\n • Cocina: Totalmente equipada .-\n • Living-Comedor:  Espacioso y con excelente entrada de luz natural.\n • Balcón:  con parrilla\n • Baño: Moderno, completo y funcional.\n\n¡No dejes pasar esta oportunidad!\nContáctanos para más información .-\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n            \r\n\r\n            ",
       "development": {
         "address": "Cochabamba 2176",
         "branch": {
@@ -73614,7 +73694,7 @@
       "down_payment": "0.00",
       "expenses": 0,
       "extra_attributes": [],
-      "fake_address": "Cochabamba  al 2100 9°B",
+      "fake_address": "Cochabamba  2176 9°B - San Martin",
       "files": [],
       "fire_insurance_cost": "0.00",
       "floor": "",
@@ -73833,83 +73913,93 @@
       "photos": [
         {
           "description": null,
-          "image": "https://static.tokkobroker.com/pictures/7009393_2274322916437134852933950449864814586331332823297028472788392693580036130140.jpg",
+          "image": "https://static.tokkobroker.com/pictures/7009393_112095052195539958372211842927706851592113383145953295914045678898156398937258.jpg",
           "is_blueprint": false,
           "is_front_cover": true,
-          "order": 0,
-          "original": "https://static.tokkobroker.com/original_pictures/7009393_2274322916437134852933950449864814586331332823297028472788392693580036130140.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/100440325_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/7009393_2274322916437134852933950449864814586331332823297028472788392693580036130140_thumb.jpg"
+          "order": 7,
+          "original": "https://static.tokkobroker.com/original_pictures/7009393_1120950521955399583722118429277068515921133831459532959140456788981563.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/7009393_112095052195539958372211842927706851592113383145953295914045678898156398937258_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/7009393_112095052195539958372211842927706851592113383145953295914045678898156398937258_th.jpg"
         },
         {
           "description": null,
-          "image": "https://static.tokkobroker.com/pictures/7009393_106389198699197343623589295409295114062846539018841419183074797628769233571371.jpg",
+          "image": "https://static.tokkobroker.com/pictures/7009393_111050514745707284161379304360457024708433444423709909515089193697431816555250.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 0,
+          "original": "https://static.tokkobroker.com/original_pictures/7009393_1110505147457072841613793043604570247084334444237099095150891936974318.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/7009393_111050514745707284161379304360457024708433444423709909515089193697431816555250_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/7009393_111050514745707284161379304360457024708433444423709909515089193697431816555250_th.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/7009393_5255686018751963605626852227807510561941177323713987661746927949469579476014.jpg",
           "is_blueprint": false,
           "is_front_cover": false,
           "order": 1,
-          "original": "https://static.tokkobroker.com/original_pictures/7009393_106389198699197343623589295409295114062846539018841419183074797628769233571371.jpg",
-          "social_media_url": null,
-          "thumb": "https://static.tokkobroker.com/thumbs/7009393_106389198699197343623589295409295114062846539018841419183074797628769233571371_thumb.jpg"
+          "original": "https://static.tokkobroker.com/original_pictures/7009393_5255686018751963605626852227807510561941177323713987661746927949469579.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/7009393_5255686018751963605626852227807510561941177323713987661746927949469579476014_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/7009393_5255686018751963605626852227807510561941177323713987661746927949469579476014_thum.jpg"
         },
         {
           "description": null,
-          "image": "https://static.tokkobroker.com/pictures/7009393_95865978848365327818154189197163156849750054380051537807356644446016766420547.jpg",
+          "image": "https://static.tokkobroker.com/pictures/7009393_17946552212652140943400237490099505419296035887239785757279510929778940918515.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 2,
+          "original": "https://static.tokkobroker.com/original_pictures/7009393_1794655221265214094340023749009950541929603588723978575727951092977894.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/7009393_17946552212652140943400237490099505419296035887239785757279510929778940918515_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/7009393_17946552212652140943400237490099505419296035887239785757279510929778940918515_thu.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/7009393_9697065240808298351309953986397427320354311745509371300516412312696275535233.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 3,
+          "original": "https://static.tokkobroker.com/original_pictures/7009393_9697065240808298351309953986397427320354311745509371300516412312696275.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/7009393_9697065240808298351309953986397427320354311745509371300516412312696275535233_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/7009393_9697065240808298351309953986397427320354311745509371300516412312696275535233_thum.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/7009393_71716957797918872012329389006411523052333590379306357626300752788882316374270.jpg",
           "is_blueprint": false,
           "is_front_cover": false,
           "order": 4,
-          "original": "https://static.tokkobroker.com/original_pictures/7009393_95865978848365327818154189197163156849750054380051537807356644446016766420547.jpg",
-          "social_media_url": null,
-          "thumb": "https://static.tokkobroker.com/thumbs/7009393_95865978848365327818154189197163156849750054380051537807356644446016766420547_thumb.jpg"
+          "original": "https://static.tokkobroker.com/original_pictures/7009393_7171695779791887201232938900641152305233359037930635762630075278888231.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/7009393_71716957797918872012329389006411523052333590379306357626300752788882316374270_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/7009393_71716957797918872012329389006411523052333590379306357626300752788882316374270_thu.jpg"
         },
         {
           "description": null,
-          "image": "https://static.tokkobroker.com/pictures/7009393_52355801616124843233425528123151751974629143675022724039834411862598895390336.jpg",
+          "image": "https://static.tokkobroker.com/pictures/7009393_39907012589662926832583225619221893372910846483129260500866918596106843837455.jpg",
           "is_blueprint": false,
           "is_front_cover": false,
           "order": 5,
-          "original": "https://static.tokkobroker.com/original_pictures/7009393_52355801616124843233425528123151751974629143675022724039834411862598895390336.jpg",
-          "social_media_url": null,
-          "thumb": "https://static.tokkobroker.com/thumbs/7009393_52355801616124843233425528123151751974629143675022724039834411862598895390336_thumb.jpg"
+          "original": "https://static.tokkobroker.com/original_pictures/7009393_3990701258966292683258322561922189337291084648312926050086691859610684.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/7009393_39907012589662926832583225619221893372910846483129260500866918596106843837455_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/7009393_39907012589662926832583225619221893372910846483129260500866918596106843837455_thu.jpg"
         },
         {
           "description": null,
-          "image": "https://static.tokkobroker.com/pictures/7009393_20529350311369124868770876485776718767176905599977220639680008257728539718861.jpg",
+          "image": "https://static.tokkobroker.com/pictures/7009393_110026381756405053433650231030163528648008957235328019867611106264128352541676.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 6,
+          "original": "https://static.tokkobroker.com/original_pictures/7009393_1100263817564050534336502310301635286480089572353280198676111062641283.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/7009393_110026381756405053433650231030163528648008957235328019867611106264128352541676_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/7009393_110026381756405053433650231030163528648008957235328019867611106264128352541676_th.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/7009393_11814530614132335369743620186276400021097225953872573590470967782885250568583.jpg",
           "is_blueprint": false,
           "is_front_cover": false,
           "order": 8,
-          "original": "https://static.tokkobroker.com/original_pictures/7009393_2052935031136912486877087648577671876717690559997722063968000825772853.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/7009393_20529350311369124868770876485776718767176905599977220639680008257728539718861_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/7009393_20529350311369124868770876485776718767176905599977220639680008257728539718861_thu.jpg"
-        },
-        {
-          "description": null,
-          "image": "https://static.tokkobroker.com/pictures/7009393_30729345568500482684281839460857929184245580939379272855463259094083054236820.jpg",
-          "is_blueprint": false,
-          "is_front_cover": false,
-          "order": 9,
-          "original": "https://static.tokkobroker.com/original_pictures/7009393_3072934556850048268428183946085792918424558093937927285546325909408305.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/7009393_30729345568500482684281839460857929184245580939379272855463259094083054236820_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/7009393_30729345568500482684281839460857929184245580939379272855463259094083054236820_thu.jpg"
-        },
-        {
-          "description": null,
-          "image": "https://static.tokkobroker.com/pictures/7009393_28463638187526404848510914081088426581368587457840749739471763056338266945005.jpg",
-          "is_blueprint": false,
-          "is_front_cover": false,
-          "order": 10,
-          "original": "https://static.tokkobroker.com/original_pictures/7009393_2846363818752640484851091408108842658136858745784074973947176305633826.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/7009393_28463638187526404848510914081088426581368587457840749739471763056338266945005_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/7009393_28463638187526404848510914081088426581368587457840749739471763056338266945005_thu.jpg"
-        },
-        {
-          "description": null,
-          "image": "https://static.tokkobroker.com/pictures/7009393_26000017165902281127518993994020190221087761898976331127212805718689031365993.jpg",
-          "is_blueprint": false,
-          "is_front_cover": false,
-          "order": 10,
-          "original": "https://static.tokkobroker.com/original_pictures/7009393_2600001716590228112751899399402019022108776189897633112721280571868903.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/7009393_26000017165902281127518993994020190221087761898976331127212805718689031365993_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/7009393_26000017165902281127518993994020190221087761898976331127212805718689031365993_thu.jpg"
+          "original": "https://static.tokkobroker.com/original_pictures/7009393_1181453061413233536974362018627640002109722595387257359047096778288525.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/7009393_11814530614132335369743620186276400021097225953872573590470967782885250568583_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/7009393_11814530614132335369743620186276400021097225953872573590470967782885250568583_thu.jpg"
         }
       ],
       "portal_footer": "",
@@ -73931,7 +74021,7 @@
       "real_address": "Cochabamba  2176 9°B - San Martin",
       "reference_code": "DAP7009393",
       "rent_price_m2": null,
-      "rich_description": "                <p>Oportunidad! Moderno Departamento de 2 Ambientes con Balcón y Parrilla –</p><p> <br /><div><br /></div><div><br /></div><div><br /></div><div><span style=\"font-weight: bold;\">¡Descubrí tu próximo hogar!</span></div><div><span style=\"font-weight: bold;\"><br></span></div><div><span style=\"font-weight: bold;\"><br /></span></div><div>Este luminoso y moderno departamento de 2 ambientes ofrece el equilibrio ideal entre confort, diseño y funcionalidad, en una ubicación privilegiada.<br /></div><div><span style=\"font-weight: bold; text-decoration-line: underline;\"><br></span></div><div><span style=\"font-weight: bold; text-decoration-line: underline;\">Características Principales:</span></div><div><span style=\"font-weight: bold; text-decoration-line: underline;\"><br></span></div><div><span style=\"font-weight: bold; text-decoration-line: underline;\"><br /></span></div><div>&nbsp;• Superficie total: 56,3 m²<br /></div><div>&nbsp;• Dormitorio: 1 amplio dormitorio con placard.<br /></div><div>&nbsp;• Cocina: Totalmente equipada .-<br /></div><div>&nbsp;• Living-Comedor:  Espacioso y con excelente entrada de luz natural.<br /></div><div>&nbsp;• Balcón:  con parrilla<br /></div><div>&nbsp;• Baño: Moderno, completo y funcional.</div><div><br></div><div><br /></div><div>¡<span style=\"font-weight: bold;\">No dejes pasar esta oportunidad!<br /></span></div><div><span style=\"font-weight: bold;\">Contáctanos para más información .-<br /></span></div><div><br></div><div><br /></div><div><br /></div><div><br /></div><div><br /></div><div><br /></div><div><br /></div><div><br /></div><div><br /></div><div><br /></div><div><br /></div><div><br /></div><div><br /></div><div><br /></div><div><br /></div><div><br /></div><div><br /></div></p>\r\n            ",
+      "rich_description": "                                <p>Oportunidad! Moderno Departamento de 2 Ambientes con Balcón y Parrilla&nbsp;</p><div><span style=\"font-weight: bold;\"><br></span></div><div>Este luminoso y moderno departamento de 2 ambientes ofrece el equilibrio ideal entre confort, diseño y funcionalidad, en una ubicación privilegiada.<br></div><div><span style=\"font-weight: bold; text-decoration-line: underline;\"><br></span></div><div><span style=\"font-weight: bold; text-decoration-line: underline;\">Características Principales:</span></div><div><span style=\"font-weight: bold; text-decoration-line: underline;\"><br></span></div><div><span style=\"font-weight: bold; text-decoration-line: underline;\"><br></span></div><div>&nbsp;• Superficie total: 56 m²<br></div><div>&nbsp;• Dormitorio: 1 amplio dormitorio con placard.<br></div><div>&nbsp;• Cocina: Totalmente equipada .-<br></div><div>&nbsp;• Living-Comedor:  Espacioso y con excelente entrada de luz natural.<br></div><div>&nbsp;• Balcón:  con parrilla<br></div><div>&nbsp;• Baño: Moderno, completo y funcional.</div><div><br></div><div><br></div><div>¡<span style=\"font-weight: bold;\">No dejes pasar esta oportunidad!<br></span></div><div><span style=\"font-weight: bold;\">Contáctanos para más información .-<br></span></div><div><br></div><div><br></div><div><br></div><div><br></div><div><br></div><div><br></div><div><br></div><div><br></div><div><br></div><div><br></div><div><br></div><div><br></div><div><br></div><div><br></div><div><br></div><div><br></div><div><br></div><p></p><br>            \r\n\r\n            ",
       "roofed_surface": "48.20",
       "room_amount": 2,
       "sale_price_m2": 1742.74,
@@ -74048,8 +74138,8 @@
       "web_price": true,
       "zip_code": null,
       "zonification": "",
-      "_last_changed": "2026-12-04T06:39:06.862Z",
-      "enhanced_description": "<h3>Descripción General</h3>\n<p>Este luminoso y moderno departamento de 2 ambientes ofrece el equilibrio ideal entre confort, diseño y funcionalidad, en una ubicación privilegiada.</p>\n\n<h3>Características Principales</h3>\n<ul>\n<li>Superficie total: 56,3 m²</li>\n<li>Dormitorio: 1 amplio dormitorio con placard</li>\n<li>Cocina: Totalmente equipada</li>\n<li>Living-Comedor: Espacioso y con excelente entrada de luz natural</li>\n<li>Balcón: Con parrilla</li>\n<li>Baño: Moderno, completo y funcional</li>\n</ul>"
+      "_last_changed": "2026-12-10T21:42:31.458Z",
+      "enhanced_description": "<h3>Oportunidad: Moderno Departamento de 2 Ambientes con Balcón y Parrilla</h3>\n\n<p>Este luminoso y moderno departamento de 2 ambientes ofrece el equilibrio ideal entre confort, diseño y funcionalidad, en una ubicación privilegiada.</p>\n\n<h3>Características Principales</h3>\n\n<ul>\n<li>Superficie total: 56 m²</li>\n<li>Dormitorio: 1 amplio dormitorio con placard</li>\n<li>Cocina: Totalmente equipada</li>\n<li>Living-Comedor: Espacioso y con excelente entrada de luz natural</li>\n<li>Balcón: con parrilla</li>\n<li>Baño: Moderno, completo y funcional</li>\n</ul>\n\n<p>Contáctanos para más información.</p>"
     },
     {
       "address": "25 de Mayo  al 1700",
@@ -75573,7 +75663,7 @@
       "credit_eligible": "No especificado",
       "custom1": "0.00",
       "custom_tags": [],
-      "deleted_at": "2026-08-12T20:36:48",
+      "deleted_at": "2026-12-09T21:09:14",
       "depth_measure": "0.00",
       "description": "            .- Oportunidad! Moderno Departamento de 2 Ambientes con Balcón y Parrilla .-\n\n            \n        \n\n\n¡Descubrí tu próximo hogar!\nEste luminoso y moderno departamento de 2 ambientes ofrece el equilibrio ideal entre confort, diseño y funcionalidad, en una ubicación privilegiada.\nCaracterísticas Principales:\n\n • Dormitorio: 1 amplio dormitorio con placard.\n • Cocina: Totalmente equipada .-\n • Living-Comedor: Espacioso y con excelente entrada de luz natural.\n • Balcón: con parrilla\n • Baño: Moderno, completo y funcional.\n\n¡No dejes pasar esta oportunidad!\nContáctanos para más información .-\n\n\n\n\n\r\n        ",
       "development": {
@@ -76076,63 +76166,153 @@
       "photos": [
         {
           "description": null,
-          "image": "https://static.tokkobroker.com/pictures/7146915_53732022250899989122129179189963873680394264949037832549878019679811064632639.jpg",
+          "image": "https://static.tokkobroker.com/pictures/7146915_62508234894853518492972598827586391352759498544288184826753017964237796290170.jpg",
           "is_blueprint": false,
           "is_front_cover": true,
           "order": 1,
-          "original": "https://static.tokkobroker.com/original_pictures/7146915_53732022250899989122129179189963873680394264949037832549878019679811064632639.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/103836627_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/7146915_53732022250899989122129179189963873680394264949037832549878019679811064632639_thumb.jpg"
+          "original": "https://static.tokkobroker.com/original_pictures/7146915_6250823489485351849297259882758639135275949854428818482675301796423779.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/7146915_62508234894853518492972598827586391352759498544288184826753017964237796290170_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/7146915_62508234894853518492972598827586391352759498544288184826753017964237796290170_thu.jpg"
         },
         {
           "description": null,
-          "image": "https://static.tokkobroker.com/pictures/7146915_9914569243867835837737842531372762742437026340705796860298714374656236083599.jpg",
+          "image": "https://static.tokkobroker.com/pictures/7146915_13010336943514301061429061200950723861682901944692128914724203937432405245276.jpg",
           "is_blueprint": false,
           "is_front_cover": false,
           "order": 0,
-          "original": "https://static.tokkobroker.com/original_pictures/7146915_9914569243867835837737842531372762742437026340705796860298714374656236083599.jpg",
-          "social_media_url": null,
-          "thumb": "https://static.tokkobroker.com/thumbs/7146915_9914569243867835837737842531372762742437026340705796860298714374656236083599_thumb.jpg"
+          "original": "https://static.tokkobroker.com/original_pictures/7146915_1301033694351430106142906120095072386168290194469212891472420393743240.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/7146915_13010336943514301061429061200950723861682901944692128914724203937432405245276_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/7146915_13010336943514301061429061200950723861682901944692128914724203937432405245276_thu.jpg"
         },
         {
           "description": null,
-          "image": "https://static.tokkobroker.com/pictures/7146915_70332653663255701771378367448864265625203748601439650343717029016849043129216.jpg",
+          "image": "https://static.tokkobroker.com/pictures/7146915_115454848920002287651313091993213106778919399449591373896245693808715126678472.jpg",
           "is_blueprint": false,
           "is_front_cover": false,
           "order": 2,
-          "original": "https://static.tokkobroker.com/original_pictures/7146915_7033265366325570177137836744886426562520374860143965034371702901684904.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/7146915_70332653663255701771378367448864265625203748601439650343717029016849043129216_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/7146915_70332653663255701771378367448864265625203748601439650343717029016849043129216_thu.jpg"
+          "original": "https://static.tokkobroker.com/original_pictures/7146915_1154548489200022876513130919932131067789193994495913738962456938087151.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/7146915_115454848920002287651313091993213106778919399449591373896245693808715126678472_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/7146915_115454848920002287651313091993213106778919399449591373896245693808715126678472_th.jpg"
         },
         {
           "description": null,
-          "image": "https://static.tokkobroker.com/pictures/7146915_4023906953936490161804620538113549326231739554065375852251490189822645830950.jpg",
+          "image": "https://static.tokkobroker.com/pictures/7146915_78816434879325662383527666168398870660869950308472482041329601153671855934654.jpg",
           "is_blueprint": false,
           "is_front_cover": false,
           "order": 3,
-          "original": "https://static.tokkobroker.com/original_pictures/7146915_4023906953936490161804620538113549326231739554065375852251490189822645.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/7146915_4023906953936490161804620538113549326231739554065375852251490189822645830950_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/7146915_4023906953936490161804620538113549326231739554065375852251490189822645830950_thum.jpg"
+          "original": "https://static.tokkobroker.com/original_pictures/7146915_7881643487932566238352766616839887066086995030847248204132960115367185.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/7146915_78816434879325662383527666168398870660869950308472482041329601153671855934654_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/7146915_78816434879325662383527666168398870660869950308472482041329601153671855934654_thu.jpg"
         },
         {
           "description": null,
-          "image": "https://static.tokkobroker.com/pictures/7146915_83423306375997181182574696427125703224772389553302871597602796334689877464906.jpg",
+          "image": "https://static.tokkobroker.com/pictures/7146915_69547552612737796752069922237837674872514479437253850548601605217999123792147.jpg",
           "is_blueprint": false,
           "is_front_cover": false,
           "order": 4,
-          "original": "https://static.tokkobroker.com/original_pictures/7146915_8342330637599718118257469642712570322477238955330287159760279633468987.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/7146915_83423306375997181182574696427125703224772389553302871597602796334689877464906_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/7146915_83423306375997181182574696427125703224772389553302871597602796334689877464906_thu.jpg"
+          "original": "https://static.tokkobroker.com/original_pictures/7146915_6954755261273779675206992223783767487251447943725385054860160521799912.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/7146915_69547552612737796752069922237837674872514479437253850548601605217999123792147_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/7146915_69547552612737796752069922237837674872514479437253850548601605217999123792147_thu.jpg"
         },
         {
           "description": null,
-          "image": "https://static.tokkobroker.com/pictures/7146915_105688526767841830965206439053841035029432506081384016407918041371853534015560.jpg",
+          "image": "https://static.tokkobroker.com/pictures/7146915_98320450780247987678599050294466057200700738230236016797809562554210817919942.jpg",
           "is_blueprint": false,
           "is_front_cover": false,
           "order": 5,
-          "original": "https://static.tokkobroker.com/original_pictures/7146915_1056885267678418309652064390538410350294325060813840164079180413718535.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/7146915_105688526767841830965206439053841035029432506081384016407918041371853534015560_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/7146915_105688526767841830965206439053841035029432506081384016407918041371853534015560_th.jpg"
+          "original": "https://static.tokkobroker.com/original_pictures/7146915_9832045078024798767859905029446605720070073823023601679780956255421081.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/7146915_98320450780247987678599050294466057200700738230236016797809562554210817919942_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/7146915_98320450780247987678599050294466057200700738230236016797809562554210817919942_thu.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/7146915_103493315574605642604623277879460915251054118756702148000264444334685761369150.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 6,
+          "original": "https://static.tokkobroker.com/original_pictures/7146915_1034933155746056426046232778794609152510541187567021480002644443346857.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/7146915_103493315574605642604623277879460915251054118756702148000264444334685761369150_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/7146915_103493315574605642604623277879460915251054118756702148000264444334685761369150_th.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/7146915_16031071482377566022933696994109027730587928214631647106457417844040440493130.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 7,
+          "original": "https://static.tokkobroker.com/original_pictures/7146915_1603107148237756602293369699410902773058792821463164710645741784404044.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/7146915_16031071482377566022933696994109027730587928214631647106457417844040440493130_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/7146915_16031071482377566022933696994109027730587928214631647106457417844040440493130_thu.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/7146915_69087807779601354079178338868681583741103656952885097172977659907175821108910.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 8,
+          "original": "https://static.tokkobroker.com/original_pictures/7146915_6908780777960135407917833886868158374110365695288509717297765990717582.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/7146915_69087807779601354079178338868681583741103656952885097172977659907175821108910_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/7146915_69087807779601354079178338868681583741103656952885097172977659907175821108910_thu.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/7146915_59537242290274999891752263696136188763755946223621637761993276382149060379840.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 9,
+          "original": "https://static.tokkobroker.com/original_pictures/7146915_5953724229027499989175226369613618876375594622362163776199327638214906.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/7146915_59537242290274999891752263696136188763755946223621637761993276382149060379840_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/7146915_59537242290274999891752263696136188763755946223621637761993276382149060379840_thu.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/7146915_39801061346382350717993227830106515822193412686991614231768627784203587358259.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 10,
+          "original": "https://static.tokkobroker.com/original_pictures/7146915_3980106134638235071799322783010651582219341268699161423176862778420358.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/7146915_39801061346382350717993227830106515822193412686991614231768627784203587358259_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/7146915_39801061346382350717993227830106515822193412686991614231768627784203587358259_thu.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/7146915_89204645365876545919915386809760140528811129080156133006450065546156172541449.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 11,
+          "original": "https://static.tokkobroker.com/original_pictures/7146915_8920464536587654591991538680976014052881112908015613300645006554615617.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/7146915_89204645365876545919915386809760140528811129080156133006450065546156172541449_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/7146915_89204645365876545919915386809760140528811129080156133006450065546156172541449_thu.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/7146915_18547486958743179634268491577219871947575091759357063673695575801279130749890.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 12,
+          "original": "https://static.tokkobroker.com/original_pictures/7146915_1854748695874317963426849157721987194757509175935706367369557580127913.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/7146915_18547486958743179634268491577219871947575091759357063673695575801279130749890_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/7146915_18547486958743179634268491577219871947575091759357063673695575801279130749890_thu.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/7146915_48244673629741286426707525975493528230955468094441902801865897045783581274170.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 13,
+          "original": "https://static.tokkobroker.com/original_pictures/7146915_4824467362974128642670752597549352823095546809444190280186589704578358.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/7146915_48244673629741286426707525975493528230955468094441902801865897045783581274170_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/7146915_48244673629741286426707525975493528230955468094441902801865897045783581274170_thu.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/7146915_108415257127213043884905448502501873181350281861058288988184263171894760437411.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 14,
+          "original": "https://static.tokkobroker.com/original_pictures/7146915_1084152571272130438849054485025018731813502818610582889881842631718947.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/7146915_108415257127213043884905448502501873181350281861058288988184263171894760437411_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/7146915_108415257127213043884905448502501873181350281861058288988184263171894760437411_th.jpg"
         }
       ],
       "portal_footer": "",
@@ -76226,7 +76406,7 @@
       "web_price": true,
       "zip_code": null,
       "zonification": "",
-      "_last_changed": "2026-11-30T17:56:27.000Z",
+      "_last_changed": "2026-12-10T21:42:31.458Z",
       "enhanced_description": "<h3>Descripción</h3>\n<p>Descubrí tu próximo hogar. Este luminoso y moderno departamento de 2 ambientes ofrece el equilibrio ideal entre confort, diseño y funcionalidad, en una ubicación privilegiada.</p>\n\n<h3>Características Principales</h3>\n<ul>\n<li>Dormitorio: 1 amplio dormitorio con placard</li>\n<li>Cocina: Totalmente equipada</li>\n<li>Living-Comedor: Espacioso y con excelente entrada de luz natural</li>\n<li>Balcón: con parrilla</li>\n<li>Baño: Moderno, completo y funcional</li>\n</ul>"
     },
     {
@@ -117828,7 +118008,7 @@
       "enhanced_description": "<h3>Ayacucho 2168 – 2 Ambientes en San Martín</h3>\n\n<p>57 m² totales | Posibilidad de financiación</p>\n\n<p>Excelente departamento de 2 ambientes con 1 habitación, ubicado sobre Ayacucho 2168, San Martín, en una zona estratégica, cerca de todo y con excelente conectividad.</p>\n\n<p>Una propuesta ideal para quienes buscan confort, excelente ubicación y calidad constructiva, tanto para vivienda como para inversión.</p>\n\n<h3>Una Propiedad para Disfrutar</h3>\n\n<ul>\n<li>2 ambientes</li>\n<li>1 habitación</li>\n<li>57 m² totales</li>\n<li>49 m² cubiertos</li>\n<li>8 m² semicubiertos</li>\n</ul>\n\n<h3>Calidad Constructiva y Terminaciones</h3>\n\n<p>La propiedad se desarrolla con materiales de primera calidad, priorizando el confort, la durabilidad y la eficiencia.</p>\n\n<h3>Estructura y Aislación</h3>\n\n<ul>\n<li>Mampostería divisoria entre unidades en ladrillo cerámico hueco</li>\n<li>Muros exteriores con aislación térmica equivalente a doble muro</li>\n<li>Fachadas con terminación en revoque pintado y revestimiento acrílico de primera calidad</li>\n</ul>\n\n<h3>Aberturas y Terminaciones</h3>\n\n<ul>\n<li>Aberturas de aluminio con doble vidriado hermético (DVH)</li>\n<li>Pisos de porcelanato rectificado o de calidad equivalente</li>\n<li>Dormitorios con frente de placard</li>\n<li>Cielorrasos de yeso armado o aplicado</li>\n<li>Paredes interiores con terminación en yeso</li>\n<li>Puertas interiores tipo placa de MDF</li>\n</ul>\n\n<h3>Cocina</h3>\n\n<ul>\n<li>Muebles de cocina en melamina de primera calidad, con cantos de PVC y herrajes de cierre suave</li>\n<li>Mesada de granito</li>\n<li>Bacha de acero inoxidable y grifería monocomando</li>\n<li>Cocina eléctrica</li>\n</ul>\n\n<h3>Baños</h3>\n\n<ul>\n<li>Baños completos con revestimiento de piso a techo</li>\n<li>Vanitory, espejo, griferías y accesorios</li>\n</ul>\n\n<h3>Instalaciones y Confort</h3>\n\n<ul>\n<li>Instalaciones de agua fría y caliente mediante sistema de termofusión</li>\n<li>Termotanque eléctrico para agua caliente</li>\n<li>Preinstalación para aire acondicionado en estar y dormitorio</li>\n<li>Canalizaciones previstas para TV por cable</li>\n<li>Portero eléctrico</li>\n</ul>\n\n<p>En caso de contar con suministro de gas natural, los artefactos eléctricos podrán reemplazarse por sus equivalentes a gas, según las condiciones técnicas del proyecto.</p>\n\n<h3>Ubicación</h3>\n\n<p>Ayacucho 2168 – San Martín</p>\n\n<p>Consúltanos por disponibilidad, valores y condiciones de financiación.</p>"
     },
     {
-      "address": "Yapeyu 1972  5°A",
+      "address": "Yapeyu 1972  5°A Con Cochera Descubierta - San Martin",
       "address_complement": "",
       "age": 0,
       "apartment_door": "A",
@@ -117869,9 +118049,9 @@
       "credit_eligible": "No especificado",
       "custom1": "0.00",
       "custom_tags": [],
-      "deleted_at": "2026-10-15T17:22:20",
+      "deleted_at": "2026-12-10T15:49:11",
       "depth_measure": "0.00",
-      "description": "DEPARTAMENTO DE 3 AMBIENTES EN EXCELENTE UBICACIÓN – YAPEYÚ 1972, SAN MARTÍN\n\nUbicado en el corazón de San Martín, en una zona estratégica con excelentes accesos y cercanía a los principales puntos de interés de la ciudad.\nA solo 2 cuadras de Av. 25 de Mayo, con salida directa hacia General Paz y Av. 25 de Mayo, y a 4 cuadras de la estación de tren de la línea Mitre. Próximo al centro comercial, colegios, clínicas, hospitales, UNSAM y Tribunales de San Martín.\nCARACTERÍSTICAS DEL DEPARTAMENTO\n* Living comedor: amplio, luminoso y funcional, ideal para disfrutar en familia o con amigos.* Cocina: completamente equipada, con todo lo necesario para el día a día.* Dormitorios: 2 dormitorios con placard/ vestidor* Baños: 2 baños, modernos y funcionales.\nUBICACIÓN Y ENTORNO\nUna excelente alternativa para quienes buscan comodidad, funcionalidad y una ubicación privilegiada, con fácil acceso al transporte público, comercios, instituciones educativas y centros de salud.\nIdeal para familias que valoran la comodidad de vivir cerca de todo.\n¡Contactanos para obtener más información y coordinar una visita!\n",
+      "description": "                DEPARTAMENTO DE 3 AMBIENTES CON COCHERA DESCUBIERTA EN EXCELENTE UBICACIÓN – YAPEYÚ 1972, SAN MARTÍN\n\nUbicado en el corazón de San Martín, en una zona estratégica con excelentes accesos y cercanía a los principales puntos de interés de la ciudad.\nA solo 2 cuadras de Av. 25 de Mayo, con salida directa hacia General Paz y Av. 25 de Mayo, y a 4 cuadras de la estación de tren de la línea Mitre. Próximo al centro comercial, colegios, clínicas, hospitales, UNSAM y Tribunales de San Martín.\nCARACTERÍSTICAS DEL DEPARTAMENTO\n* Living comedor: amplio, luminoso y funcional, ideal para disfrutar en familia o con amigos.* Cocina: completamente equipada, con todo lo necesario para el día a día.* Dormitorios: 2 dormitorios con placard/ vestidor* Baños: 2 baños, modernos y funcionales.\nUBICACIÓN Y ENTORNO\nUna excelente alternativa para quienes buscan comodidad, funcionalidad y una ubicación privilegiada, con fácil acceso al transporte público, comercios, instituciones educativas y centros de salud.\nIdeal para familias que valoran la comodidad de vivir cerca de todo.\n¡Contactanos para obtener más información y coordinar una visita!\n\r\n\r\n            ",
       "development": null,
       "development_excel_extra_data": "[]",
       "dining_room": 0,
@@ -117879,7 +118059,7 @@
       "down_payment": "0.00",
       "expenses": 0,
       "extra_attributes": [],
-      "fake_address": "Yapeyu 1972  5°A",
+      "fake_address": "Yapeyu 1972  5°A Con Cochera Descubierta - San Martin",
       "files": [],
       "fire_insurance_cost": "0.00",
       "floor": "4",
@@ -117904,7 +118084,7 @@
             "position": ""
           }
         ],
-        "internal_comments": "Es de Lauriente",
+        "internal_comments": "Es de Chiarelli Emiliano",
         "key_location": "Unknown",
         "legally_checked": 3,
         "legally_checked_text": "",
@@ -118206,7 +118386,7 @@
       "real_address": "Yapeyu 1972  5°A - San Martin",
       "reference_code": "DAP11468740",
       "rent_price_m2": null,
-      "rich_description": "<p><span style=\"font-size: 14px;\">DEPARTAMENTO DE 3 AMBIENTES EN EXCELENTE UBICACIÓN – YAPEYÚ 1972, SAN MARTÍN</span></p><div><div><br></div><div>Ubicado en el corazón de San Martín, en una zona estratégica con excelentes accesos y cercanía a los principales puntos de interés de la ciudad.</div><div><br></div><div>A solo 2 cuadras de Av. 25 de Mayo, con salida directa hacia General Paz y Av. 25 de Mayo, y a 4 cuadras de la estación de tren de la línea Mitre. Próximo al centro comercial, colegios, clínicas, hospitales, UNSAM y Tribunales de San Martín.</div><div><br></div><div>CARACTERÍSTICAS DEL DEPARTAMENTO</div><div><br></div><div>* Living comedor: amplio, luminoso y funcional, ideal para disfrutar en familia o con amigos.</div><div>* Cocina: completamente equipada, con todo lo necesario para el día a día.</div><div>* Dormitorios: 2 dormitorios con placard/ vestidor</div><div>* Baños: 2 baños, modernos y funcionales.</div><div><br></div><div>UBICACIÓN Y ENTORNO</div><div><br></div><div>Una excelente alternativa para quienes buscan comodidad, funcionalidad y una ubicación privilegiada, con fácil acceso al transporte público, comercios, instituciones educativas y centros de salud.</div><div><br></div><div>Ideal para familias que valoran la comodidad de vivir cerca de todo.</div><div><br></div><div>¡Contactanos para obtener más información y coordinar una visita!</div><div><br></div></div>",
+      "rich_description": "                <p><span style=\"font-size: 14px;\">DEPARTAMENTO DE 3 AMBIENTES CON COCHERA DESCUBIERTA EN EXCELENTE UBICACIÓN – YAPEYÚ 1972, SAN MARTÍN</span></p><div><div><br></div><div>Ubicado en el corazón de San Martín, en una zona estratégica con excelentes accesos y cercanía a los principales puntos de interés de la ciudad.</div><div><br></div><div>A solo 2 cuadras de Av. 25 de Mayo, con salida directa hacia General Paz y Av. 25 de Mayo, y a 4 cuadras de la estación de tren de la línea Mitre. Próximo al centro comercial, colegios, clínicas, hospitales, UNSAM y Tribunales de San Martín.</div><div><br></div><div>CARACTERÍSTICAS DEL DEPARTAMENTO</div><div><br></div><div>* Living comedor: amplio, luminoso y funcional, ideal para disfrutar en familia o con amigos.</div><div>* Cocina: completamente equipada, con todo lo necesario para el día a día.</div><div>* Dormitorios: 2 dormitorios con placard/ vestidor</div><div>* Baños: 2 baños, modernos y funcionales.</div><div><br></div><div>UBICACIÓN Y ENTORNO</div><div><br></div><div>Una excelente alternativa para quienes buscan comodidad, funcionalidad y una ubicación privilegiada, con fácil acceso al transporte público, comercios, instituciones educativas y centros de salud.</div><div><br></div><div>Ideal para familias que valoran la comodidad de vivir cerca de todo.</div><div><br></div><div>¡Contactanos para obtener más información y coordinar una visita!</div><div><br></div></div>\r\n\r\n            ",
       "roofed_surface": "0.00",
       "room_amount": 3,
       "sale_price_m2": null,
@@ -118283,8 +118463,8 @@
       "web_price": true,
       "zip_code": null,
       "zonification": "",
-      "_last_changed": "2026-12-02T00:49:04.551Z",
-      "enhanced_description": "<h3>Departamento de 3 Ambientes</h3>\n\n<p>Ubicado en el corazón de San Martín, en una zona estratégica con excelentes accesos y cercanía a los principales puntos de interés de la ciudad.</p>\n\n<h3>Ubicación</h3>\n\n<p>A solo 2 cuadras de Avenida 25 de Mayo, con salida directa hacia General Paz y Avenida 25 de Mayo, y a 4 cuadras de la estación de tren de la línea Mitre. Próximo al centro comercial, colegios, clínicas, hospitales, UNSAM y Tribunales de San Martín.</p>\n\n<h3>Características del Departamento</h3>\n\n<ul>\n<li>Living comedor: amplio, luminoso y funcional, ideal para disfrutar en familia o con amigos</li>\n<li>Cocina: completamente equipada, con todo lo necesario para el día a día</li>\n<li>Dormitorios: 2 dormitorios con placard/vestidor</li>\n<li>Baños: 2 baños, modernos y funcionales</li>\n</ul>\n\n<h3>Entorno</h3>\n\n<p>Una excelente alternativa para quienes buscan comodidad, funcionalidad y una ubicación privilegiada, con fácil acceso al transporte público, comercios, instituciones educativas y centros de salud. Ideal para familias que valoran la comodidad de vivir cerca de todo.</p>"
+      "_last_changed": "2026-12-10T21:42:31.458Z",
+      "enhanced_description": "<h3>Ubicación</h3>\n<p>Ubicado en el corazón de San Martín, en una zona estratégica con excelentes accesos y cercanía a los principales puntos de interés de la ciudad.</p>\n<p>A solo 2 cuadras de Av. 25 de Mayo, con salida directa hacia General Paz y Av. 25 de Mayo, y a 4 cuadras de la estación de tren de la línea Mitre. Próximo al centro comercial, colegios, clínicas, hospitales, UNSAM y Tribunales de San Martín.</p>\n\n<h3>Características del Departamento</h3>\n<ul>\n<li>Living comedor: amplio, luminoso y funcional, ideal para disfrutar en familia o con amigos</li>\n<li>Cocina: completamente equipada, con todo lo necesario para el día a día</li>\n<li>Dormitorios: 2 dormitorios con placard/vestidor</li>\n<li>Baños: 2 baños, modernos y funcionales</li>\n<li>Cochera descubierta</li>\n</ul>\n\n<h3>Entorno</h3>\n<p>Una excelente alternativa para quienes buscan comodidad, funcionalidad y una ubicación privilegiada, con fácil acceso al transporte público, comercios, instituciones educativas y centros de salud.</p>\n<p>Ideal para familias que valoran la comodidad de vivir cerca de todo.</p>"
     },
     {
       "address": "ALQUILER GALPON  - Mitre 4545 - San Martin",
@@ -121143,6 +121323,335 @@
       "zonification": "",
       "_last_changed": "2026-12-04T06:39:06.862Z",
       "enhanced_description": "<h3>Departamentos en Construcción – Rivadavia 3880 Esquina Tucumán</h3>\n\n<p>Viví o invertí en un proyecto que combina diseño, confort y funcionalidad en una excelente ubicación de San Martín.</p>\n\n<h3>Características de la Unidad</h3>\n\n<p>Unidad de 2 ambientes de 56 m², diseñada para aprovechar al máximo cada espacio y brindar comodidad en el día a día.</p>\n\n<ul>\n<li>Amplio living comedor</li>\n<li>Cocina equipada con muebles bajo mesada y alacena</li>\n<li>Dormitorio con frente de placard</li>\n<li>Baño completo</li>\n<li>Balcón con parrilla individual</li>\n<li>Ambientes luminosos y funcionales</li>\n<li>Posibilidad de adquirir cochera aparte</li>\n</ul>\n\n<h3>Espacio al Aire Libre</h3>\n\n<p>Disfrutá de tu propio espacio al aire libre con la comodidad de tener una parrilla individual en tu balcón.</p>\n\n<h3>Ubicación</h3>\n\n<p>Rivadavia 3880 esquina Tucumán, San Martín.</p>\n\n<h3>Consultas</h3>\n\n<p>Una excelente oportunidad para acceder a tu vivienda o invertir en un desarrollo inmobiliario en una ubicación estratégica. Consultanos por precios, unidades disponibles y financiación.</p>"
+    },
+    {
+      "address": "Belgrano 4967 5° B - Villa Ballester",
+      "address_complement": "",
+      "age": 10,
+      "apartment_door": "B",
+      "appartments_per_floor": 0,
+      "bathroom_amount": 1,
+      "block_number": "",
+      "branch": {
+        "address": "B1650 San Martín",
+        "alternative_phone": "",
+        "alternative_phone_area": "",
+        "alternative_phone_country_code": "",
+        "alternative_phone_extension": "",
+        "branch_type": null,
+        "contact_time": "-",
+        "created_date": "2025-10-20T16:06:07",
+        "deleted_at": null,
+        "display_name": "Inactiva",
+        "email": "inactivo@dinalpropiedades.com",
+        "geo_lat": "-34.5757521",
+        "geo_long": "-58.53709649999999",
+        "gm_location_type": "APPROXIMATE",
+        "id": 97881,
+        "is_default": false,
+        "logo": "https://static.tokkobroker.com/logos/3790/px%20(1).jpg",
+        "name": "Inactiva",
+        "pdf_footer_text": "",
+        "phone": "-",
+        "phone_area": "",
+        "phone_country_code": "",
+        "phone_extension": "",
+        "use_pdf_footer": false
+      },
+      "building": "",
+      "cleaning_tax": "0.00",
+      "common_area": "0.00",
+      "covered_parking_lot": 0,
+      "created_at": "2026-12-09T19:42:33",
+      "credit_eligible": "No especificado",
+      "custom1": "0.00",
+      "custom_tags": [],
+      "deleted_at": "2026-12-09T19:55:44",
+      "depth_measure": "0.00",
+      "description": "VENTA DEPARTAMENTO 2 AMBIENTES CON BALCÓN – EXCELENTE ESTADO – VILLA BALLESTER\nDepartamento de 2 ambientes ubicado en quinto piso, sobre calle Belgrano 4967, en una zona residencial con entorno comercial y excelente conectividad.\nLa propiedad se encuentra en excelente estado de conservación y cuenta con cocina integrada, generando un ambiente funcional y cómodo.\nCARACTERÍSTICAS:\n* Living comedor.* Cocina integrada.* 1 dormitorio.* Balcón.* Ubicado en 5.º piso.* Excelente estado general.\nSUPERFICIES:\n* Superficie cubierta: 44 m².* Superficie de balcón: 4 m².* Superficie total: 48 m².\nUBICACIÓN Y ENTORNO:\nSituado en una zona estratégica de Villa Ballester, con cercanía al centro comercial, locales gastronómicos, supermercados, bancos, colegios y diferentes servicios.\nA pocos minutos de la estación Villa Ballester del Ferrocarril Mitre y con acceso a diversas líneas de transporte público.\nUna propiedad ideal tanto para vivienda propia como para inversión, en una ubicación que combina comodidad, servicios y conectividad.\nCONSULTANOS PARA COORDINAR UNA VISITA.\n                \r\n\r\n            ",
+      "development": null,
+      "development_excel_extra_data": "[]",
+      "dining_room": 0,
+      "disposition": null,
+      "down_payment": "0.00",
+      "expenses": 0,
+      "extra_attributes": [],
+      "fake_address": "Belgrano 4967 5° B - Villa Ballester",
+      "files": [],
+      "fire_insurance_cost": "0.00",
+      "floor": "5°",
+      "floors_amount": 9,
+      "front_measure": "0.00",
+      "geo_lat": "-34.5855494",
+      "geo_long": "-58.546765",
+      "gm_location_type": "ROOFTOP",
+      "guests_amount": 0,
+      "has_temporary_rent": false,
+      "id": 14948881,
+      "internal_data": {
+        "commission": "",
+        "cotization_users": [],
+        "internal_comments": "",
+        "key_location": "Unknown",
+        "legally_checked": 3,
+        "legally_checked_text": "",
+        "maintenance_user": "",
+        "network_information": "",
+        "producer_comision": "0.00",
+        "property_owners": [
+          {
+            "birthdate": null,
+            "cellphone": " 5491131105201",
+            "created_at": "2026-12-09T19:41:56",
+            "document_number": "",
+            "email": "",
+            "id": 82490273,
+            "name": "Carolina Eliana Perez",
+            "other_email": "",
+            "other_phone": "",
+            "phone": "",
+            "updated_at": "2026-12-09T19:42:33",
+            "work_email": ""
+          }
+        ],
+        "transaction_requirements": ""
+      },
+      "iptu": 0,
+      "iptu_type": "No informado",
+      "is_denounced": false,
+      "is_starred_on_web": true,
+      "lead_receiver_user": {
+        "cellphone": "5491124012673",
+        "email": "belenvitale89@gmail.com",
+        "id": 114098,
+        "name": "Belen Vitale",
+        "phone": "",
+        "picture": "https://static.tokkobroker.com/static/img/user.png",
+        "position": ""
+      },
+      "legally_checked": "Desconocido",
+      "links": [],
+      "livable_area": "0.00",
+      "living_amount": 0,
+      "location": {
+        "divisions": [
+          {
+            "id": 25035,
+            "name": "Chilavert",
+            "resource_uri": "/api/v1/location/25035/"
+          },
+          {
+            "id": 25036,
+            "name": "Malaver",
+            "resource_uri": "/api/v1/location/25036/"
+          },
+          {
+            "id": 25037,
+            "name": "V.Zagala",
+            "resource_uri": "/api/v1/location/25037/"
+          }
+        ],
+        "full_location": "Argentina | G.B.A. Zona Norte | General San Martin | Villa Ballester",
+        "id": 25034,
+        "name": "Villa Ballester",
+        "parent_division": "/api/v1/location/25013/",
+        "short_location": "G.B.A. Zona Norte | General San Martin | Villa Ballester",
+        "state": null,
+        "type": "Localidad",
+        "weight": 7615,
+        "zip_code": null
+      },
+      "location_level": null,
+      "lot_number": "",
+      "occupation": [],
+      "operations": [
+        {
+          "operation_id": 1,
+          "operation_type": "Venta",
+          "prices": [
+            {
+              "currency": "USD",
+              "is_promotional": false,
+              "period": 0,
+              "price": 80000
+            }
+          ]
+        }
+      ],
+      "orientation": null,
+      "parking_lot_amount": 0,
+      "parking_lot_condition": null,
+      "parking_lot_type": null,
+      "photos": [
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/14948881_70953843614463113355843237000530128824307934715792511527425592365865551956034.jpg",
+          "is_blueprint": false,
+          "is_front_cover": true,
+          "order": 2,
+          "original": "https://static.tokkobroker.com/original_pictures/14948881_709538436144631133558432370005301288243079347157925115274255923658655.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/14948881_70953843614463113355843237000530128824307934715792511527425592365865551956034_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/14948881_70953843614463113355843237000530128824307934715792511527425592365865551956034_th.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/14948881_37143621207338503692184870837008414780091143714535976035990493253771980308001.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 0,
+          "original": "https://static.tokkobroker.com/original_pictures/14948881_371436212073385036921848708370084147800911437145359760359904932537719.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/14948881_37143621207338503692184870837008414780091143714535976035990493253771980308001_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/14948881_37143621207338503692184870837008414780091143714535976035990493253771980308001_th.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/14948881_110898003275207576990695156882253782361100885998020984663076497884185571209005.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 1,
+          "original": "https://static.tokkobroker.com/original_pictures/14948881_110898003275207576990695156882253782361100885998020984663076497884185.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/14948881_110898003275207576990695156882253782361100885998020984663076497884185571209005_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/14948881_110898003275207576990695156882253782361100885998020984663076497884185571209005_t.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/14948881_93962154279559409514184934970602371840028923175915003024427460472823689154194.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 3,
+          "original": "https://static.tokkobroker.com/original_pictures/14948881_939621542795594095141849349706023718400289231759150030244274604728236.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/14948881_93962154279559409514184934970602371840028923175915003024427460472823689154194_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/14948881_93962154279559409514184934970602371840028923175915003024427460472823689154194_th.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/14948881_108365926922813155582651348061180135080437063169885906743302396680376007657706.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 4,
+          "original": "https://static.tokkobroker.com/original_pictures/14948881_108365926922813155582651348061180135080437063169885906743302396680376.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/14948881_108365926922813155582651348061180135080437063169885906743302396680376007657706_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/14948881_108365926922813155582651348061180135080437063169885906743302396680376007657706_t.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/14948881_63741634962273940361188674138001248612639041576513533119868482303877713151290.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 5,
+          "original": "https://static.tokkobroker.com/original_pictures/14948881_637416349622739403611886741380012486126390415765135331198684823038777.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/14948881_63741634962273940361188674138001248612639041576513533119868482303877713151290_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/14948881_63741634962273940361188674138001248612639041576513533119868482303877713151290_th.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/14948881_79354904773234828401239139346089146991768186237033167360425043715728146510674.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 6,
+          "original": "https://static.tokkobroker.com/original_pictures/14948881_793549047732348284012391393460891469917681862370331673604250437157281.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/14948881_79354904773234828401239139346089146991768186237033167360425043715728146510674_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/14948881_79354904773234828401239139346089146991768186237033167360425043715728146510674_th.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/14948881_82606561319138803684232332318206172592715001830182394106080122375855179344716.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 7,
+          "original": "https://static.tokkobroker.com/original_pictures/14948881_826065613191388036842323323182061725927150018301823941060801223758551.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/14948881_82606561319138803684232332318206172592715001830182394106080122375855179344716_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/14948881_82606561319138803684232332318206172592715001830182394106080122375855179344716_th.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/14948881_70301800689280071735508145347328911645193116646061021161178921233531410658279.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 8,
+          "original": "https://static.tokkobroker.com/original_pictures/14948881_703018006892800717355081453473289116451931166460610211611789212335314.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/14948881_70301800689280071735508145347328911645193116646061021161178921233531410658279_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/14948881_70301800689280071735508145347328911645193116646061021161178921233531410658279_th.jpg"
+        }
+      ],
+      "portal_footer": "",
+      "price_m2_currency": null,
+      "private_area": "0.00",
+      "producer": {
+        "cellphone": "5491124012673",
+        "email": "belenvitale89@gmail.com",
+        "id": 114098,
+        "name": "Belen Vitale",
+        "phone": "",
+        "picture": "https://static.tokkobroker.com/static/img/user.png",
+        "position": ""
+      },
+      "property_condition": "---",
+      "public_url": "https://ficha.info/p/fbaS29dDQsFhLva",
+      "publication_title": "Departamento en Villa Ballester",
+      "quality_level": null,
+      "real_address": "Belgrano 4967 5° B - Villa Ballester",
+      "reference_code": "DAP14948881",
+      "rent_price_m2": null,
+      "rich_description": "<div><span style=\"font-weight: bold;\">VENTA DEPARTAMENTO 2 AMBIENTES CON BALCÓN – EXCELENTE ESTADO – VILLA BALLESTER</span><div><br></div><div>Departamento de 2 ambientes ubicado en quinto piso, sobre calle Belgrano 4967, en una zona residencial con entorno comercial y excelente conectividad.</div><div><br></div><div>La propiedad se encuentra en excelente estado de conservación y cuenta con cocina integrada, generando un ambiente funcional y cómodo.</div><div><br></div><div><span style=\"text-decoration-line: underline;\">CARACTERÍSTICAS:</span></div><div><br></div><div>* Living comedor.</div><div>* Cocina integrada.</div><div>* 1 dormitorio.</div><div>* Balcón.</div><div>* Ubicado en 5.º piso.</div><div>* Excelente estado general.</div><div><br></div><div>SUPERFICIES:</div><div><br></div><div>* Superficie cubierta: 44 m².</div><div>* Superficie de balcón: 4 m².</div><div>* Superficie total: 48 m².</div><div><br></div><div>UBICACIÓN Y ENTORNO:</div><div><br></div><div>Situado en una zona estratégica de Villa Ballester, con cercanía al centro comercial, locales gastronómicos, supermercados, bancos, colegios y diferentes servicios.</div><div><br></div><div>A pocos minutos de la estación Villa Ballester del Ferrocarril Mitre y con acceso a diversas líneas de transporte público.</div><div><br></div><div>Una propiedad ideal tanto para vivienda propia como para inversión, en una ubicación que combina comodidad, servicios y conectividad.</div><div><br></div><div>CONSULTANOS PARA COORDINAR UNA VISITA.</div><div><br></div></div>                \r\n\r\n            ",
+      "roofed_surface": "44.00",
+      "room_amount": 2,
+      "sale_price_m2": null,
+      "semiroofed_surface": "4.00",
+      "seo_description": "",
+      "seo_keywords": "",
+      "situation": "Vacía ",
+      "status": 2,
+      "suite_amount": 1,
+      "suites_with_closets": 0,
+      "surface": "0.00",
+      "surface_measurement": "M2",
+      "tags": [
+        {
+          "id": 1,
+          "name": "Agua Corriente",
+          "type": 1
+        },
+        {
+          "id": 5,
+          "name": "Electricidad",
+          "type": 1
+        },
+        {
+          "id": 6,
+          "name": "Pavimento",
+          "type": 1
+        },
+        {
+          "id": 1443,
+          "name": "Agua Potable",
+          "type": 1
+        },
+        {
+          "id": 1573,
+          "name": "Alumbrado público",
+          "type": 1
+        }
+      ],
+      "toilet_amount": 0,
+      "total_area": "0.00",
+      "total_suites": 0,
+      "total_surface": "48.00",
+      "transaction_requirements": "",
+      "tv_rooms": 0,
+      "type": {
+        "code": "AP",
+        "id": 2,
+        "name": "Departamento"
+      },
+      "uncovered_parking_lot": 0,
+      "unroofed_surface": "0.00",
+      "videos": [],
+      "web_price": true,
+      "zip_code": null,
+      "zonification": "",
+      "_last_changed": "2026-12-09T19:42:33",
+      "enhanced_description": "<h3>Departamento 2 Ambientes con Balcón</h3>\n\n<p>Departamento ubicado en quinto piso, sobre calle Belgrano 4967, en una zona residencial con entorno comercial y excelente conectividad. La propiedad se encuentra en excelente estado de conservación y cuenta con cocina integrada, generando un ambiente funcional y cómodo.</p>\n\n<h3>Características</h3>\n\n<ul>\n<li>Living comedor</li>\n<li>Cocina integrada</li>\n<li>1 dormitorio</li>\n<li>Balcón</li>\n<li>Ubicado en 5º piso</li>\n<li>Excelente estado general</li>\n</ul>\n\n<h3>Superficies</h3>\n\n<ul>\n<li>Superficie cubierta: 44 m²</li>\n<li>Superficie de balcón: 4 m²</li>\n<li>Superficie total: 48 m²</li>\n</ul>\n\n<h3>Ubicación y Entorno</h3>\n\n<p>Situado en una zona estratégica de Villa Ballester, con cercanía al centro comercial, locales gastronómicos, supermercados, bancos, colegios y diferentes servicios. A pocos minutos de la estación Villa Ballester del Ferrocarril Mitre y con acceso a diversas líneas de transporte público.</p>\n\n<p>Una propiedad ideal tanto para vivienda propia como para inversión, en una ubicación que combina comodidad, servicios y conectividad.</p>"
     }
   ]
 }

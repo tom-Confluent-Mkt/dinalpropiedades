@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastSync": "2026-12-09T19:46:34.284Z"
+    "lastSync": "2026-12-10T21:42:46.586Z"
   },
   "objects": [
     {
@@ -2275,7 +2275,7 @@
             "other_email": "",
             "other_phone": "",
             "phone": "+54 9 2233 42-4988",
-            "updated_at": "2026-11-25T13:44:01",
+            "updated_at": "2026-12-10T16:17:17",
             "work_email": "obrasdemar@gmail.com"
           }
         ],
@@ -25044,7 +25044,7 @@
             "other_email": "",
             "other_phone": "",
             "phone": "+54 9 2233 42-4988",
-            "updated_at": "2026-11-25T13:44:01",
+            "updated_at": "2026-12-10T16:17:17",
             "work_email": "obrasdemar@gmail.com"
           }
         ],
@@ -29425,7 +29425,7 @@
             "other_email": "",
             "other_phone": "",
             "phone": "+54 9 2233 42-4988",
-            "updated_at": "2026-11-25T13:44:01",
+            "updated_at": "2026-12-10T16:17:17",
             "work_email": "obrasdemar@gmail.com"
           }
         ],
@@ -29775,6 +29775,1459 @@
       "zip_code": null,
       "zonification": "0",
       "enhanced_description": "<h3>Descripción General</h3>\n<p>Departamento de 2 ambientes ubicado en el noveno piso, unidad C, del edificio Punta de Arenas XI, sobre Avenida de los Trabajadores 2001, en Mar del Plata.</p>\n\n<h3>Características de la Unidad</h3>\n<ul>\n<li>Departamento de 2 ambientes</li>\n<li>Ubicación al contrafrente</li>\n<li>Noveno piso, unidad C</li>\n<li>Superficie cubierta: 45 m²</li>\n<li>Superficie descubierta: 5 m²</li>\n<li>Superficie total: 53,28 m²</li>\n</ul>"
+    },
+    {
+      "address": "Las Heras 2421",
+      "address_complement": "",
+      "age": 0,
+      "apartment_door": "A",
+      "appartments_per_floor": 6,
+      "bathroom_amount": 0,
+      "block_number": "",
+      "branch": {
+        "address": "Guemes 2305",
+        "alternative_phone": "3424988",
+        "alternative_phone_area": "223",
+        "alternative_phone_country_code": "+549",
+        "alternative_phone_extension": "",
+        "branch_type": "Internal",
+        "contact_time": "9 am a 18 pm",
+        "created_date": "2024-11-25T18:36:01",
+        "deleted_at": null,
+        "display_name": "obras de mar",
+        "email": "ventas@obrasdemar.com",
+        "geo_lat": "-38.0109258",
+        "geo_long": "-57.53803889999999",
+        "gm_location_type": "ROOFTOP",
+        "id": 79172,
+        "is_default": true,
+        "logo": "https://static.tokkobroker.com/logos/49206/49206_29002193834799897160660037110338092315464097890775023546780372633133923535421.jpg",
+        "name": "Guemes 2305",
+        "pdf_footer_text": "",
+        "phone": "3424988",
+        "phone_area": "223",
+        "phone_country_code": "+54",
+        "phone_extension": null,
+        "use_pdf_footer": false
+      },
+      "building": "",
+      "cleaning_tax": "0.00",
+      "common_area": "0.00",
+      "covered_parking_lot": 0,
+      "created_at": "2026-12-10T12:22:30",
+      "credit_eligible": "No especificado",
+      "custom1": "0.00",
+      "custom_tags": [],
+      "deleted_at": "2026-12-10T19:10:36",
+      "depth_measure": "0.00",
+      "description": "                                                PUNTA DE ARENAS XII – DEPARTAMENTO AL FRENTE EN PISO 3 CON VISTAS + COCHERA\nDisfrutá de la luminosidad y las vistas abiertas que ofrece este departamento ubicado al frente, en el noveno piso de Punta de Arenas XII. Una unidad que combina diseño contemporáneo, espacios funcionales y una excelente entrada de luz natural.\nEl living-comedor se integra con la cocina, generando un ambiente cómodo y práctico para la vida cotidiana. La cocina cuenta con muebles de calidad y terminaciones modernas. El dormitorio dispone de placard y el baño completo incorpora materiales y detalles cuidadosamente seleccionados.\nEl edificio fue concebido para ofrecer espacios que complementan la vida diaria. Cuenta con terraza verde, SUM y espacio de coworking, ideales para disfrutar de momentos de descanso, encuentros sociales o desarrollar actividades laborales.\nUbicado sobre Las Heras 2421, en una de las zonas más buscadas de Mar del Plata, Punta de Arenas XII ofrece cercanía al mar, al centro comercial Güemes y a una amplia propuesta gastronómica y de servicios.\nUna propuesta que combina ubicación, diseño y espacios comunes, ideal tanto para vivir como para invertir en Mar del Plata.\nINCLUYE COCHERA.\n\n            \n\n            \n\n            \r\n\r\n            ",
+      "development": {
+        "address": "Las Heras 2421",
+        "branch": {
+          "address": "Guemes 2305",
+          "alternative_phone": "3424988",
+          "alternative_phone_area": "223",
+          "alternative_phone_country_code": "+549",
+          "alternative_phone_extension": "",
+          "branch_type": "Internal",
+          "contact_time": "9 am a 18 pm",
+          "created_date": "2024-11-25T18:36:01",
+          "deleted_at": null,
+          "display_name": "obras de mar",
+          "email": "ventas@obrasdemar.com",
+          "geo_lat": "-38.0109258",
+          "geo_long": "-57.53803889999999",
+          "gm_location_type": "ROOFTOP",
+          "id": 79172,
+          "is_default": true,
+          "logo": "https://static.tokkobroker.com/logos/49206/49206_29002193834799897160660037110338092315464097890775023546780372633133923535421.jpg",
+          "name": "Guemes 2305",
+          "pdf_footer_text": "",
+          "phone": "3424988",
+          "phone_area": "223",
+          "phone_country_code": "+54",
+          "phone_extension": null,
+          "use_pdf_footer": false
+        },
+        "construction_date": null,
+        "construction_status": 4,
+        "custom_tags": [],
+        "deleted_at": "2026-11-04T17:49:19",
+        "description": "PUNTA DE ARENAS XII – DISEÑO Y UBICACIÓN ESTRATÉGICA EN ZONA ALDREY\n\nPunta de Arenas XII es un moderno desarrollo residencial actualmente en construcción, ubicado en Las Heras 2421, en Zona Aldrey, uno de los sectores más consolidados y buscados de Mar del Plata.\n\nSu ubicación combina la tranquilidad de un entorno residencial con la cercanía al Paseo Aldrey, el corredor comercial Güemes, las playas y una amplia oferta gastronómica, comercial y de servicios.\n\nEL PROYECTO\n\nEl desarrollo contempla departamentos de 1, 2 y 3 ambientes, incluyendo tipologías en dúplex, diseñados para ofrecer espacios funcionales, distribuciones bien aprovechadas y excelente luminosidad natural.\n\nSus amplios ventanales, balcones y terminaciones de calidad conforman una propuesta arquitectónica contemporánea, pensada para combinar diseño, confort y funcionalidad.\n\nTodas las unidades cuentan con balcón e instalación para parrilla individual, incorporando un espacio exterior propio.\n\nCARACTERÍSTICAS Y TERMINACIONES\n\n* ESTRUCTURA Y CERRAMIENTOS\n\nEstructura de hormigón armado y cerramientos exteriores con aislación hidrófuga. Terminaciones exteriores con pintura plástica y paredes y cielorrasos interiores de yeso.\n\n* ABERTURAS\n\nAberturas con Doble Vidrio Hermético (DVH). Puertas de ingreso de primera calidad, reforzadas con mirilla y cerradura de seguridad.\n\n* CLIMATIZACIÓN E INSTALACIONES\n\nInstalación prevista para la colocación de aire acondicionado en estar y dormitorio, con previsión de drenajes. Cañerías para cable e internet e instalación de agua fría y caliente mediante sistema de termofusión.\n\n* PISOS Y REVESTIMIENTOS\n\nPisos de porcelanato en estar-comedor, baño y cocina. En los dormitorios, porcelanatos de primera calidad símil madera. Balcones con pisos cerámicos.\n\n* COCINAS\n\nEquipamiento completo con muebles altos y bajos, horno y anafe de primera calidad, mesada de cuarzo, bacha doble de acero inoxidable y grifería monocomando.\n\n* BAÑOS\n\nBaños equipados con ducha y mampara, vanitory, accesorios, griferías, espejos y revestimientos en porcelanato. Los dormitorios cuentan además con frentes de placard de piso a techo e interiores.\n\n* CONFORT ADICIONAL\n\nPortero eléctrico visor con cámara y parrillas individuales a gas en los balcones.\n\n* ACCESIBILIDAD Y ESPACIOS COMUNES\n\nEl edificio dispone de cocheras en subsuelo y planta baja, dos ascensores de última generación y un SUM ubicado en el último piso, ideal para reuniones y encuentros.\n\nUBICACIÓN Y ENTORNO\n\nPunta de Arenas XII se encuentra en una ubicación privilegiada de Zona Aldrey, con cercanía al Paseo Aldrey, el corredor comercial Güemes, el mar y una variada oferta gastronómica, comercial y de servicios.\n\nSu entorno permite combinar la vida residencial con la comodidad de tener cerca algunos de los principales puntos de interés de Mar del Plata.\n\nUNA PROPUESTA PARA VIVIR E INVERTIR\n\nPunta de Arenas XII representa una alternativa tanto para quienes buscan una vivienda permanente o una segunda residencia como para quienes desean invertir en un desarrollo en construcción, en una ubicación estratégica de la ciudad.\n\nUn proyecto que integra diseño contemporáneo, calidad constructiva y una ubicación de gran atractivo en Mar del Plata.\n\nUBICACIÓN\n\nLas Heras 2421 – Zona Aldrey, Mar del Plata.",
+        "display_on_web": true,
+        "excel_extra_headers": "[]",
+        "fake_address": "",
+        "files": [],
+        "financing_details": "FINANCIACIÓN DIRECTA\n\nEn Dinal ofrecemos distintas alternativas para que puedas acceder a tu unidad según tu disponibilidad y el momento de la obra.\n\nAnticipo + financiación directa en 30, 60 o hasta 120 cuotas.\n\nTambién contamos con condiciones especiales para operaciones de contado, planes cortos y adelanto de cuotas.\n\nCada emprendimiento y cada unidad puede tener distintas alternativas de financiación.\n\nConsultanos y armamos juntos la opción que mejor se adapte a vos.",
+        "geo_lat": "-38.0098452",
+        "geo_long": "-57.5429014",
+        "id": 94529,
+        "is_starred_on_web": false,
+        "links": [],
+        "location": {
+          "divisions": [],
+          "full_location": "Argentina | Costa Atlantica | Mar Del Plata | Guemes",
+          "id": 81269,
+          "name": "Guemes",
+          "parent_division": "/api/v1/location/26624/",
+          "short_location": "Costa Atlantica | Mar Del Plata | Guemes",
+          "state": null,
+          "type": "Barrio",
+          "weight": 1349,
+          "zip_code": null
+        },
+        "name": "Punta de Arenas XII - Las Heras 2421",
+        "photos": [
+          {
+            "description": null,
+            "image": "https://static.tokkobroker.com/dev_pictures/94529_25318063698582746206398461856446622627737224796255402674266699678896497623781.jpg",
+            "is_blueprint": false,
+            "is_front_cover": true,
+            "order": 0,
+            "original": "https://static.tokkobroker.com/dev_original_pictures/94529_25318063698582746206398461856446622627737224796255402674266699678896497623781.jpg",
+            "social_media_url": "https://static.tokkobroker.com/sm_pics/94529_25318063698582746206398461856446622627737224796255402674266699678896497623781_og.jpg",
+            "thumb": "https://static.tokkobroker.com/dev_thumbs/94529_25318063698582746206398461856446622627737224796255402674266699678896497623781_thumb.jpg"
+          },
+          {
+            "description": null,
+            "image": "https://static.tokkobroker.com/dev_pictures/94529_111201259108018245021451760744748141283869650617998415458580863031931145073228.jpg",
+            "is_blueprint": false,
+            "is_front_cover": false,
+            "order": 1,
+            "original": "https://static.tokkobroker.com/dev_original_pictures/94529_111201259108018245021451760744748141283869650617998415458580863031931145073228.jpg",
+            "social_media_url": "https://static.tokkobroker.com/sm_pics/94529_111201259108018245021451760744748141283869650617998415458580863031931145073228_og.jpg",
+            "thumb": "https://static.tokkobroker.com/dev_thumbs/94529_111201259108018245021451760744748141283869650617998415458580863031931145073228_thumb.jpg"
+          },
+          {
+            "description": null,
+            "image": "https://static.tokkobroker.com/dev_pictures/94529_25598390827450833888073824017567302404331297784409346707470743445734693357133.jpg",
+            "is_blueprint": false,
+            "is_front_cover": false,
+            "order": 2,
+            "original": "https://static.tokkobroker.com/dev_original_pictures/94529_25598390827450833888073824017567302404331297784409346707470743445734693357133.jpg",
+            "social_media_url": "https://static.tokkobroker.com/sm_pics/94529_25598390827450833888073824017567302404331297784409346707470743445734693357133_og.jpg",
+            "thumb": "https://static.tokkobroker.com/dev_thumbs/94529_25598390827450833888073824017567302404331297784409346707470743445734693357133_thumb.jpg"
+          },
+          {
+            "description": null,
+            "image": "https://static.tokkobroker.com/dev_pictures/94529_66580419271439551830839759554522262969781582709309236946542663655619561925900.jpg",
+            "is_blueprint": false,
+            "is_front_cover": false,
+            "order": 3,
+            "original": "https://static.tokkobroker.com/dev_original_pictures/94529_66580419271439551830839759554522262969781582709309236946542663655619561925900.jpg",
+            "social_media_url": "https://static.tokkobroker.com/sm_pics/94529_66580419271439551830839759554522262969781582709309236946542663655619561925900_og.jpg",
+            "thumb": "https://static.tokkobroker.com/dev_thumbs/94529_66580419271439551830839759554522262969781582709309236946542663655619561925900_thumb.jpg"
+          },
+          {
+            "description": null,
+            "image": "https://static.tokkobroker.com/dev_pictures/94529_52247813246227124726434124761073317816598789303408710636847496849740619718979.jpg",
+            "is_blueprint": false,
+            "is_front_cover": false,
+            "order": 4,
+            "original": "https://static.tokkobroker.com/dev_original_pictures/94529_52247813246227124726434124761073317816598789303408710636847496849740619718979.jpg",
+            "social_media_url": "https://static.tokkobroker.com/sm_pics/94529_52247813246227124726434124761073317816598789303408710636847496849740619718979_og.jpg",
+            "thumb": "https://static.tokkobroker.com/dev_thumbs/94529_52247813246227124726434124761073317816598789303408710636847496849740619718979_thumb.jpg"
+          },
+          {
+            "description": null,
+            "image": "https://static.tokkobroker.com/dev_pictures/94529_11388171227180401768721931783507944371400548806792795226252407686657725448061.jpg",
+            "is_blueprint": false,
+            "is_front_cover": false,
+            "order": 5,
+            "original": "https://static.tokkobroker.com/dev_original_pictures/94529_11388171227180401768721931783507944371400548806792795226252407686657725448061.jpg",
+            "social_media_url": "https://static.tokkobroker.com/sm_pics/94529_11388171227180401768721931783507944371400548806792795226252407686657725448061_og.jpg",
+            "thumb": "https://static.tokkobroker.com/dev_thumbs/94529_11388171227180401768721931783507944371400548806792795226252407686657725448061_thumb.jpg"
+          },
+          {
+            "description": null,
+            "image": "https://static.tokkobroker.com/dev_pictures/94529_28488056371124085923411477514198006065253662278813126330756336486473415820896.jpg",
+            "is_blueprint": false,
+            "is_front_cover": false,
+            "order": 6,
+            "original": "https://static.tokkobroker.com/dev_original_pictures/94529_28488056371124085923411477514198006065253662278813126330756336486473415820896.jpg",
+            "social_media_url": "https://static.tokkobroker.com/sm_pics/94529_28488056371124085923411477514198006065253662278813126330756336486473415820896_og.jpg",
+            "thumb": "https://static.tokkobroker.com/dev_thumbs/94529_28488056371124085923411477514198006065253662278813126330756336486473415820896_thumb.jpg"
+          },
+          {
+            "description": null,
+            "image": "https://static.tokkobroker.com/dev_pictures/94529_82532427551565006099831558984339984505935897646995465066031824571748298130865.jpg",
+            "is_blueprint": false,
+            "is_front_cover": false,
+            "order": 8,
+            "original": "https://static.tokkobroker.com/dev_original_pictures/94529_82532427551565006099831558984339984505935897646995465066031824571748298130865.jpg",
+            "social_media_url": "https://static.tokkobroker.com/sm_pics/94529_82532427551565006099831558984339984505935897646995465066031824571748298130865_og.jpg",
+            "thumb": "https://static.tokkobroker.com/dev_thumbs/94529_82532427551565006099831558984339984505935897646995465066031824571748298130865_thumb.jpg"
+          }
+        ],
+        "publication_title": "Edificio en Guemes",
+        "reference_code": "OBU94529",
+        "resource_uri": "/api/v1/development/94529/",
+        "tags": [
+          {
+            "id": 1,
+            "name": "Agua Corriente",
+            "type": 1
+          },
+          {
+            "id": 2,
+            "name": "Cloaca",
+            "type": 1
+          },
+          {
+            "id": 3,
+            "name": "Gas Natural",
+            "type": 1
+          },
+          {
+            "id": 4,
+            "name": "Internet",
+            "type": 1
+          },
+          {
+            "id": 5,
+            "name": "Electricidad",
+            "type": 1
+          },
+          {
+            "id": 6,
+            "name": "Pavimento",
+            "type": 1
+          },
+          {
+            "id": 7,
+            "name": "Teléfono",
+            "type": 1
+          },
+          {
+            "id": 8,
+            "name": "Cable",
+            "type": 1
+          },
+          {
+            "id": 31,
+            "name": "Calefacción",
+            "type": 3
+          },
+          {
+            "id": 35,
+            "name": "Parrilla",
+            "type": 3
+          },
+          {
+            "id": 41,
+            "name": "SUM",
+            "type": 3
+          },
+          {
+            "id": 203,
+            "name": "Preinstalación de aire acondicionado",
+            "type": 3
+          },
+          {
+            "id": 931,
+            "name": "Potencial alto para alquilar",
+            "type": 9
+          },
+          {
+            "id": 1248,
+            "name": "En construcción",
+            "type": 3
+          },
+          {
+            "id": 1512,
+            "name": "Calefacción individual",
+            "type": 3
+          },
+          {
+            "id": 1514,
+            "name": "Calefacción por radiadores",
+            "type": 3
+          },
+          {
+            "id": 1529,
+            "name": "Venta Directa",
+            "type": 9
+          },
+          {
+            "id": 1839,
+            "name": "Financiado",
+            "type": 9
+          }
+        ],
+        "type": {
+          "code": "BU",
+          "id": 2,
+          "name": "Edificio"
+        },
+        "users_in_charge": {
+          "cellphone": " 5491158510184",
+          "email": "obrasdemar@gmail.com",
+          "id": 122255,
+          "name": "Obras De Mar",
+          "phone": " 5491158510184",
+          "picture": "https://static.tokkobroker.com/static/img/user.png",
+          "position": ""
+        },
+        "videos": [],
+        "web_url": "http://www.dinal.com.ar"
+      },
+      "development_excel_extra_data": "[]",
+      "dining_room": 0,
+      "disposition": "Frente",
+      "down_payment": "0.00",
+      "expenses": 0,
+      "extra_attributes": [
+        {
+          "is_expenditure": false,
+          "is_measure": true,
+          "name": "Ambientes",
+          "value": ""
+        },
+        {
+          "is_expenditure": true,
+          "is_measure": false,
+          "name": "Piso",
+          "value": ""
+        },
+        {
+          "is_expenditure": true,
+          "is_measure": false,
+          "name": "Unidad",
+          "value": ""
+        }
+      ],
+      "fake_address": "Las Heras 2421",
+      "files": [],
+      "fire_insurance_cost": "0.00",
+      "floor": "4",
+      "floors_amount": 0,
+      "front_measure": "0.00",
+      "geo_lat": "-38.0098452",
+      "geo_long": "-57.5429014",
+      "gm_location_type": "RANGE_INTERPOLATED",
+      "guests_amount": 0,
+      "has_temporary_rent": false,
+      "id": 14950437,
+      "internal_data": {
+        "commission": "",
+        "cotization_users": [],
+        "internal_comments": "",
+        "key_location": "Unknown",
+        "legally_checked": 3,
+        "legally_checked_text": "",
+        "maintenance_user": "",
+        "network_information": "",
+        "producer_comision": "0.00",
+        "property_owners": [
+          {
+            "birthdate": null,
+            "cellphone": "+54 9 2233 42-4988",
+            "created_at": "2025-02-20T17:03:37",
+            "document_number": "",
+            "email": "obrasdemar@gmail.com",
+            "id": 50627939,
+            "name": "Dinal Obras de Mar",
+            "other_email": "",
+            "other_phone": "",
+            "phone": "+54 9 2233 42-4988",
+            "updated_at": "2026-12-10T16:17:17",
+            "work_email": "obrasdemar@gmail.com"
+          }
+        ],
+        "transaction_requirements": ""
+      },
+      "iptu": 0,
+      "iptu_type": "No informado",
+      "is_denounced": false,
+      "is_starred_on_web": false,
+      "lead_receiver_user": {
+        "cellphone": "",
+        "email": "laura@obrasdemar.com",
+        "id": 122960,
+        "name": "Laura Suarez",
+        "phone": "",
+        "picture": "https://static.tokkobroker.com/static/img/user_disabled.png",
+        "position": ""
+      },
+      "legally_checked": "Desconocido",
+      "links": [],
+      "livable_area": "0.00",
+      "living_amount": 0,
+      "location": {
+        "divisions": [],
+        "full_location": "Argentina | Costa Atlantica | Mar Del Plata | Terminal Vieja",
+        "id": 102438,
+        "name": "Terminal Vieja",
+        "parent_division": "/api/v1/location/26624/",
+        "short_location": "Costa Atlantica | Mar Del Plata | Terminal Vieja",
+        "state": null,
+        "type": "Barrio",
+        "weight": 311,
+        "zip_code": null
+      },
+      "location_level": null,
+      "lot_number": "",
+      "occupation": [],
+      "operations": [
+        {
+          "operation_id": 1,
+          "operation_type": "Venta",
+          "prices": [
+            {
+              "currency": "USD",
+              "is_promotional": false,
+              "period": 0,
+              "price": 156000
+            }
+          ]
+        }
+      ],
+      "orientation": "Este",
+      "parking_lot_amount": 0,
+      "parking_lot_condition": null,
+      "parking_lot_type": null,
+      "photos": [
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/14950437_24981129743774941722569232701884652550943896131844223508153178597405779145323.jpg",
+          "is_blueprint": false,
+          "is_front_cover": true,
+          "order": 1,
+          "original": "https://static.tokkobroker.com/original_pictures/14950437_249811297437749417225692327018846525509438961318442235081531785974057.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/258566402_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/14950437_24981129743774941722569232701884652550943896131844223508153178597405779145323_th.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/14950437_29160169577952287285567801965296396078976009323931502705547111738361694232231.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 0,
+          "original": "https://static.tokkobroker.com/original_pictures/14950437_291601695779522872855678019652963960789760093239315027055471117383616.jpg",
+          "social_media_url": null,
+          "thumb": "https://static.tokkobroker.com/thumbs/14950437_29160169577952287285567801965296396078976009323931502705547111738361694232231_th.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/14950437_99622876030398651346169976654163542419903633319594836935840822504145542591575.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 2,
+          "original": "https://static.tokkobroker.com/original_pictures/14950437_996228760303986513461699766541635424199036333195948369358408225041455.jpg",
+          "social_media_url": null,
+          "thumb": "https://static.tokkobroker.com/thumbs/14950437_99622876030398651346169976654163542419903633319594836935840822504145542591575_th.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/14950437_104084149469985727436737379248175155670518053738402382156452291009624659182979.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 3,
+          "original": "https://static.tokkobroker.com/original_pictures/14950437_104084149469985727436737379248175155670518053738402382156452291009624.jpg",
+          "social_media_url": null,
+          "thumb": "https://static.tokkobroker.com/thumbs/14950437_104084149469985727436737379248175155670518053738402382156452291009624659182979_t.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/14950437_110598775447621653773236177556202544576493970085762014456225725323784901756191.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 4,
+          "original": "https://static.tokkobroker.com/original_pictures/14950437_110598775447621653773236177556202544576493970085762014456225725323784.jpg",
+          "social_media_url": null,
+          "thumb": "https://static.tokkobroker.com/thumbs/14950437_110598775447621653773236177556202544576493970085762014456225725323784901756191_t.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/14950437_64461981818353292258792620024395856318459753760235395445200652099793834269633.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 5,
+          "original": "https://static.tokkobroker.com/original_pictures/14950437_644619818183532922587926200243958563184597537602353954452006520997938.jpg",
+          "social_media_url": null,
+          "thumb": "https://static.tokkobroker.com/thumbs/14950437_64461981818353292258792620024395856318459753760235395445200652099793834269633_th.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/14950437_6314680442428093377670481751844500748042270489351086658779164963425438677915.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 6,
+          "original": "https://static.tokkobroker.com/original_pictures/14950437_631468044242809337767048175184450074804227048935108665877916496342543.jpg",
+          "social_media_url": null,
+          "thumb": "https://static.tokkobroker.com/thumbs/14950437_6314680442428093377670481751844500748042270489351086658779164963425438677915_thu.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/14950437_28582825683430754706540917671484224644459198038209116702083821233566058817438.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 7,
+          "original": "https://static.tokkobroker.com/original_pictures/14950437_285828256834307547065409176714842246444591980382091167020838212335660.jpg",
+          "social_media_url": null,
+          "thumb": "https://static.tokkobroker.com/thumbs/14950437_28582825683430754706540917671484224644459198038209116702083821233566058817438_th.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/14950437_93383791607139600601463740065690082079390319946569882916241757470108230985362.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 8,
+          "original": "https://static.tokkobroker.com/original_pictures/14950437_933837916071396006014637400656900820793903199465698829162417574701082.jpg",
+          "social_media_url": null,
+          "thumb": "https://static.tokkobroker.com/thumbs/14950437_93383791607139600601463740065690082079390319946569882916241757470108230985362_th.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/14950437_75869095078998748908370764576327744353623944780486539360368148362010149349001.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 9,
+          "original": "https://static.tokkobroker.com/original_pictures/14950437_758690950789987489083707645763277443536239447804865393603681483620101.jpg",
+          "social_media_url": null,
+          "thumb": "https://static.tokkobroker.com/thumbs/14950437_75869095078998748908370764576327744353623944780486539360368148362010149349001_th.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/14950437_104671636091863076478578303696675448803291068105858813766214746902148232284736.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 10,
+          "original": "https://static.tokkobroker.com/original_pictures/14950437_104671636091863076478578303696675448803291068105858813766214746902148.jpg",
+          "social_media_url": null,
+          "thumb": "https://static.tokkobroker.com/thumbs/14950437_104671636091863076478578303696675448803291068105858813766214746902148232284736_t.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/14950437_13358483051951048865159810535784215620788591530318527799166442423769970358196.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 11,
+          "original": "https://static.tokkobroker.com/original_pictures/14950437_133584830519510488651598105357842156207885915303185277991664424237699.jpg",
+          "social_media_url": null,
+          "thumb": "https://static.tokkobroker.com/thumbs/14950437_13358483051951048865159810535784215620788591530318527799166442423769970358196_th.jpg"
+        }
+      ],
+      "portal_footer": "",
+      "price_m2_currency": null,
+      "private_area": "0.00",
+      "producer": {
+        "cellphone": "",
+        "email": "laura@obrasdemar.com",
+        "id": 122960,
+        "name": "Laura Suarez",
+        "phone": "",
+        "picture": "https://static.tokkobroker.com/static/img/user_disabled.png",
+        "position": ""
+      },
+      "property_condition": "---",
+      "public_url": "https://ficha.info/p/fbaTsfdF9oFgOAa",
+      "publication_title": "3 Ambientes | Las Heras 2421 | Piso 3 | Punta de Arenas XII",
+      "quality_level": null,
+      "real_address": "Las Heras 2421",
+      "reference_code": "OBU94529 AP14950437",
+      "rent_price_m2": null,
+      "rich_description": "                                                <div>PUNTA DE ARENAS XII – DEPARTAMENTO AL FRENTE EN PISO 3 CON VISTAS + COCHERA<div><br></div><div>Disfrutá de la luminosidad y las vistas abiertas que ofrece este departamento ubicado al frente, en el noveno piso de Punta de Arenas XII. Una unidad que combina diseño contemporáneo, espacios funcionales y una excelente entrada de luz natural.</div><div><br></div><div>El living-comedor se integra con la cocina, generando un ambiente cómodo y práctico para la vida cotidiana. La cocina cuenta con muebles de calidad y terminaciones modernas. El dormitorio dispone de placard y el baño completo incorpora materiales y detalles cuidadosamente seleccionados.</div><div><br></div><div>El edificio fue concebido para ofrecer espacios que complementan la vida diaria. Cuenta con terraza verde, SUM y espacio de coworking, ideales para disfrutar de momentos de descanso, encuentros sociales o desarrollar actividades laborales.</div><div><br></div><div>Ubicado sobre Las Heras 2421, en una de las zonas más buscadas de Mar del Plata, Punta de Arenas XII ofrece cercanía al mar, al centro comercial Güemes y a una amplia propuesta gastronómica y de servicios.</div><div><br></div><div>Una propuesta que combina ubicación, diseño y espacios comunes, ideal tanto para vivir como para invertir en Mar del Plata.</div><div><br></div><div>INCLUYE COCHERA.</div><div><br></div></div><br>            <br><br>            <br><br>            \r\n\r\n            ",
+      "roofed_surface": "68.30",
+      "room_amount": 3,
+      "sale_price_m2": null,
+      "semiroofed_surface": "0.00",
+      "seo_description": "",
+      "seo_keywords": "",
+      "situation": "---",
+      "status": 2,
+      "suite_amount": 0,
+      "suites_with_closets": 0,
+      "surface": "0.00",
+      "surface_measurement": "M2",
+      "tags": [
+        {
+          "id": 1,
+          "name": "Agua Corriente",
+          "type": 1
+        },
+        {
+          "id": 2,
+          "name": "Cloaca",
+          "type": 1
+        },
+        {
+          "id": 3,
+          "name": "Gas Natural",
+          "type": 1
+        },
+        {
+          "id": 4,
+          "name": "Internet",
+          "type": 1
+        },
+        {
+          "id": 5,
+          "name": "Electricidad",
+          "type": 1
+        },
+        {
+          "id": 6,
+          "name": "Pavimento",
+          "type": 1
+        },
+        {
+          "id": 7,
+          "name": "Teléfono",
+          "type": 1
+        },
+        {
+          "id": 8,
+          "name": "Cable",
+          "type": 1
+        },
+        {
+          "id": 10,
+          "name": "Balcón",
+          "type": 2
+        },
+        {
+          "id": 12,
+          "name": "Cocina",
+          "type": 2
+        },
+        {
+          "id": 22,
+          "name": "Living comedor",
+          "type": 2
+        },
+        {
+          "id": 26,
+          "name": "Toilette",
+          "type": 2
+        },
+        {
+          "id": 35,
+          "name": "Parrilla",
+          "type": 3
+        },
+        {
+          "id": 41,
+          "name": "SUM",
+          "type": 3
+        },
+        {
+          "id": 203,
+          "name": "Preinstalación de aire acondicionado",
+          "type": 3
+        },
+        {
+          "id": 1030,
+          "name": "Cochera subterránea",
+          "type": 3
+        },
+        {
+          "id": 1248,
+          "name": "En construcción",
+          "type": 3
+        },
+        {
+          "id": 1512,
+          "name": "Calefacción individual",
+          "type": 3
+        },
+        {
+          "id": 1514,
+          "name": "Calefacción por radiadores",
+          "type": 3
+        }
+      ],
+      "toilet_amount": 0,
+      "total_area": "0.00",
+      "total_suites": 0,
+      "total_surface": "76.60",
+      "transaction_requirements": "",
+      "tv_rooms": 0,
+      "type": {
+        "code": "AP",
+        "id": 2,
+        "name": "Departamento"
+      },
+      "uncovered_parking_lot": 0,
+      "unroofed_surface": "0.00",
+      "videos": [],
+      "web_price": false,
+      "zip_code": null,
+      "zonification": "",
+      "enhanced_description": "<h3>Descripción General</h3>\n<p>Disfrutá de la luminosidad y las vistas abiertas que ofrece este departamento ubicado al frente, en el noveno piso de Punta de Arenas XII. Una unidad que combina diseño contemporáneo, espacios funcionales y una excelente entrada de luz natural.</p>\n\n<h3>Ambientes</h3>\n<p>El living-comedor se integra con la cocina, generando un ambiente cómodo y práctico para la vida cotidiana. La cocina cuenta con muebles de calidad y terminaciones modernas. El dormitorio dispone de placard y el baño completo incorpora materiales y detalles cuidadosamente seleccionados.</p>\n\n<h3>Amenities del Edificio</h3>\n<p>El edificio fue concebido para ofrecer espacios que complementan la vida diaria.</p>\n<ul>\n<li>Terraza verde</li>\n<li>SUM</li>\n<li>Espacio de coworking</li>\n</ul>\n<p>Ideales para disfrutar de momentos de descanso, encuentros sociales o desarrollar actividades laborales.</p>\n\n<h3>Ubicación</h3>\n<p>Ubicado sobre Las Heras 2421, en una de las zonas más buscadas de Mar del Plata, Punta de Arenas XII ofrece cercanía al mar, al centro comercial Güemes y a una amplia propuesta gastronómica y de servicios.</p>\n\n<h3>Características</h3>\n<ul>\n<li>Departamento al frente</li>\n<li>Piso 9</li>\n<li>Vistas abiertas</li>\n<li>Cochera incluida</li>\n</ul>\n\n<h3>Observaciones</h3>\n<p>Una propuesta que combina ubicación, diseño y espacios comunes, ideal tanto para vivir como para invertir en Mar del Plata.</p>"
+    },
+    {
+      "address": "Avenida de los Trabajadores 2001",
+      "address_complement": "",
+      "age": 0,
+      "apartment_door": "",
+      "appartments_per_floor": 4,
+      "bathroom_amount": 1,
+      "block_number": "",
+      "branch": {
+        "address": "Guemes 2305",
+        "alternative_phone": "3424988",
+        "alternative_phone_area": "223",
+        "alternative_phone_country_code": "+549",
+        "alternative_phone_extension": "",
+        "branch_type": "Internal",
+        "contact_time": "9 am a 18 pm",
+        "created_date": "2024-11-25T18:36:01",
+        "deleted_at": null,
+        "display_name": "obras de mar",
+        "email": "ventas@obrasdemar.com",
+        "geo_lat": "-38.0109258",
+        "geo_long": "-57.53803889999999",
+        "gm_location_type": "ROOFTOP",
+        "id": 79172,
+        "is_default": true,
+        "logo": "https://static.tokkobroker.com/logos/49206/49206_29002193834799897160660037110338092315464097890775023546780372633133923535421.jpg",
+        "name": "Guemes 2305",
+        "pdf_footer_text": "",
+        "phone": "3424988",
+        "phone_area": "223",
+        "phone_country_code": "+54",
+        "phone_extension": null,
+        "use_pdf_footer": false
+      },
+      "building": "",
+      "cleaning_tax": "0.00",
+      "common_area": "0.00",
+      "covered_parking_lot": 0,
+      "created_at": "2026-12-10T16:17:07",
+      "credit_eligible": "Apto crédito",
+      "custom1": "0.00",
+      "custom_tags": [],
+      "deleted_at": "2026-12-10T16:27:09",
+      "depth_measure": "0.00",
+      "description": "# PUNTA DE ARENAS XI – 2 AMBIENTES AL FRENTE. - FINANCIACIÓN A 12 MESES.\nUna propuesta que combina ubicación privilegiada, amplitud y calidad constructiva, en un entorno único frente al mar de Punta Mogotes.\nEste departamento de 2 ambientes cuenta con una superficie total aproximada de 73,9 m² y se destaca por su disposición al frente, con espacios diseñados para aprovechar al máximo la luminosidad natural y la relación directa con el entorno costero.\nLa unidad dispone de una distribución funcional, con ambientes cómodos y una conexión fluida entre los espacios interiores y el exterior. Su balcón permite disfrutar del aire libre y del entorno marítimo, convirtiéndose en un espacio ideal para acompañar la vida cotidiana.\n## CARACTERÍSTICAS DE LA UNIDAD\n- Tipología: 2 ambientes.- Superficie total aproximada: 73,9 m².- Disposición: frente.- Aberturas con Doble Vidrio Hermético (DVH).- Preinstalación de aire acondicionado.- Calefacción por radiadores.- Terminaciones y materiales de primera calidad.\n## CARACTERÍSTICAS DEL EDIFICIO\nPunta de Arenas XI es un edificio en construcción ubicado sobre Avenida de los Trabajadores 2001, en Punta Mogotes, en primera línea frente al mar.\nEl proyecto se distingue por su propuesta arquitectónica, sus amplias superficies vidriadas y sus terminaciones de calidad, priorizando el confort, la luminosidad y el aprovechamiento de cada espacio.\nEntre sus principales características se destacan:\n- Estructura de hormigón armado.- Aberturas exteriores con DVH.- Pisos de porcelanato de primera calidad.- Cocinas equipadas con muebles bajo mesada y alacenas, horno y anafe.- Mesadas de cuarzo y griferías de primera calidad.- Baños completos con mampara y vanitory.- Frentes e interiores de placard en dormitorios.- Instalaciones preparadas para aire acondicionado.- Calefacción por radiadores.- Portero eléctrico visor con cámara.- Cocheras en subsuelo y planta baja.- Quincho y SUM en el último nivel.- Acceso adaptado para personas con movilidad reducida.\n## UBICACIÓN Y ENTORNO\nUbicado en Avenida de los Trabajadores 2001, Punta Mogotes, el edificio ofrece una ubicación privilegiada en primera línea frente al mar.\nSu entorno permite disfrutar de las playas de Punta Mogotes, espacios recreativos y propuestas gastronómicas, combinando tranquilidad, naturaleza y buenos accesos hacia los principales sectores de Mar del Plata.\nUna oportunidad para quienes buscan vivir cerca del mar o invertir en una propiedad con una ubicación diferencial y una propuesta constructiva de calidad.\nPUNTA DE ARENAS XI  Avenida de los Trabajadores 2001 – Punta Mogotes, Mar del Plata.\n## FINANCIACIÓN\nLa unidad cuenta con una alternativa de financiación directa a 12 meses, que permite acceder a la propiedad con mayor flexibilidad y comodidad. Consultanos por las condiciones y alternativas de pago disponibles.\n\n            \r\n\r\n            ",
+      "development": {
+        "address": "Av. de los trabajadores 2001",
+        "branch": {
+          "address": "Guemes 2305",
+          "alternative_phone": "3424988",
+          "alternative_phone_area": "223",
+          "alternative_phone_country_code": "+549",
+          "alternative_phone_extension": "",
+          "branch_type": "Internal",
+          "contact_time": "9 am a 18 pm",
+          "created_date": "2024-11-25T18:36:01",
+          "deleted_at": null,
+          "display_name": "obras de mar",
+          "email": "ventas@obrasdemar.com",
+          "geo_lat": "-38.0109258",
+          "geo_long": "-57.53803889999999",
+          "gm_location_type": "ROOFTOP",
+          "id": 79172,
+          "is_default": true,
+          "logo": "https://static.tokkobroker.com/logos/49206/49206_29002193834799897160660037110338092315464097890775023546780372633133923535421.jpg",
+          "name": "Guemes 2305",
+          "pdf_footer_text": "",
+          "phone": "3424988",
+          "phone_area": "223",
+          "phone_country_code": "+54",
+          "phone_extension": null,
+          "use_pdf_footer": false
+        },
+        "construction_date": null,
+        "construction_status": 4,
+        "custom_tags": [],
+        "deleted_at": "2026-11-04T16:15:45",
+        "description": "PUNTA DE ARENAS XI – VIVIR FRENTE AL MAR EN PUNTA MOGOTES\n\nPunta de Arenas XI es un edificio en construcción ubicado sobre la Avenida de los Trabajadores 2001, en Punta Mogotes, Mar del Plata, en primera línea frente al mar.\n\nSu ubicación permite disfrutar de un entorno abierto, con vistas privilegiadas y cercanía inmediata a las playas de Punta Mogotes, combinando la tranquilidad de la zona sur con buenos accesos y proximidad a servicios, propuestas gastronómicas y espacios recreativos.\n\nEl proyecto se desarrolla con plantas residenciales versátiles y un nivel superior destinado a quincho/SUM de uso común, ofreciendo tipologías funcionales que van desde departamentos de 2 ambientes hasta exclusivas unidades en dúplex de 4 ambientes con bodega y quincho/playroom privado.\n\nLas unidades fueron proyectadas priorizando la amplitud, la luminosidad y la relación directa con el entorno costero. Todas cuentan con balcón, amplias superficies vidriadas y distribuciones inteligentes para aprovechar al máximo cada espacio.\n\n*CARACTERÍSTICAS Y TERMINACIONES*\n\n*ESTRUCTURA Y CERRAMIENTOS*\nHormigón armado con cerramientos exteriores con aislación hidrófuga. Terminaciones exteriores con pintura plástica y látex en paredes y cielorrasos.\n\n*ABERTURAS*\nAberturas exteriores equipadas con Doble Vidrio Hermético (DVH). Puertas de ingreso de primera calidad, reforzadas con mirilla y cerradura de seguridad.\n\n*CLIMATIZACIÓN E INSTALACIONES*\nPrevisión e instalación para la colocación de aire acondicionado en estar y dormitorio con sus respectivos drenajes, cañerías para cable e internet e instalación de agua fría y caliente por termofusión.\n\n*PISOS Y REVESTIMIENTOS*\nPisos de porcelanato en estar-comedor, baño y cocina. En los dormitorios, porcelanatos de primera calidad símil madera. Balcones revestidos con pisos cerámicos.\n\n*COCINAS*\nEquipamiento completo con muebles altos y bajos, artefactos de cocina de primera calidad (horno y anafe), mesada de cuarzo, bacha doble de acero inoxidable y grifería monocomando.\n\n*BAÑOS*\nBaños equipados con ducha y mampara, vanitory, accesorios completos, griferías, espejos y revestimientos en porcelanato. Se suman frentes de placard de piso a techo con interiores en los dormitorios.\n\n*CONFORT ADICIONAL*\nPortero eléctrico visor con cámara y parrillas a gas propias en los departamentos donde corresponde.\n\n*ACCESIBILIDAD Y ESPACIOS COMUNES*\nIngreso peatonal mediante rampa adaptada desde planta baja para personas con movilidad reducida, conectada directamente a los ascensores principales y niveles residenciales.\n\nEl edificio dispone además de cocheras en subsuelo y planta baja, y un área de quincho/SUM en el último nivel.\n\nPor su ubicación frente al mar, la variedad de tipologías y la calidad constructiva integral, Punta de Arenas XI propone una forma diferente de vivir Mar del Plata.\n\nUBICACIÓN\nAvenida de los Trabajadores 2001 – Punta Mogotes, Mar del Plata.\n",
+        "display_on_web": true,
+        "excel_extra_headers": "[]",
+        "fake_address": "",
+        "files": [],
+        "financing_details": "FINANCIACIÓN DIRECTA\n\nEn Dinal ofrecemos distintas alternativas para que puedas acceder a tu unidad según tu disponibilidad y el momento de la obra.\n\nAnticipo + financiación directa en 30, 60 o hasta 120 cuotas.\n\nTambién contamos con condiciones especiales para operaciones de contado, planes cortos y adelanto de cuotas.\n\nCada emprendimiento y cada unidad puede tener distintas alternativas de financiación.\n\nConsultanos y armamos juntos la opción que mejor se adapte a vos.",
+        "geo_lat": "-38.0604707932",
+        "geo_long": "-57.5456077952",
+        "id": 94568,
+        "is_starred_on_web": false,
+        "links": [],
+        "location": {
+          "divisions": [],
+          "full_location": "Argentina | Costa Atlantica | Mar Del Plata | Punta Mogotes",
+          "id": 26682,
+          "name": "Punta Mogotes",
+          "parent_division": "/api/v1/location/26624/",
+          "short_location": "Costa Atlantica | Mar Del Plata | Punta Mogotes",
+          "state": null,
+          "type": "Barrio",
+          "weight": 289,
+          "zip_code": null
+        },
+        "name": "Punta de Arenas XI - Av. De los Trabajadores 2001",
+        "photos": [
+          {
+            "description": null,
+            "image": "https://static.tokkobroker.com/dev_pictures/94568_86041304540038564921179805462815170835909123262799738810053759577554541575631.jpg",
+            "is_blueprint": false,
+            "is_front_cover": true,
+            "order": 0,
+            "original": "https://static.tokkobroker.com/dev_original_pictures/94568_86041304540038564921179805462815170835909123262799738810053759577554541575631.jpg",
+            "social_media_url": "https://static.tokkobroker.com/sm_pics/94568_86041304540038564921179805462815170835909123262799738810053759577554541575631_og.jpg",
+            "thumb": "https://static.tokkobroker.com/dev_thumbs/94568_86041304540038564921179805462815170835909123262799738810053759577554541575631_thumb.jpg"
+          },
+          {
+            "description": null,
+            "image": "https://static.tokkobroker.com/dev_pictures/94568_94920235335362041117181041810837647031510930535355760102355637803931084358449.jpg",
+            "is_blueprint": false,
+            "is_front_cover": false,
+            "order": 1,
+            "original": "https://static.tokkobroker.com/dev_original_pictures/94568_94920235335362041117181041810837647031510930535355760102355637803931084358449.jpg",
+            "social_media_url": "https://static.tokkobroker.com/sm_pics/94568_94920235335362041117181041810837647031510930535355760102355637803931084358449_og.jpg",
+            "thumb": "https://static.tokkobroker.com/dev_thumbs/94568_94920235335362041117181041810837647031510930535355760102355637803931084358449_thumb.jpg"
+          },
+          {
+            "description": null,
+            "image": "https://static.tokkobroker.com/dev_pictures/94568_24889674972250431448858807474889270112861426922692324838011878149398544206543.jpg",
+            "is_blueprint": false,
+            "is_front_cover": false,
+            "order": 2,
+            "original": "https://static.tokkobroker.com/dev_original_pictures/94568_24889674972250431448858807474889270112861426922692324838011878149398544206543.jpg",
+            "social_media_url": "https://static.tokkobroker.com/sm_pics/94568_24889674972250431448858807474889270112861426922692324838011878149398544206543_og.jpg",
+            "thumb": "https://static.tokkobroker.com/dev_thumbs/94568_24889674972250431448858807474889270112861426922692324838011878149398544206543_thumb.jpg"
+          },
+          {
+            "description": null,
+            "image": "https://static.tokkobroker.com/dev_pictures/94568_108231896341817287031182760307468653244072730640377639693880085725682863794107.jpg",
+            "is_blueprint": false,
+            "is_front_cover": false,
+            "order": 3,
+            "original": "https://static.tokkobroker.com/dev_original_pictures/94568_108231896341817287031182760307468653244072730640377639693880085725682863794107.jpg",
+            "social_media_url": "https://static.tokkobroker.com/sm_pics/94568_108231896341817287031182760307468653244072730640377639693880085725682863794107_og.jpg",
+            "thumb": "https://static.tokkobroker.com/dev_thumbs/94568_108231896341817287031182760307468653244072730640377639693880085725682863794107_thumb.jpg"
+          },
+          {
+            "description": null,
+            "image": "https://static.tokkobroker.com/dev_pictures/94568_63739169963158954602737874749140977211993270040130768440447607551475524792401.jpg",
+            "is_blueprint": false,
+            "is_front_cover": false,
+            "order": 4,
+            "original": "https://static.tokkobroker.com/dev_original_pictures/94568_63739169963158954602737874749140977211993270040130768440447607551475524792401.jpg",
+            "social_media_url": "https://static.tokkobroker.com/sm_pics/94568_63739169963158954602737874749140977211993270040130768440447607551475524792401_og.jpg",
+            "thumb": "https://static.tokkobroker.com/dev_thumbs/94568_63739169963158954602737874749140977211993270040130768440447607551475524792401_thumb.jpg"
+          },
+          {
+            "description": null,
+            "image": "https://static.tokkobroker.com/dev_pictures/94568_33044134014700098390422610065544265946620824853627672533029224788689152973579.jpg",
+            "is_blueprint": false,
+            "is_front_cover": false,
+            "order": 5,
+            "original": "https://static.tokkobroker.com/dev_original_pictures/94568_33044134014700098390422610065544265946620824853627672533029224788689152973579.jpg",
+            "social_media_url": "https://static.tokkobroker.com/sm_pics/94568_33044134014700098390422610065544265946620824853627672533029224788689152973579_og.jpg",
+            "thumb": "https://static.tokkobroker.com/dev_thumbs/94568_33044134014700098390422610065544265946620824853627672533029224788689152973579_thumb.jpg"
+          },
+          {
+            "description": null,
+            "image": "https://static.tokkobroker.com/dev_pictures/94568_88425279846815114678201482782224554512464963459635117401171641734611120501253.jpg",
+            "is_blueprint": false,
+            "is_front_cover": false,
+            "order": 6,
+            "original": "https://static.tokkobroker.com/dev_original_pictures/94568_88425279846815114678201482782224554512464963459635117401171641734611120501253.jpg",
+            "social_media_url": "https://static.tokkobroker.com/sm_pics/94568_88425279846815114678201482782224554512464963459635117401171641734611120501253_og.jpg",
+            "thumb": "https://static.tokkobroker.com/dev_thumbs/94568_88425279846815114678201482782224554512464963459635117401171641734611120501253_thumb.jpg"
+          },
+          {
+            "description": null,
+            "image": "https://static.tokkobroker.com/dev_pictures/94568_107919641411630261294748549111838854991530943047834649070526331056062133218134.jpg",
+            "is_blueprint": false,
+            "is_front_cover": false,
+            "order": 7,
+            "original": "https://static.tokkobroker.com/dev_original_pictures/94568_107919641411630261294748549111838854991530943047834649070526331056062133218134.jpg",
+            "social_media_url": "https://static.tokkobroker.com/sm_pics/94568_107919641411630261294748549111838854991530943047834649070526331056062133218134_og.jpg",
+            "thumb": "https://static.tokkobroker.com/dev_thumbs/94568_107919641411630261294748549111838854991530943047834649070526331056062133218134_thumb.jpg"
+          },
+          {
+            "description": null,
+            "image": "https://static.tokkobroker.com/dev_pictures/94568_16982201784602604192823415317218860621727342333815690044963544031559829305422.jpg",
+            "is_blueprint": false,
+            "is_front_cover": false,
+            "order": 8,
+            "original": "https://static.tokkobroker.com/dev_original_pictures/94568_16982201784602604192823415317218860621727342333815690044963544031559829305422.jpg",
+            "social_media_url": "https://static.tokkobroker.com/sm_pics/94568_16982201784602604192823415317218860621727342333815690044963544031559829305422_og.jpg",
+            "thumb": "https://static.tokkobroker.com/dev_thumbs/94568_16982201784602604192823415317218860621727342333815690044963544031559829305422_thumb.jpg"
+          },
+          {
+            "description": null,
+            "image": "https://static.tokkobroker.com/dev_pictures/94568_111138006069966597757617712528925477184367243867695360842163748113397422283360.jpg",
+            "is_blueprint": false,
+            "is_front_cover": false,
+            "order": 9,
+            "original": "https://static.tokkobroker.com/dev_original_pictures/94568_111138006069966597757617712528925477184367243867695360842163748113397422283360.jpg",
+            "social_media_url": "https://static.tokkobroker.com/sm_pics/94568_111138006069966597757617712528925477184367243867695360842163748113397422283360_og.jpg",
+            "thumb": "https://static.tokkobroker.com/dev_thumbs/94568_111138006069966597757617712528925477184367243867695360842163748113397422283360_thumb.jpg"
+          },
+          {
+            "description": null,
+            "image": "https://static.tokkobroker.com/dev_pictures/94568_115254537180400439979329335929060458200149939524570509192382793030615163119572.jpg",
+            "is_blueprint": false,
+            "is_front_cover": false,
+            "order": 10,
+            "original": "https://static.tokkobroker.com/dev_original_pictures/94568_115254537180400439979329335929060458200149939524570509192382793030615163119572.jpg",
+            "social_media_url": "https://static.tokkobroker.com/sm_pics/94568_115254537180400439979329335929060458200149939524570509192382793030615163119572_og.jpg",
+            "thumb": "https://static.tokkobroker.com/dev_thumbs/94568_115254537180400439979329335929060458200149939524570509192382793030615163119572_thumb.jpg"
+          },
+          {
+            "description": null,
+            "image": "https://static.tokkobroker.com/dev_pictures/94568_25733420644011635471820236719013746634075959294400677650235299462094818060338.jpg",
+            "is_blueprint": false,
+            "is_front_cover": false,
+            "order": 11,
+            "original": "https://static.tokkobroker.com/dev_original_pictures/94568_25733420644011635471820236719013746634075959294400677650235299462094818060338.jpg",
+            "social_media_url": "https://static.tokkobroker.com/sm_pics/94568_25733420644011635471820236719013746634075959294400677650235299462094818060338_og.jpg",
+            "thumb": "https://static.tokkobroker.com/dev_thumbs/94568_25733420644011635471820236719013746634075959294400677650235299462094818060338_thumb.jpg"
+          }
+        ],
+        "publication_title": "Edificio en Punta Mogotes",
+        "reference_code": "OBU94568",
+        "resource_uri": "/api/v1/development/94568/",
+        "tags": [
+          {
+            "id": 1,
+            "name": "Agua Corriente",
+            "type": 1
+          },
+          {
+            "id": 2,
+            "name": "Cloaca",
+            "type": 1
+          },
+          {
+            "id": 3,
+            "name": "Gas Natural",
+            "type": 1
+          },
+          {
+            "id": 4,
+            "name": "Internet",
+            "type": 1
+          },
+          {
+            "id": 5,
+            "name": "Electricidad",
+            "type": 1
+          },
+          {
+            "id": 6,
+            "name": "Pavimento",
+            "type": 1
+          },
+          {
+            "id": 7,
+            "name": "Teléfono",
+            "type": 1
+          },
+          {
+            "id": 8,
+            "name": "Cable",
+            "type": 1
+          },
+          {
+            "id": 31,
+            "name": "Calefacción",
+            "type": 3
+          },
+          {
+            "id": 35,
+            "name": "Parrilla",
+            "type": 3
+          },
+          {
+            "id": 36,
+            "name": "Quincho",
+            "type": 3
+          },
+          {
+            "id": 41,
+            "name": "SUM",
+            "type": 3
+          },
+          {
+            "id": 46,
+            "name": "Apto mascotas",
+            "type": 3
+          },
+          {
+            "id": 147,
+            "name": "Caldera",
+            "type": 3
+          },
+          {
+            "id": 203,
+            "name": "Preinstalación de aire acondicionado",
+            "type": 3
+          },
+          {
+            "id": 931,
+            "name": "Potencial alto para alquilar",
+            "type": 9
+          },
+          {
+            "id": 1248,
+            "name": "En construcción",
+            "type": 3
+          },
+          {
+            "id": 1257,
+            "name": "Ventanas doble acristalamiento",
+            "type": 3
+          },
+          {
+            "id": 1390,
+            "name": "Luminoso",
+            "type": 3
+          },
+          {
+            "id": 1443,
+            "name": "Agua Potable",
+            "type": 1
+          },
+          {
+            "id": 1512,
+            "name": "Calefacción individual",
+            "type": 3
+          },
+          {
+            "id": 1514,
+            "name": "Calefacción por radiadores",
+            "type": 3
+          },
+          {
+            "id": 1529,
+            "name": "Venta Directa",
+            "type": 9
+          },
+          {
+            "id": 1573,
+            "name": "Alumbrado público",
+            "type": 1
+          },
+          {
+            "id": 1839,
+            "name": "Financiado",
+            "type": 9
+          }
+        ],
+        "type": {
+          "code": "BU",
+          "id": 2,
+          "name": "Edificio"
+        },
+        "users_in_charge": {
+          "cellphone": "",
+          "email": "laura@obrasdemar.com",
+          "id": 122960,
+          "name": "Laura Suarez",
+          "phone": "",
+          "picture": "https://static.tokkobroker.com/static/img/user_disabled.png",
+          "position": ""
+        },
+        "videos": [],
+        "web_url": "http://www.obrasdemar.com.ar"
+      },
+      "development_excel_extra_data": "[]",
+      "dining_room": 0,
+      "disposition": "Frente",
+      "down_payment": "0.00",
+      "expenses": 0,
+      "extra_attributes": [
+        {
+          "is_expenditure": false,
+          "is_measure": false,
+          "name": "",
+          "value": ""
+        }
+      ],
+      "fake_address": "Avenida de los Trabajadores 2001",
+      "files": [],
+      "fire_insurance_cost": "0.00",
+      "floor": "",
+      "floors_amount": 0,
+      "front_measure": "0.00",
+      "geo_lat": "-38.0604898",
+      "geo_long": "-57.5446422",
+      "gm_location_type": "RANGE_INTERPOLATED",
+      "guests_amount": 0,
+      "has_temporary_rent": false,
+      "id": 14951712,
+      "internal_data": {
+        "commission": "",
+        "cotization_users": [],
+        "internal_comments": "",
+        "key_location": "Unknown",
+        "legally_checked": 3,
+        "legally_checked_text": "",
+        "maintenance_user": "",
+        "network_information": "",
+        "producer_comision": "0.00",
+        "property_owners": [
+          {
+            "birthdate": null,
+            "cellphone": "+54 9 2233 42-4988",
+            "created_at": "2025-02-20T17:03:37",
+            "document_number": "",
+            "email": "obrasdemar@gmail.com",
+            "id": 50627939,
+            "name": "Dinal Obras de Mar",
+            "other_email": "",
+            "other_phone": "",
+            "phone": "+54 9 2233 42-4988",
+            "updated_at": "2026-12-10T16:17:17",
+            "work_email": "obrasdemar@gmail.com"
+          }
+        ],
+        "transaction_requirements": ""
+      },
+      "iptu": 0,
+      "iptu_type": "No informado",
+      "is_denounced": false,
+      "is_starred_on_web": false,
+      "lead_receiver_user": {
+        "cellphone": "",
+        "email": "laura@obrasdemar.com",
+        "id": 122960,
+        "name": "Laura Suarez",
+        "phone": "",
+        "picture": "https://static.tokkobroker.com/static/img/user_disabled.png",
+        "position": ""
+      },
+      "legally_checked": "Desconocido",
+      "links": [],
+      "livable_area": "0.00",
+      "living_amount": 0,
+      "location": {
+        "divisions": [],
+        "full_location": "Argentina | Costa Atlantica | Mar Del Plata | Punta Mogotes",
+        "id": 26682,
+        "name": "Punta Mogotes",
+        "parent_division": "/api/v1/location/26624/",
+        "short_location": "Costa Atlantica | Mar Del Plata | Punta Mogotes",
+        "state": null,
+        "type": "Barrio",
+        "weight": 289,
+        "zip_code": null
+      },
+      "location_level": null,
+      "lot_number": "",
+      "occupation": [],
+      "operations": [
+        {
+          "operation_id": 1,
+          "operation_type": "Venta",
+          "prices": [
+            {
+              "currency": "USD",
+              "is_promotional": false,
+              "period": 0,
+              "price": 150000
+            }
+          ]
+        }
+      ],
+      "orientation": "Sudeste",
+      "parking_lot_amount": 0,
+      "parking_lot_condition": null,
+      "parking_lot_type": null,
+      "photos": [
+        {
+          "description": "vista",
+          "image": "https://static.tokkobroker.com/pictures/14951712_96352552574731744168078719698077769784910494159900060748810956863723420689545.jpg",
+          "is_blueprint": false,
+          "is_front_cover": true,
+          "order": 6,
+          "original": "https://static.tokkobroker.com/original_pictures/14951712_963525525747317441680787196980777697849104941599000607488109568637234.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/258597650_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/14951712_96352552574731744168078719698077769784910494159900060748810956863723420689545_th.jpg"
+        },
+        {
+          "description": "fachada",
+          "image": "https://static.tokkobroker.com/pictures/14951712_107625070429540590405098289179977435277405178552711786646417594382597575877169.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 0,
+          "original": "https://static.tokkobroker.com/original_pictures/14951712_107625070429540590405098289179977435277405178552711786646417594382597.jpg",
+          "social_media_url": null,
+          "thumb": "https://static.tokkobroker.com/thumbs/14951712_107625070429540590405098289179977435277405178552711786646417594382597575877169_t.jpg"
+        },
+        {
+          "description": "habitacion",
+          "image": "https://static.tokkobroker.com/pictures/14951712_4519876566371549107301696393801421908059173305718552503212819288208174671620.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 1,
+          "original": "https://static.tokkobroker.com/original_pictures/14951712_451987656637154910730169639380142190805917330571855250321281928820817.jpg",
+          "social_media_url": null,
+          "thumb": "https://static.tokkobroker.com/thumbs/14951712_4519876566371549107301696393801421908059173305718552503212819288208174671620_thu.jpg"
+        },
+        {
+          "description": "entrada",
+          "image": "https://static.tokkobroker.com/pictures/14951712_114398370516508240465490554904973708319700917922535420893961043867094054678488.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 2,
+          "original": "https://static.tokkobroker.com/original_pictures/14951712_114398370516508240465490554904973708319700917922535420893961043867094.jpg",
+          "social_media_url": null,
+          "thumb": "https://static.tokkobroker.com/thumbs/14951712_114398370516508240465490554904973708319700917922535420893961043867094054678488_t.jpg"
+        },
+        {
+          "description": "Hall",
+          "image": "https://static.tokkobroker.com/pictures/14951712_54501325922432056910027423316259435961680705408714721009848503370995841850216.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 3,
+          "original": "https://static.tokkobroker.com/original_pictures/14951712_545013259224320569100274233162594359616807054087147210098485033709958.jpg",
+          "social_media_url": null,
+          "thumb": "https://static.tokkobroker.com/thumbs/14951712_54501325922432056910027423316259435961680705408714721009848503370995841850216_th.jpg"
+        },
+        {
+          "description": "Linving",
+          "image": "https://static.tokkobroker.com/pictures/14951712_25844985594095364841764540123070432729196506831139350933843169649498875182047.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 4,
+          "original": "https://static.tokkobroker.com/original_pictures/14951712_258449855940953648417645401230704327291965068311393509338431696494988.jpg",
+          "social_media_url": null,
+          "thumb": "https://static.tokkobroker.com/thumbs/14951712_25844985594095364841764540123070432729196506831139350933843169649498875182047_th.jpg"
+        },
+        {
+          "description": "cocina",
+          "image": "https://static.tokkobroker.com/pictures/14951712_99275670725410516021409238441252376173988186358331743210349106062748381196932.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 5,
+          "original": "https://static.tokkobroker.com/original_pictures/14951712_992756707254105160214092384412523761739881863583317432103491060627483.jpg",
+          "social_media_url": null,
+          "thumb": "https://static.tokkobroker.com/thumbs/14951712_99275670725410516021409238441252376173988186358331743210349106062748381196932_th.jpg"
+        },
+        {
+          "description": "sum",
+          "image": "https://static.tokkobroker.com/pictures/14951712_18077336812028141769562124543074045662935936367881716505061843279703171388512.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 7,
+          "original": "https://static.tokkobroker.com/original_pictures/14951712_180773368120281417695621245430740456629359363678817165050618432797031.jpg",
+          "social_media_url": null,
+          "thumb": "https://static.tokkobroker.com/thumbs/14951712_18077336812028141769562124543074045662935936367881716505061843279703171388512_th.jpg"
+        },
+        {
+          "description": "planta",
+          "image": "https://static.tokkobroker.com/pictures/14951712_50793274943181711887780371840804001292477656606880395170041135142038626364496.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 8,
+          "original": "https://static.tokkobroker.com/original_pictures/14951712_507932749431817118877803718408040012924776566068803951700411351420386.jpg",
+          "social_media_url": null,
+          "thumb": "https://static.tokkobroker.com/thumbs/14951712_50793274943181711887780371840804001292477656606880395170041135142038626364496_th.jpg"
+        },
+        {
+          "description": "fachada 1",
+          "image": "https://static.tokkobroker.com/pictures/14951712_72400325382700329137449687283783009424361809894750627346184667060386374527395.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 9,
+          "original": "https://static.tokkobroker.com/original_pictures/14951712_724003253827003291374496872837830094243618098947506273461846670603863.jpg",
+          "social_media_url": null,
+          "thumb": "https://static.tokkobroker.com/thumbs/14951712_72400325382700329137449687283783009424361809894750627346184667060386374527395_th.jpg"
+        },
+        {
+          "description": "vista real",
+          "image": "https://static.tokkobroker.com/pictures/14951712_28829141525726430134687573653279275708885737708589055586660403689219705344533.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 10,
+          "original": "https://static.tokkobroker.com/original_pictures/14951712_288291415257264301346875736532792757088857377085890555866604036892197.jpg",
+          "social_media_url": null,
+          "thumb": "https://static.tokkobroker.com/thumbs/14951712_28829141525726430134687573653279275708885737708589055586660403689219705344533_th.jpg"
+        },
+        {
+          "description": "noche",
+          "image": "https://static.tokkobroker.com/pictures/14951712_96436498737457594956148256776110160418267758881793084590332045126087201785664.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 11,
+          "original": "https://static.tokkobroker.com/original_pictures/14951712_964364987374575949561482567761101604182677588817930845903320451260872.jpg",
+          "social_media_url": null,
+          "thumb": "https://static.tokkobroker.com/thumbs/14951712_96436498737457594956148256776110160418267758881793084590332045126087201785664_th.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/14951712_67933382766014964659637172910827012311483782744748943208727624074029250834751.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 12,
+          "original": "https://static.tokkobroker.com/original_pictures/14951712_679333827660149646596371729108270123114837827447489432087276240740292.jpg",
+          "social_media_url": null,
+          "thumb": "https://static.tokkobroker.com/thumbs/14951712_67933382766014964659637172910827012311483782744748943208727624074029250834751_th.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/14951712_91302509554781735286681112771841181660443175598584829586745366133900270239569.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 13,
+          "original": "https://static.tokkobroker.com/original_pictures/14951712_913025095547817352866811127718411816604431755985848295867453661339002.jpg",
+          "social_media_url": null,
+          "thumb": "https://static.tokkobroker.com/thumbs/14951712_91302509554781735286681112771841181660443175598584829586745366133900270239569_th.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/14951712_100279745422719136397564179428604941668145308568508274489963406850484303914132.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 14,
+          "original": "https://static.tokkobroker.com/original_pictures/14951712_100279745422719136397564179428604941668145308568508274489963406850484.jpg",
+          "social_media_url": null,
+          "thumb": "https://static.tokkobroker.com/thumbs/14951712_100279745422719136397564179428604941668145308568508274489963406850484303914132_t.jpg"
+        }
+      ],
+      "portal_footer": "",
+      "price_m2_currency": null,
+      "private_area": "0.00",
+      "producer": {
+        "cellphone": "",
+        "email": "laura@obrasdemar.com",
+        "id": 122960,
+        "name": "Laura Suarez",
+        "phone": "",
+        "picture": "https://static.tokkobroker.com/static/img/user_disabled.png",
+        "position": ""
+      },
+      "property_condition": "Excelente",
+      "public_url": "https://ficha.info/p/fbaTMOdF9oFgYSa",
+      "publication_title": "2 Ambientes | Avenida de los Trabajadores 2001 | Piso 2 | Unidad A | Punta de Arenas XI",
+      "quality_level": null,
+      "real_address": "Avenida de los Trabajadores 2001",
+      "reference_code": "OBU94568 AP14951712",
+      "rent_price_m2": null,
+      "rich_description": "# PUNTA DE ARENAS XI – 2 AMBIENTES AL FRENTE. - FINANCIACIÓN A 12 MESES.<div><br></div><div>Una propuesta que combina ubicación privilegiada, amplitud y calidad constructiva, en un entorno único frente al mar de Punta Mogotes.</div><div><br></div><div>Este departamento de 2 ambientes cuenta con una superficie total aproximada de 73,9 m² y se destaca por su disposición al frente, con espacios diseñados para aprovechar al máximo la luminosidad natural y la relación directa con el entorno costero.</div><div><br></div><div>La unidad dispone de una distribución funcional, con ambientes cómodos y una conexión fluida entre los espacios interiores y el exterior. Su balcón permite disfrutar del aire libre y del entorno marítimo, convirtiéndose en un espacio ideal para acompañar la vida cotidiana.</div><div><br></div><div>## CARACTERÍSTICAS DE LA UNIDAD</div><div><br></div><div>- Tipología: 2 ambientes.</div><div>- Superficie total aproximada: 73,9 m².</div><div>- Disposición: frente.</div><div>- Aberturas con Doble Vidrio Hermético (DVH).</div><div>- Preinstalación de aire acondicionado.</div><div>- Calefacción por radiadores.</div><div>- Terminaciones y materiales de primera calidad.</div><div><br></div><div>## CARACTERÍSTICAS DEL EDIFICIO</div><div><br></div><div>Punta de Arenas XI es un edificio en construcción ubicado sobre Avenida de los Trabajadores 2001, en Punta Mogotes, en primera línea frente al mar.</div><div><br></div><div>El proyecto se distingue por su propuesta arquitectónica, sus amplias superficies vidriadas y sus terminaciones de calidad, priorizando el confort, la luminosidad y el aprovechamiento de cada espacio.</div><div><br></div><div>Entre sus principales características se destacan:</div><div><br></div><div>- Estructura de hormigón armado.</div><div>- Aberturas exteriores con DVH.</div><div>- Pisos de porcelanato de primera calidad.</div><div>- Cocinas equipadas con muebles bajo mesada y alacenas, horno y anafe.</div><div>- Mesadas de cuarzo y griferías de primera calidad.</div><div>- Baños completos con mampara y vanitory.</div><div>- Frentes e interiores de placard en dormitorios.</div><div>- Instalaciones preparadas para aire acondicionado.</div><div>- Calefacción por radiadores.</div><div>- Portero eléctrico visor con cámara.</div><div>- Cocheras en subsuelo y planta baja.</div><div>- Quincho y SUM en el último nivel.</div><div>- Acceso adaptado para personas con movilidad reducida.</div><div><br></div><div>## UBICACIÓN Y ENTORNO</div><div><br></div><div>Ubicado en Avenida de los Trabajadores 2001, Punta Mogotes, el edificio ofrece una ubicación privilegiada en primera línea frente al mar.</div><div><br></div><div>Su entorno permite disfrutar de las playas de Punta Mogotes, espacios recreativos y propuestas gastronómicas, combinando tranquilidad, naturaleza y buenos accesos hacia los principales sectores de Mar del Plata.</div><div><br></div><div>Una oportunidad para quienes buscan vivir cerca del mar o invertir en una propiedad con una ubicación diferencial y una propuesta constructiva de calidad.</div><div><br></div><div>PUNTA DE ARENAS XI  </div><div>Avenida de los Trabajadores 2001 – Punta Mogotes, Mar del Plata.</div><div><br></div><div>## FINANCIACIÓN<div><br></div><div>La unidad cuenta con una alternativa de financiación directa a 12 meses, que permite acceder a la propiedad con mayor flexibilidad y comodidad. Consultanos por las condiciones y alternativas de pago disponibles.</div><div><br></div></div><div><br></div>            \r\n\r\n            ",
+      "roofed_surface": "63.70",
+      "room_amount": 2,
+      "sale_price_m2": null,
+      "semiroofed_surface": "10.20",
+      "seo_description": "",
+      "seo_keywords": "",
+      "situation": "Constructora",
+      "status": 2,
+      "suite_amount": 1,
+      "suites_with_closets": 1,
+      "surface": "0.00",
+      "surface_measurement": "M2",
+      "tags": [
+        {
+          "id": 1,
+          "name": "Agua Corriente",
+          "type": 1
+        },
+        {
+          "id": 2,
+          "name": "Cloaca",
+          "type": 1
+        },
+        {
+          "id": 3,
+          "name": "Gas Natural",
+          "type": 1
+        },
+        {
+          "id": 4,
+          "name": "Internet",
+          "type": 1
+        },
+        {
+          "id": 5,
+          "name": "Electricidad",
+          "type": 1
+        },
+        {
+          "id": 6,
+          "name": "Pavimento",
+          "type": 1
+        },
+        {
+          "id": 7,
+          "name": "Teléfono",
+          "type": 1
+        },
+        {
+          "id": 8,
+          "name": "Cable",
+          "type": 1
+        },
+        {
+          "id": 10,
+          "name": "Balcón",
+          "type": 2
+        },
+        {
+          "id": 12,
+          "name": "Cocina",
+          "type": 2
+        },
+        {
+          "id": 22,
+          "name": "Living comedor",
+          "type": 2
+        },
+        {
+          "id": 35,
+          "name": "Parrilla",
+          "type": 3
+        },
+        {
+          "id": 36,
+          "name": "Quincho",
+          "type": 3
+        },
+        {
+          "id": 41,
+          "name": "SUM",
+          "type": 3
+        },
+        {
+          "id": 203,
+          "name": "Preinstalación de aire acondicionado",
+          "type": 3
+        },
+        {
+          "id": 1248,
+          "name": "En construcción",
+          "type": 3
+        },
+        {
+          "id": 1512,
+          "name": "Calefacción individual",
+          "type": 3
+        },
+        {
+          "id": 1514,
+          "name": "Calefacción por radiadores",
+          "type": 3
+        },
+        {
+          "id": 1839,
+          "name": "Financiado",
+          "type": 9
+        }
+      ],
+      "toilet_amount": 0,
+      "total_area": "0.00",
+      "total_suites": 0,
+      "total_surface": "73.90",
+      "transaction_requirements": "",
+      "tv_rooms": 0,
+      "type": {
+        "code": "AP",
+        "id": 2,
+        "name": "Departamento"
+      },
+      "uncovered_parking_lot": 0,
+      "unroofed_surface": "10.20",
+      "videos": [],
+      "web_price": false,
+      "zip_code": null,
+      "zonification": "0",
+      "enhanced_description": "<h3>Descripción General</h3>\n<p>Una propuesta que combina ubicación privilegiada, amplitud y calidad constructiva, en un entorno único frente al mar de Punta Mogotes.</p>\n<p>Este departamento de 2 ambientes cuenta con una superficie total aproximada de 73,9 m² y se destaca por su disposición al frente, con espacios diseñados para aprovechar al máximo la luminosidad natural y la relación directa con el entorno costero.</p>\n<p>La unidad dispone de una distribución funcional, con ambientes cómodos y una conexión fluida entre los espacios interiores y el exterior. Su balcón permite disfrutar del aire libre y del entorno marítimo, convirtiéndose en un espacio ideal para acompañar la vida cotidiana.</p>\n\n<h3>Características de la Unidad</h3>\n<ul>\n<li>Tipología: 2 ambientes</li>\n<li>Superficie total aproximada: 73,9 m²</li>\n<li>Disposición: frente</li>\n<li>Aberturas con Doble Vidrio Hermético (DVH)</li>\n<li>Preinstalación de aire acondicionado</li>\n<li>Calefacción por radiadores</li>\n<li>Terminaciones y materiales de primera calidad</li>\n</ul>\n\n<h3>Características del Edificio</h3>\n<p>Punta de Arenas XI es un edificio en construcción ubicado sobre Avenida de los Trabajadores 2001, en Punta Mogotes, en primera línea frente al mar.</p>\n<p>El proyecto se distingue por su propuesta arquitectónica, sus amplias superficies vidriadas y sus terminaciones de calidad, priorizando el confort, la luminosidad y el aprovechamiento de cada espacio.</p>\n<ul>\n<li>Estructura de hormigón armado</li>\n<li>Aberturas exteriores con DVH</li>\n<li>Pisos de porcelanato de primera calidad</li>\n<li>Cocinas equipadas con muebles bajo mesada y alacenas, horno y anafe</li>\n<li>Mesadas de cuarzo y griferías de primera calidad</li>\n<li>Baños completos con mampara y vanitory</li>\n<li>Frentes e interiores de placard en dormitorios</li>\n<li>Instalaciones preparadas para aire acondicionado</li>\n<li>Calefacción por radiadores</li>\n<li>Portero eléctrico visor con cámara</li>\n<li>Cocheras en subsuelo y planta baja</li>\n<li>Quincho y SUM en el último nivel</li>\n<li>Acceso adaptado para personas con movilidad reducida</li>\n</ul>\n\n<h3>Ubicación y Entorno</h3>\n<p>Ubicado en Avenida de los Trabajadores 2001, Punta Mogotes, el edificio ofrece una ubicación privilegiada en primera línea frente al mar.</p>\n<p>Su entorno permite disfrutar de las playas de Punta Mogotes, espacios recreativos y propuestas gastronómicas, combinando tranquilidad, naturaleza y buenos accesos hacia los principales sectores de Mar del Plata.</p>\n<p>Una oportunidad para quienes buscan vivir cerca del mar o invertir en una propiedad con una ubicación diferencial y una propuesta constructiva de calidad.</p>\n\n<h3>Financiación</h3>\n<p>La unidad cuenta con una alternativa de financiación directa a 12 meses, que permite acceder a la propiedad con mayor flexibilidad y comodidad. Consultanos por las condiciones y alternativas de pago disponibles.</p>"
     }
   ]
 }
