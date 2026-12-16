@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastSync": "2026-12-15T00:02:18.316Z"
+    "lastSync": "2026-12-16T01:47:07.074Z"
   },
   "objects": [
     {
@@ -3434,9 +3434,9 @@
       "credit_eligible": "No especificado",
       "custom1": "0.00",
       "custom_tags": [],
-      "deleted_at": "2026-12-03T20:05:19",
+      "deleted_at": "2026-12-15T17:46:15",
       "depth_measure": "0.00",
-      "description": "                DEPARTAMENTO DE 2 AMBIENTES EN ALQUILER – SAN MARTÍN\n\n Ubicación: Caseros 2371, 1° A, San Martín.\nExcelente oportunidad para quienes buscan comodidad y funcionalidad en una ubicación práctica.\n Características:\n* Departamento de 2 ambientes.* 48 m² totales.* Living comedor.* Cocina.* 1 dormitorio.* Baño completo.\n Condiciones de alquiler:\n* Contrato por 2 años.* Ajuste trimestral por IPC.* Garantía propietaria o fianza.\n ¡Consultanos para más información y coordiná tu visita!\nEncontrá tu próximo hogar con nosotros. \n\r\n\r\n            ",
+      "description": "                                DEPARTAMENTO DE 2 AMBIENTES EN ALQUILER – SAN MARTÍN\n\n Ubicación: Caseros 2371, 1° A, San Martín.\nExcelente oportunidad para quienes buscan comodidad y funcionalidad en una ubicación práctica.\n Características:\n* Departamento de 2 ambientes.* 48 m² totales.* Living comedor.* Cocina.* 1 dormitorio.* Baño completo.\n Condiciones de alquiler:\n* Contrato por 2 años.* Ajuste trimestral por IPC.* Garantía: fianza.\n ¡Consultanos para más información y coordiná tu visita!\nEncontrá tu próximo hogar con nosotros. \n\n\n            \r\n\r\n            ",
       "development": null,
       "development_excel_extra_data": "[]",
       "dining_room": 0,
@@ -3645,7 +3645,7 @@
       "real_address": "Caseros 2371  1°A - San Martin",
       "reference_code": "DAP1927478",
       "rent_price_m2": null,
-      "rich_description": "                <p>DEPARTAMENTO DE 2 AMBIENTES EN ALQUILER – SAN MARTÍN</p><div><br></div><div><span style=\"font-weight: bold;\">&nbsp;Ubicación: Caseros 2371, 1° A, San Martín.</span></div><div><br></div><div>Excelente oportunidad para quienes buscan comodidad y funcionalidad en una ubicación práctica.</div><div><br></div><div><span style=\"text-decoration-line: underline;\">&nbsp;Características:</span></div><div><br></div><div>* Departamento de 2 ambientes.</div><div>* 48 m² totales.</div><div>* Living comedor.</div><div>* Cocina.</div><div>* 1 dormitorio.</div><div>* Baño completo.</div><div><br></div><div><span style=\"text-decoration-line: underline;\">&nbsp;Condiciones de alquiler:</span></div><div><br></div><div>* Contrato por 2 años.</div><div>* Ajuste trimestral por IPC.</div><div>* Garantía propietaria o fianza.</div><div><br></div><div>&nbsp;¡Consultanos para más información y coordiná tu visita!</div><div><br></div><div>Encontrá tu próximo hogar con nosotros.&nbsp;</div><div><br></div>\r\n\r\n            ",
+      "rich_description": "                                <p>DEPARTAMENTO DE 2 AMBIENTES EN ALQUILER – SAN MARTÍN</p><div><br></div><div><span style=\"font-weight: bold;\">&nbsp;Ubicación: Caseros 2371, 1° A, San Martín.</span></div><div><br></div><div>Excelente oportunidad para quienes buscan comodidad y funcionalidad en una ubicación práctica.</div><div><br></div><div><span style=\"text-decoration-line: underline;\">&nbsp;Características:</span></div><div><br></div><div>* Departamento de 2 ambientes.</div><div>* 48 m² totales.</div><div>* Living comedor.</div><div>* Cocina.</div><div>* 1 dormitorio.</div><div>* Baño completo.</div><div><br></div><div><span style=\"text-decoration-line: underline;\">&nbsp;Condiciones de alquiler:</span></div><div><br></div><div>* Contrato por 2 años.</div><div>* Ajuste trimestral por IPC.</div><div>* Garantía: fianza.</div><div><br></div><div>&nbsp;¡Consultanos para más información y coordiná tu visita!</div><div><br></div><div>Encontrá tu próximo hogar con nosotros.&nbsp;</div><div><br></div><br><br>            \r\n\r\n            ",
       "roofed_surface": "44.00",
       "room_amount": 2,
       "sale_price_m2": null,
@@ -3734,8 +3734,8 @@
       "web_price": true,
       "zip_code": null,
       "zonification": "",
-      "_last_changed": "2026-12-04T06:39:06.862Z",
-      "enhanced_description": "<h3>Departamento de 2 ambientes en alquiler – San Martín</h3>\n\n<h3>Ubicación</h3>\n<p>Caseros 2371, 1° A, San Martín.</p>\n\n<h3>Descripción</h3>\n<p>Excelente oportunidad para quienes buscan comodidad y funcionalidad en una ubicación práctica.</p>\n\n<h3>Características</h3>\n<ul>\n<li>Departamento de 2 ambientes</li>\n<li>48 m² totales</li>\n<li>Living comedor</li>\n<li>Cocina</li>\n<li>1 dormitorio</li>\n<li>Baño completo</li>\n</ul>\n\n<h3>Condiciones de alquiler</h3>\n<ul>\n<li>Contrato por 2 años</li>\n<li>Ajuste trimestral por IPC</li>\n<li>Garantía propietaria o fianza</li>\n</ul>\n\n<p>Consultanos para más información y coordiná tu visita. Encontrá tu próximo hogar con nosotros.</p>"
+      "_last_changed": "2026-12-16T01:47:07.074Z",
+      "enhanced_description": "<h3>Departamento de 2 Ambientes en Alquiler – San Martín</h3>\n\n<h3>Ubicación</h3>\n<p>Caseros 2371, 1° A, San Martín.</p>\n<p>Excelente oportunidad para quienes buscan comodidad y funcionalidad en una ubicación práctica.</p>\n\n<h3>Características</h3>\n<ul>\n<li>Departamento de 2 ambientes</li>\n<li>48 m² totales</li>\n<li>Living comedor</li>\n<li>Cocina</li>\n<li>1 dormitorio</li>\n<li>Baño completo</li>\n</ul>\n\n<h3>Condiciones de Alquiler</h3>\n<ul>\n<li>Contrato por 2 años</li>\n<li>Ajuste trimestral por IPC</li>\n<li>Garantía: fianza</li>\n</ul>\n\n<p>Consultanos para más información y coordina tu visita.</p>\n<p>Encontrá tu próximo hogar con nosotros.</p>"
     },
     {
       "address": "ALQUILER - Saavedra 2054 6°B - San Martin",
@@ -3779,15 +3779,15 @@
       "credit_eligible": "No especificado",
       "custom1": "0.00",
       "custom_tags": [],
-      "deleted_at": "2026-12-10T19:54:29",
+      "deleted_at": "2026-12-15T19:52:51",
       "depth_measure": "0.00",
-      "description": "                ALQUILER DEPARTAMENTO DE 2 AMBIENTES EN PLENO CENTRO DE SAN MARTÍN – 45 M² TOTALES\nExcelente ubicación, a solo 2 cuadras de la estación de San Martín, a metros de la peatonal y del centro comercial. Próximo a la UNSAM y a los Tribunales de San Martín.\nLa propiedad cuenta con un amplio y luminoso living comedor con salida al balcón . Cocina integrada, equipada con muebles bajo mesada y alacenas. Baño completo y un amplio dormitorio con placard y pisos flotantes.\n\nCONDICIONES DE ALQUILER:\n* Contrato por 2 años.* Actualización trimestral por IPC.* Garantía propietaria o seguro de fianza.* Mascotas: consultar.\n\r\n\r\n            ",
+      "description": "                                ALQUILER DEPARTAMENTO DE 2 AMBIENTES EN PLENO CENTRO DE SAN MARTÍN – 45 M² TOTALES\nExcelente ubicación, a solo 2 cuadras de la estación de San Martín, a metros de la peatonal y del centro comercial. Próximo a la UNSAM y a los Tribunales de San Martín.\nLa propiedad cuenta con un amplio y luminoso living comedor con salida al balcón . Cocina integrada, equipada con muebles bajo mesada y alacenas. Baño completo y un amplio dormitorio con placard y pisos flotantes.\n\nCONDICIONES DE ALQUILER:\n* Contrato por 2 años.* Actualización trimestral por IPC.* Garantía: seguro de fianza.* Mascotas: consultar.\n\n\n            \r\n\r\n            ",
       "development": null,
       "development_excel_extra_data": "[]",
       "dining_room": 0,
       "disposition": "Contrafrente",
       "down_payment": "0.00",
-      "expenses": 90000,
+      "expenses": 140000,
       "extra_attributes": [],
       "fake_address": "ALQUILER - Saavedra 2054 6°B - San Martin",
       "files": [],
@@ -4021,7 +4021,7 @@
       "real_address": "ALQUILER - Saavedra 2054 6°B - San Martin",
       "reference_code": "DAP1979760",
       "rent_price_m2": 15476.19,
-      "rich_description": "                <span style=\"font-weight: bold;\">ALQUILER DEPARTAMENTO DE 2 AMBIENTES EN PLENO CENTRO DE SAN MARTÍN – 45 M² TOTALES</span><div><br></div><div>Excelente ubicación, a solo 2 cuadras de la estación de San Martín, a metros de la peatonal y del centro comercial. Próximo a la UNSAM y a los Tribunales de San Martín.</div><div><br></div><div>La propiedad cuenta con un amplio y luminoso living comedor con salida al balcón . Cocina integrada, equipada con muebles bajo mesada y alacenas. B<span style=\"font-size: 14px;\">año completo y un amplio dormitorio con placard y pisos flotantes.</span></div><div><br></div><div><br></div><div><span style=\"font-weight: bold;\">CONDICIONES DE ALQUILER:</span></div><div><br></div><div>* Contrato por 2 años.</div><div>* Actualización trimestral por IPC.</div><div>* Garantía propietaria o seguro de fianza.</div><div>* Mascotas: consultar.</div><div><br></div>\r\n\r\n            ",
+      "rich_description": "                                <span style=\"font-weight: bold;\">ALQUILER DEPARTAMENTO DE 2 AMBIENTES EN PLENO CENTRO DE SAN MARTÍN – 45 M² TOTALES</span><div><br></div><div>Excelente ubicación, a solo 2 cuadras de la estación de San Martín, a metros de la peatonal y del centro comercial. Próximo a la UNSAM y a los Tribunales de San Martín.</div><div><br></div><div>La propiedad cuenta con un amplio y luminoso living comedor con salida al balcón . Cocina integrada, equipada con muebles bajo mesada y alacenas. B<span style=\"font-size: 14px;\">año completo y un amplio dormitorio con placard y pisos flotantes.</span></div><div><br></div><div><br></div><div><span style=\"font-weight: bold;\">CONDICIONES DE ALQUILER:</span></div><div><br></div><div>* Contrato por 2 años.</div><div>* Actualización trimestral por IPC.</div><div>* Garantía: seguro de fianza.</div><div>* Mascotas: consultar.</div><div><br></div><br><br>            \r\n\r\n            ",
       "roofed_surface": "42.00",
       "room_amount": 2,
       "sale_price_m2": null,
@@ -4088,8 +4088,8 @@
       "web_price": true,
       "zip_code": null,
       "zonification": "",
-      "_last_changed": "2026-12-10T21:42:31.458Z",
-      "enhanced_description": "<h3>Descripción de la Propiedad</h3>\n<p>Alquiler de departamento de 2 ambientes en pleno centro de San Martín. Superficie total de 45 m².</p>\n\n<h3>Características Principales</h3>\n<ul>\n<li>Amplio y luminoso living comedor con salida al balcón</li>\n<li>Cocina integrada equipada con muebles bajo mesada y alacenas</li>\n<li>Baño completo</li>\n<li>Amplio dormitorio con placard y pisos flotantes</li>\n</ul>\n\n<h3>Ubicación</h3>\n<p>Excelente ubicación a solo 2 cuadras de la estación de San Martín, a metros de la peatonal y del centro comercial. Próximo a la UNSAM y a los Tribunales de San Martín.</p>\n\n<h3>Condiciones de Alquiler</h3>\n<ul>\n<li>Contrato por 2 años</li>\n<li>Actualización trimestral por IPC</li>\n<li>Garantía propietaria o seguro de fianza</li>\n<li>Mascotas: consultar</li>\n</ul>"
+      "_last_changed": "2026-12-16T01:47:07.074Z",
+      "enhanced_description": "<h3>Descripción General</h3>\n<p>Alquiler de departamento de 2 ambientes en pleno centro de San Martín. Superficie total: 45 m².</p>\n\n<h3>Ubicación</h3>\n<p>Excelente ubicación a solo 2 cuadras de la estación de San Martín, a metros de la peatonal y del centro comercial. Próximo a la UNSAM y a los Tribunales de San Martín.</p>\n\n<h3>Características de la Propiedad</h3>\n<ul>\n<li>Amplio y luminoso living comedor con salida al balcón</li>\n<li>Cocina integrada equipada con muebles bajo mesada y alacenas</li>\n<li>Baño completo</li>\n<li>Amplio dormitorio con placard y pisos flotantes</li>\n</ul>\n\n<h3>Condiciones de Alquiler</h3>\n<ul>\n<li>Contrato por 2 años</li>\n<li>Actualización trimestral por IPC</li>\n<li>Garantía: seguro de fianza</li>\n<li>Mascotas: consultar</li>\n</ul>"
     },
     {
       "address": "Riobamba al 2500",
@@ -7066,9 +7066,9 @@
       "credit_eligible": "No especificado",
       "custom1": "0.00",
       "custom_tags": [],
-      "deleted_at": "2026-12-14T20:19:41",
+      "deleted_at": "2026-12-15T17:45:27",
       "depth_measure": "0.00",
-      "description": "                                TUCUMÁN 2532 – 5° B -  Departamento de 2 Ambientes San Martin \n\nExcelente ubicación, a 1 cuadra de Av. Perón, 4 de Av. Balbín y muy cerca del centro comercial de San Martín, la estación del Ferrocarril Mitre y la UNSAM.\nLuminoso departamento de 2 ambientes, ubicado en un 5° piso, con una superficie aproximada de 45 m². Se encuentra en impecable estado y ofrece:\n* Living comedor.* Cocina independiente totalmente equipada, con muebles bajo mesada y alacenas.* Dormitorio con placard.* Baño completo con bañera.* Balcón con espacio para lavarropas.* Excelente ingreso de luz natural.\n¡Impecable estado, listo para mudarse!\nCondiciones de alquiler\n* Contrato por 2 años.* Ajuste trimestral por índice ICL.* Garantía propietaria o fianza.* No se aceptan mascotas.\n\n\n \n\n            \n\n\n            \r\n\r\n            ",
+      "description": "                                                TUCUMÁN 2532 – 5° B -  Departamento de 2 Ambientes San Martin \n\nExcelente ubicación, a 1 cuadra de Av. Perón, 4 de Av. Balbín y muy cerca del centro comercial de San Martín, la estación del Ferrocarril Mitre y la UNSAM.\nLuminoso departamento de 2 ambientes, ubicado en un 5° piso, con una superficie aproximada de 45 m². Se encuentra en impecable estado y ofrece:\n* Living comedor.* Cocina independiente totalmente equipada, con muebles bajo mesada y alacenas.* Dormitorio con placard.* Baño completo con bañera.* Balcón con espacio para lavarropas.* Excelente ingreso de luz natural.\n¡Impecable estado, listo para mudarse!\nCondiciones de alquiler\n* Contrato por 2 años.* Ajuste trimestral por índice ICL.* Garantia:  fianza.* No se aceptan mascotas.\n\n\n \n\n            \n\n\n            \n\n            \r\n\r\n            ",
       "development": null,
       "development_excel_extra_data": "[]",
       "dining_room": 0,
@@ -7403,7 +7403,7 @@
       "real_address": "ALQUILER - Tucuman 2532 5° B - San Martín",
       "reference_code": "DAP2275793",
       "rent_price_m2": null,
-      "rich_description": "                                <p>TUCUMÁN 2532 – 5° B -&nbsp; Departamento de 2 Ambientes San Martin&nbsp;</p><div><br></div><div>Excelente ubicación, a 1 cuadra de Av. Perón, 4 de Av. Balbín y muy cerca del centro comercial de San Martín, la estación del Ferrocarril Mitre y la UNSAM.</div><div><br></div><div>Luminoso departamento de 2 ambientes, ubicado en un 5° piso, con una superficie aproximada de 45 m². Se encuentra en impecable estado y ofrece:</div><div><br></div><div>* Living comedor.</div><div>* Cocina independiente totalmente equipada, con muebles bajo mesada y alacenas.</div><div>* Dormitorio con placard.</div><div>* Baño completo con bañera.</div><div>* Balcón con espacio para lavarropas.</div><div>* Excelente ingreso de luz natural.</div><div><br></div><div>¡Impecable estado, listo para mudarse!</div><div><br></div><div><span style=\"font-weight: bold;\">Condiciones de alquiler</span></div><div><br></div><div>* Contrato por 2 años.</div><div>* Ajuste trimestral por índice ICL.</div><div>* Garantía propietaria o fianza.</div><div>* No se aceptan mascotas.</div><div><br></div><div><br></div><div><br></div><p> <br><br>            </p><br><br>            \r\n\r\n            ",
+      "rich_description": "                                                <p>TUCUMÁN 2532 – 5° B -&nbsp; Departamento de 2 Ambientes San Martin&nbsp;</p><div><br></div><div>Excelente ubicación, a 1 cuadra de Av. Perón, 4 de Av. Balbín y muy cerca del centro comercial de San Martín, la estación del Ferrocarril Mitre y la UNSAM.</div><div><br></div><div>Luminoso departamento de 2 ambientes, ubicado en un 5° piso, con una superficie aproximada de 45 m². Se encuentra en impecable estado y ofrece:</div><div><br></div><div>* Living comedor.</div><div>* Cocina independiente totalmente equipada, con muebles bajo mesada y alacenas.</div><div>* Dormitorio con placard.</div><div>* Baño completo con bañera.</div><div>* Balcón con espacio para lavarropas.</div><div>* Excelente ingreso de luz natural.</div><div><br></div><div>¡Impecable estado, listo para mudarse!</div><div><br></div><div><span style=\"font-weight: bold;\">Condiciones de alquiler</span></div><div><br></div><div>* Contrato por 2 años.</div><div>* Ajuste trimestral por índice ICL.</div><div>* Garantia:&nbsp; fianza.</div><div>* No se aceptan mascotas.</div><div><br></div><div><br></div><div><br></div><p> <br><br>            </p><br><br>            <br><br>            \r\n\r\n            ",
       "roofed_surface": "42.00",
       "room_amount": 2,
       "sale_price_m2": null,
@@ -7460,8 +7460,8 @@
       "web_price": true,
       "zip_code": null,
       "zonification": "",
-      "_last_changed": "2026-12-15T00:02:18.316Z",
-      "enhanced_description": "<h3>Ubicación</h3>\n<p>Excelente ubicación, a 1 cuadra de Av. Perón, 4 cuadras de Av. Balbín y muy cerca del centro comercial de San Martín, la estación del Ferrocarril Mitre y la UNSAM.</p>\n\n<h3>Descripción del Inmueble</h3>\n<p>Luminoso departamento de 2 ambientes, ubicado en un 5° piso, con una superficie aproximada de 45 m². Se encuentra en impecable estado.</p>\n\n<h3>Características</h3>\n<ul>\n<li>Living comedor</li>\n<li>Cocina independiente totalmente equipada, con muebles bajo mesada y alacenas</li>\n<li>Dormitorio con placard</li>\n<li>Baño completo con bañera</li>\n<li>Balcón con espacio para lavarropas</li>\n<li>Excelente ingreso de luz natural</li>\n</ul>\n\n<h3>Condiciones de Alquiler</h3>\n<ul>\n<li>Contrato por 2 años</li>\n<li>Ajuste trimestral por índice ICL</li>\n<li>Garantía propietaria o fianza</li>\n<li>No se aceptan mascotas</li>\n</ul>"
+      "_last_changed": "2026-12-16T01:47:07.074Z",
+      "enhanced_description": "<h3>Ubicación</h3>\n<p>Excelente ubicación, a 1 cuadra de Av. Perón, 4 cuadras de Av. Balbín y muy cerca del centro comercial de San Martín, la estación del Ferrocarril Mitre y la UNSAM.</p>\n\n<h3>Descripción del Departamento</h3>\n<p>Luminoso departamento de 2 ambientes, ubicado en un 5° piso, con una superficie aproximada de 45 m². Se encuentra en impecable estado.</p>\n\n<h3>Características</h3>\n<ul>\n<li>Living comedor</li>\n<li>Cocina independiente totalmente equipada, con muebles bajo mesada y alacenas</li>\n<li>Dormitorio con placard</li>\n<li>Baño completo con bañera</li>\n<li>Balcón con espacio para lavarropas</li>\n<li>Excelente ingreso de luz natural</li>\n</ul>\n\n<p>Impecable estado, listo para mudarse.</p>\n\n<h3>Condiciones de Alquiler</h3>\n<ul>\n<li>Contrato por 2 años</li>\n<li>Ajuste trimestral por índice ICL</li>\n<li>Garantía: fianza</li>\n<li>No se aceptan mascotas</li>\n</ul>"
     },
     {
       "address": "Alte. Brown 3250 3°A - Villa Ballester",
@@ -21543,556 +21543,6 @@
       "enhanced_description": "<h3>Casa 3 Ambientes – Villa Ballester</h3>\n\n<h3>Ubicación estratégica</h3>\n<ul>\n<li>Aristóbulo del Valle, entre Caseros y Ensenada</li>\n<li>Zona residencial cercana a comercios y transporte</li>\n</ul>\n\n<h3>Características de la propiedad – Planta baja</h3>\n<ul>\n<li>Estar y comedor diario</li>\n<li>Cocina con muebles bajos, alacenas y barra desayunadora</li>\n<li>2 amplios dormitorios con placard</li>\n<li>Baño completo</li>\n<li>Lavadero cubierto</li>\n<li>Patio con parrilla</li>\n</ul>\n\n<p>Casa en muy buen estado, funcional y lista para habitar, ideal para familia.</p>"
     },
     {
-      "address": "ALQUILER - Mitre 3565 9°C - San Martin",
-      "address_complement": "",
-      "age": 3,
-      "apartment_door": "",
-      "appartments_per_floor": 3,
-      "bathroom_amount": 1,
-      "block_number": "",
-      "branch": {
-        "address": "Mitre 3400",
-        "alternative_phone": "77176007",
-        "alternative_phone_area": "11",
-        "alternative_phone_country_code": "+549",
-        "alternative_phone_extension": "",
-        "branch_type": "Internal",
-        "contact_time": "De Lun a Vie de 10 a 13 y de 14 a 18.30",
-        "created_date": "2018-11-15T19:39:03",
-        "deleted_at": null,
-        "display_name": "Dinal",
-        "email": "info@dinalpropiedades.com",
-        "geo_lat": "-34.57456194412727",
-        "geo_long": "-58.535525085815436",
-        "gm_location_type": "BY_HAND",
-        "id": 7731,
-        "is_default": true,
-        "logo": "https://static.tokkobroker.com/branch_logos/7731/px%20(1).jpg",
-        "name": "Dinal San Martin",
-        "pdf_footer_text": "",
-        "phone": "77176007",
-        "phone_area": "11",
-        "phone_country_code": "+54",
-        "phone_extension": "",
-        "use_pdf_footer": false
-      },
-      "building": "",
-      "cleaning_tax": "0.00",
-      "common_area": "0.00",
-      "covered_parking_lot": 0,
-      "created_at": "2022-02-09T17:46:41",
-      "credit_eligible": "No especificado",
-      "custom1": "0.00",
-      "custom_tags": [],
-      "deleted_at": "2026-12-09T14:08:13",
-      "depth_measure": "0.00",
-      "description": "                ALQUILER - DEPARTAMENTO DE 2 AMBIENTES CON DOBLE BALCÓN Y PARRILLA\n\nExcelente departamento de 2 ambientes al contrafrente, ubicado en un importante edificio de San Martín.\nLa propiedad cuenta con un amplio y luminoso living comedor con salida a balcón corrido con parrilla. Cocina integrada, equipada con muebles bajo mesada y alacenas, y espacio destinado para lavarropas.Dispone de un cómodo dormitorio con placard de frente integral y salida a un segundo balcón privado. Además, cuenta con baño completo con ducha.\n\nUbicación: Mitre 3565, entre Cerrito y Salguero, San Martín.\nExcelente ubicación, a pocos metros de la plaza y cercano a comercios, medios de transporte y principales puntos de interés de la zona.\n\n\n\nRequisitos Alquiler :\n*- Contrato por dos años*- Ajuste Trimestral por IPC *- Mascotas: Pequeña*- Garantía : Fianza         \n\n\r\n\r\n            ",
-      "development": null,
-      "development_excel_extra_data": "[]",
-      "dining_room": 0,
-      "disposition": "Contrafrente",
-      "down_payment": "0.00",
-      "expenses": 140000,
-      "extra_attributes": [],
-      "fake_address": "ALQUILER - Mitre 3565 9°C - San Martin",
-      "files": [],
-      "fire_insurance_cost": "0.00",
-      "floor": "",
-      "floors_amount": 9,
-      "front_measure": "0.00",
-      "geo_lat": "-34.575407361",
-      "geo_long": "-58.536937373",
-      "gm_location_type": "BY_HAND",
-      "guests_amount": 0,
-      "has_temporary_rent": false,
-      "id": 4206134,
-      "internal_data": {
-        "commission": "",
-        "cotization_users": [
-          {
-            "cellphone": "",
-            "email": "Hernan@dinalpropiedades.com",
-            "id": 12882,
-            "name": "Hernán",
-            "phone": "",
-            "picture": "https://static.tokkobroker.com/static/img/user.png",
-            "position": ""
-          }
-        ],
-        "internal_comments": "",
-        "key_location": "Unknown",
-        "legally_checked": 3,
-        "legally_checked_text": "",
-        "maintenance_user": "",
-        "network_information": "",
-        "producer_comision": "0.00",
-        "property_owners": [
-          {
-            "birthdate": null,
-            "cellphone": " 54 9 11 3252-8412",
-            "created_at": "2026-11-13T14:26:21",
-            "document_number": "",
-            "email": "",
-            "id": 80816989,
-            "name": "Pablo Magnino",
-            "other_email": "",
-            "other_phone": "",
-            "phone": "",
-            "updated_at": "2026-11-13T14:26:22",
-            "work_email": ""
-          }
-        ],
-        "transaction_requirements": ""
-      },
-      "iptu": 0,
-      "iptu_type": "No informado",
-      "is_denounced": false,
-      "is_starred_on_web": false,
-      "lead_receiver_user": {
-        "cellphone": "",
-        "email": "Hernan@dinalpropiedades.com",
-        "id": 12882,
-        "name": "Hernán",
-        "phone": "",
-        "picture": "https://static.tokkobroker.com/static/img/user.png",
-        "position": ""
-      },
-      "legally_checked": "Desconocido",
-      "links": [],
-      "livable_area": "0.00",
-      "living_amount": 0,
-      "location": {
-        "divisions": [],
-        "full_location": "Argentina | G.B.A. Zona Norte | General San Martin | General San Martin | S.Martin(Ctro)",
-        "id": 25022,
-        "name": "S.Martin(Ctro)",
-        "parent_division": "/api/v1/location/25014/",
-        "short_location": "General San Martin | General San Martin | S.Martin(Ctro)",
-        "state": null,
-        "type": "Barrio",
-        "weight": 802,
-        "zip_code": null
-      },
-      "location_level": null,
-      "lot_number": "",
-      "occupation": [],
-      "operations": [
-        {
-          "operation_id": 2,
-          "operation_type": "Alquiler",
-          "prices": [
-            {
-              "currency": "ARS",
-              "is_promotional": false,
-              "period": 0,
-              "price": 750000
-            }
-          ]
-        }
-      ],
-      "orientation": "Oeste",
-      "parking_lot_amount": 0,
-      "parking_lot_condition": null,
-      "parking_lot_type": null,
-      "photos": [
-        {
-          "description": null,
-          "image": "https://static.tokkobroker.com/pictures/4206134_80504852749309105216978701199846104314395791010034309299000967641155463423629.jpg",
-          "is_blueprint": false,
-          "is_front_cover": true,
-          "order": 1,
-          "original": "https://static.tokkobroker.com/original_pictures/4206134_8050485274930910521697870119984610431439579101003430929900096764115546.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/4206134_80504852749309105216978701199846104314395791010034309299000967641155463423629_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/4206134_80504852749309105216978701199846104314395791010034309299000967641155463423629_thu.jpg"
-        },
-        {
-          "description": null,
-          "image": "https://static.tokkobroker.com/pictures/93998472726241845249112986835938939547876442328035830794917677966084818277554.jpg",
-          "is_blueprint": false,
-          "is_front_cover": false,
-          "order": 0,
-          "original": "https://static.tokkobroker.com/original_pictures/93998472726241845249112986835938939547876442328035830794917677966084818277554.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/82628423_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/93998472726241845249112986835938939547876442328035830794917677966084818277554_thumb.jpg"
-        },
-        {
-          "description": null,
-          "image": "https://static.tokkobroker.com/pictures/66245136727457735821580915795074292966361036442508129550897373939153378082046.jpg",
-          "is_blueprint": false,
-          "is_front_cover": false,
-          "order": 1,
-          "original": "https://static.tokkobroker.com/original_pictures/66245136727457735821580915795074292966361036442508129550897373939153378082046.jpg",
-          "social_media_url": null,
-          "thumb": "https://static.tokkobroker.com/thumbs/66245136727457735821580915795074292966361036442508129550897373939153378082046_thumb.jpg"
-        },
-        {
-          "description": null,
-          "image": "https://static.tokkobroker.com/pictures/12771447121782138856195614823248826889338651348547234536625485112707791631911.jpg",
-          "is_blueprint": false,
-          "is_front_cover": false,
-          "order": 2,
-          "original": "https://static.tokkobroker.com/original_pictures/12771447121782138856195614823248826889338651348547234536625485112707791631911.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/47332789_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/12771447121782138856195614823248826889338651348547234536625485112707791631911_thumb.jpg"
-        },
-        {
-          "description": null,
-          "image": "https://static.tokkobroker.com/pictures/4206134_101917974226140511599208580544559845605974474178453558113727246909168481930033.jpg",
-          "is_blueprint": false,
-          "is_front_cover": false,
-          "order": 3,
-          "original": "https://static.tokkobroker.com/original_pictures/4206134_1019179742261405115992085805445598456059744741784535581137272469091684.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/4206134_101917974226140511599208580544559845605974474178453558113727246909168481930033_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/4206134_101917974226140511599208580544559845605974474178453558113727246909168481930033_th.jpg"
-        },
-        {
-          "description": null,
-          "image": "https://static.tokkobroker.com/pictures/4206134_45922876974310760032316108101574340642418227851399116276629170198005405222928.jpg",
-          "is_blueprint": false,
-          "is_front_cover": false,
-          "order": 4,
-          "original": "https://static.tokkobroker.com/original_pictures/4206134_4592287697431076003231610810157434064241822785139911627662917019800540.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/4206134_45922876974310760032316108101574340642418227851399116276629170198005405222928_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/4206134_45922876974310760032316108101574340642418227851399116276629170198005405222928_thu.jpg"
-        },
-        {
-          "description": null,
-          "image": "https://static.tokkobroker.com/pictures/4206134_53989319557793492769041545192881683232428653347913915866969340584425581149644.jpg",
-          "is_blueprint": false,
-          "is_front_cover": false,
-          "order": 5,
-          "original": "https://static.tokkobroker.com/original_pictures/4206134_5398931955779349276904154519288168323242865334791391586696934058442558.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/4206134_53989319557793492769041545192881683232428653347913915866969340584425581149644_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/4206134_53989319557793492769041545192881683232428653347913915866969340584425581149644_thu.jpg"
-        },
-        {
-          "description": null,
-          "image": "https://static.tokkobroker.com/pictures/41574670499292246745962405733714301968506237425455925125975175986281849090276.jpg",
-          "is_blueprint": false,
-          "is_front_cover": false,
-          "order": 6,
-          "original": "https://static.tokkobroker.com/original_pictures/41574670499292246745962405733714301968506237425455925125975175986281849090276.jpg",
-          "social_media_url": null,
-          "thumb": "https://static.tokkobroker.com/thumbs/41574670499292246745962405733714301968506237425455925125975175986281849090276_thumb.jpg"
-        },
-        {
-          "description": null,
-          "image": "https://static.tokkobroker.com/pictures/4206134_30087702071628773109280814361025134984341110661989332435945693085008201971800.jpg",
-          "is_blueprint": false,
-          "is_front_cover": false,
-          "order": 7,
-          "original": "https://static.tokkobroker.com/original_pictures/4206134_3008770207162877310928081436102513498434111066198933243594569308500820.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/4206134_30087702071628773109280814361025134984341110661989332435945693085008201971800_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/4206134_30087702071628773109280814361025134984341110661989332435945693085008201971800_thu.jpg"
-        },
-        {
-          "description": null,
-          "image": "https://static.tokkobroker.com/pictures/4206134_67937731450448335601211789841082329760973973013832787641298463033700514207167.jpg",
-          "is_blueprint": false,
-          "is_front_cover": false,
-          "order": 8,
-          "original": "https://static.tokkobroker.com/original_pictures/4206134_6793773145044833560121178984108232976097397301383278764129846303370051.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/4206134_67937731450448335601211789841082329760973973013832787641298463033700514207167_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/4206134_67937731450448335601211789841082329760973973013832787641298463033700514207167_thu.jpg"
-        },
-        {
-          "description": null,
-          "image": "https://static.tokkobroker.com/pictures/4206134_81571611126063426505506787575715091768521884423285470243055976464569940595662.jpg",
-          "is_blueprint": false,
-          "is_front_cover": false,
-          "order": 9,
-          "original": "https://static.tokkobroker.com/original_pictures/4206134_8157161112606342650550678757571509176852188442328547024305597646456994.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/4206134_81571611126063426505506787575715091768521884423285470243055976464569940595662_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/4206134_81571611126063426505506787575715091768521884423285470243055976464569940595662_thu.jpg"
-        },
-        {
-          "description": null,
-          "image": "https://static.tokkobroker.com/pictures/4206134_58874231703467383655360820058152990641443345173275972431723696006101870598598.jpg",
-          "is_blueprint": false,
-          "is_front_cover": false,
-          "order": 10,
-          "original": "https://static.tokkobroker.com/original_pictures/4206134_5887423170346738365536082005815299064144334517327597243172369600610187.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/4206134_58874231703467383655360820058152990641443345173275972431723696006101870598598_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/4206134_58874231703467383655360820058152990641443345173275972431723696006101870598598_thu.jpg"
-        },
-        {
-          "description": null,
-          "image": "https://static.tokkobroker.com/pictures/4206134_103585580858244901788325095514438769355492820722257443585507945449400556912637.jpg",
-          "is_blueprint": false,
-          "is_front_cover": false,
-          "order": 11,
-          "original": "https://static.tokkobroker.com/original_pictures/4206134_1035855808582449017883250955144387693554928207222574435855079454494005.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/4206134_103585580858244901788325095514438769355492820722257443585507945449400556912637_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/4206134_103585580858244901788325095514438769355492820722257443585507945449400556912637_th.jpg"
-        },
-        {
-          "description": null,
-          "image": "https://static.tokkobroker.com/pictures/4206134_40943190752350150008475460587875205231384956823974702980900532885760258435797.jpg",
-          "is_blueprint": false,
-          "is_front_cover": false,
-          "order": 12,
-          "original": "https://static.tokkobroker.com/original_pictures/4206134_4094319075235015000847546058787520523138495682397470298090053288576025.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/4206134_40943190752350150008475460587875205231384956823974702980900532885760258435797_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/4206134_40943190752350150008475460587875205231384956823974702980900532885760258435797_thu.jpg"
-        },
-        {
-          "description": null,
-          "image": "https://static.tokkobroker.com/pictures/4206134_74447925141195101966144218854238348239650220253480930401859369918821412166599.jpg",
-          "is_blueprint": false,
-          "is_front_cover": false,
-          "order": 13,
-          "original": "https://static.tokkobroker.com/original_pictures/4206134_7444792514119510196614421885423834823965022025348093040185936991882141.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/4206134_74447925141195101966144218854238348239650220253480930401859369918821412166599_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/4206134_74447925141195101966144218854238348239650220253480930401859369918821412166599_thu.jpg"
-        },
-        {
-          "description": null,
-          "image": "https://static.tokkobroker.com/pictures/4206134_56133536372519229476235390208861814520317575756853047475805169250512281541941.jpg",
-          "is_blueprint": false,
-          "is_front_cover": false,
-          "order": 14,
-          "original": "https://static.tokkobroker.com/original_pictures/4206134_5613353637251922947623539020886181452031757575685304747580516925051228.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/4206134_56133536372519229476235390208861814520317575756853047475805169250512281541941_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/4206134_56133536372519229476235390208861814520317575756853047475805169250512281541941_thu.jpg"
-        },
-        {
-          "description": null,
-          "image": "https://static.tokkobroker.com/pictures/4206134_79999047250701806129700667952025519253479401805090529167604571037452496370539.jpg",
-          "is_blueprint": false,
-          "is_front_cover": false,
-          "order": 15,
-          "original": "https://static.tokkobroker.com/original_pictures/4206134_7999904725070180612970066795202551925347940180509052916760457103745249.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/4206134_79999047250701806129700667952025519253479401805090529167604571037452496370539_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/4206134_79999047250701806129700667952025519253479401805090529167604571037452496370539_thu.jpg"
-        },
-        {
-          "description": null,
-          "image": "https://static.tokkobroker.com/pictures/4206134_106197407290558662452431349686404153362838450543646714231390473250568334899597.jpg",
-          "is_blueprint": false,
-          "is_front_cover": false,
-          "order": 16,
-          "original": "https://static.tokkobroker.com/original_pictures/4206134_1061974072905586624524313496864041533628384505436467142313904732505683.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/4206134_106197407290558662452431349686404153362838450543646714231390473250568334899597_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/4206134_106197407290558662452431349686404153362838450543646714231390473250568334899597_th.jpg"
-        },
-        {
-          "description": null,
-          "image": "https://static.tokkobroker.com/pictures/4206134_65358485468554382531575039996696872506957156983316465924005745485069557314491.jpg",
-          "is_blueprint": false,
-          "is_front_cover": false,
-          "order": 17,
-          "original": "https://static.tokkobroker.com/original_pictures/4206134_6535848546855438253157503999669687250695715698331646592400574548506955.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/4206134_65358485468554382531575039996696872506957156983316465924005745485069557314491_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/4206134_65358485468554382531575039996696872506957156983316465924005745485069557314491_thu.jpg"
-        },
-        {
-          "description": null,
-          "image": "https://static.tokkobroker.com/pictures/4206134_34488078946297418678009640757123293225508491714768401202945131062433242019018.jpg",
-          "is_blueprint": false,
-          "is_front_cover": false,
-          "order": 18,
-          "original": "https://static.tokkobroker.com/original_pictures/4206134_3448807894629741867800964075712329322550849171476840120294513106243324.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/4206134_34488078946297418678009640757123293225508491714768401202945131062433242019018_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/4206134_34488078946297418678009640757123293225508491714768401202945131062433242019018_thu.jpg"
-        },
-        {
-          "description": null,
-          "image": "https://static.tokkobroker.com/pictures/4206134_24220600286148920182373574036362244555271029307667147943000936442572148760721.jpg",
-          "is_blueprint": false,
-          "is_front_cover": false,
-          "order": 19,
-          "original": "https://static.tokkobroker.com/original_pictures/4206134_2422060028614892018237357403636224455527102930766714794300093644257214.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/4206134_24220600286148920182373574036362244555271029307667147943000936442572148760721_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/4206134_24220600286148920182373574036362244555271029307667147943000936442572148760721_thu.jpg"
-        },
-        {
-          "description": null,
-          "image": "https://static.tokkobroker.com/pictures/4206134_34154168702494223307924007751314884314691547299662165548967551291088013416009.jpg",
-          "is_blueprint": false,
-          "is_front_cover": false,
-          "order": 20,
-          "original": "https://static.tokkobroker.com/original_pictures/4206134_3415416870249422330792400775131488431469154729966216554896755129108801.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/4206134_34154168702494223307924007751314884314691547299662165548967551291088013416009_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/4206134_34154168702494223307924007751314884314691547299662165548967551291088013416009_thu.jpg"
-        },
-        {
-          "description": null,
-          "image": "https://static.tokkobroker.com/pictures/4206134_47099953187622281400885282560646677731572977940880114699194746385338289309323.jpg",
-          "is_blueprint": false,
-          "is_front_cover": false,
-          "order": 21,
-          "original": "https://static.tokkobroker.com/original_pictures/4206134_4709995318762228140088528256064667773157297794088011469919474638533828.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/4206134_47099953187622281400885282560646677731572977940880114699194746385338289309323_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/4206134_47099953187622281400885282560646677731572977940880114699194746385338289309323_thu.jpg"
-        },
-        {
-          "description": null,
-          "image": "https://static.tokkobroker.com/pictures/4206134_48296051758007504364413434841047381536655549487636292168597546752473153058955.jpg",
-          "is_blueprint": false,
-          "is_front_cover": false,
-          "order": 22,
-          "original": "https://static.tokkobroker.com/original_pictures/4206134_4829605175800750436441343484104738153665554948763629216859754675247315.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/4206134_48296051758007504364413434841047381536655549487636292168597546752473153058955_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/4206134_48296051758007504364413434841047381536655549487636292168597546752473153058955_thu.jpg"
-        },
-        {
-          "description": null,
-          "image": "https://static.tokkobroker.com/pictures/4206134_92017082057707327609300696006014750981447658295987583293608871943322869435269.jpg",
-          "is_blueprint": false,
-          "is_front_cover": false,
-          "order": 23,
-          "original": "https://static.tokkobroker.com/original_pictures/4206134_9201708205770732760930069600601475098144765829598758329360887194332286.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/4206134_92017082057707327609300696006014750981447658295987583293608871943322869435269_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/4206134_92017082057707327609300696006014750981447658295987583293608871943322869435269_thu.jpg"
-        },
-        {
-          "description": null,
-          "image": "https://static.tokkobroker.com/pictures/4206134_29002481947201408362208425379277616435179918179000998826816313017948656428111.jpg",
-          "is_blueprint": false,
-          "is_front_cover": false,
-          "order": 25,
-          "original": "https://static.tokkobroker.com/original_pictures/4206134_2900248194720140836220842537927761643517991817900099882681631301794865.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/4206134_29002481947201408362208425379277616435179918179000998826816313017948656428111_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/4206134_29002481947201408362208425379277616435179918179000998826816313017948656428111_thu.jpg"
-        },
-        {
-          "description": null,
-          "image": "https://static.tokkobroker.com/pictures/4206134_92198648705213402851841619313596179334520130904152437942684922331695325206268.jpg",
-          "is_blueprint": false,
-          "is_front_cover": false,
-          "order": 26,
-          "original": "https://static.tokkobroker.com/original_pictures/4206134_9219864870521340285184161931359617933452013090415243794268492233169532.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/4206134_92198648705213402851841619313596179334520130904152437942684922331695325206268_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/4206134_92198648705213402851841619313596179334520130904152437942684922331695325206268_thu.jpg"
-        },
-        {
-          "description": null,
-          "image": "https://static.tokkobroker.com/pictures/4206134_59669060774487892049054703753586434957452206105281240023304834763742373682053.jpg",
-          "is_blueprint": false,
-          "is_front_cover": false,
-          "order": 27,
-          "original": "https://static.tokkobroker.com/original_pictures/4206134_5966906077448789204905470375358643495745220610528124002330483476374237.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/4206134_59669060774487892049054703753586434957452206105281240023304834763742373682053_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/4206134_59669060774487892049054703753586434957452206105281240023304834763742373682053_thu.jpg"
-        },
-        {
-          "description": null,
-          "image": "https://static.tokkobroker.com/pictures/4206134_95826612427591129762752688224177194268386900043674641576391624896814647418219.jpg",
-          "is_blueprint": false,
-          "is_front_cover": false,
-          "order": 28,
-          "original": "https://static.tokkobroker.com/original_pictures/4206134_9582661242759112976275268822417719426838690004367464157639162489681464.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/4206134_95826612427591129762752688224177194268386900043674641576391624896814647418219_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/4206134_95826612427591129762752688224177194268386900043674641576391624896814647418219_thu.jpg"
-        }
-      ],
-      "portal_footer": "",
-      "price_m2_currency": null,
-      "private_area": "0.00",
-      "producer": {
-        "cellphone": "",
-        "email": "Hernan@dinalpropiedades.com",
-        "id": 12882,
-        "name": "Hernán",
-        "phone": "",
-        "picture": "https://static.tokkobroker.com/static/img/user.png",
-        "position": ""
-      },
-      "property_condition": "Excelente",
-      "public_url": "https://ficha.info/p/erOm2ddvWiXAIa",
-      "publication_title": "Departamento en alquiler San Martín",
-      "quality_level": null,
-      "real_address": "ALQUILER - Mitre 3565 9°C - San Martin",
-      "reference_code": "DAP4206134",
-      "rent_price_m2": null,
-      "rich_description": "                <p><span style=\"font-size: 14px; font-weight: bold;\">ALQUILER - DEPARTAMENTO DE 2 AMBIENTES CON DOBLE BALCÓN Y PARRILLA</span></p><div><br></div><div>Excelente departamento de 2 ambientes al contrafrente, ubicado en un importante edificio de San Martín.</div><div><br></div><div>La propiedad cuenta con un amplio y luminoso living comedor con salida a balcón corrido con parrilla. Cocina integrada, equipada con muebles bajo mesada y alacenas, y espacio destinado para lavarropas.</div><div><span style=\"font-size: 14px;\">Dispone de un cómodo dormitorio con placard de frente integral y salida a un segundo balcón privado. Además, cuenta con baño completo con ducha.</span></div><div><br></div><div><br></div><div><span style=\"font-weight: bold;\">Ubicación: Mitre 3565, entre Cerrito y Salguero, San Martín.</span></div><div><br></div><div>Excelente ubicación, a pocos metros de la plaza y cercano a comercios, medios de transporte y principales puntos de interés de la zona.</div><div><br></div><div><br></div><div><span style=\"font-weight: bold;\"><br></span></div><div><span style=\"font-weight: bold;\"><br></span></div><div><span style=\"font-weight: bold;\">Requisitos Alquiler :</span></div><div><br></div><div>*- Contrato por dos años</div><div>*- Ajuste Trimestral por IPC&nbsp;</div><div>*- Mascotas: Pequeña</div><div>*- Garantía : Fianza&nbsp;</div><p>        </p><div><br></div>\r\n\r\n            ",
-      "roofed_surface": "42.30",
-      "room_amount": 2,
-      "sale_price_m2": null,
-      "semiroofed_surface": "11.00",
-      "seo_description": "",
-      "seo_keywords": "",
-      "situation": "---",
-      "status": 2,
-      "suite_amount": 1,
-      "suites_with_closets": 0,
-      "surface": "0.00",
-      "surface_measurement": "M2",
-      "tags": [
-        {
-          "id": 1,
-          "name": "Agua Corriente",
-          "type": 1
-        },
-        {
-          "id": 2,
-          "name": "Cloaca",
-          "type": 1
-        },
-        {
-          "id": 5,
-          "name": "Electricidad",
-          "type": 1
-        },
-        {
-          "id": 6,
-          "name": "Pavimento",
-          "type": 1
-        },
-        {
-          "id": 10,
-          "name": "Balcón",
-          "type": 2
-        },
-        {
-          "id": 12,
-          "name": "Cocina",
-          "type": 2
-        },
-        {
-          "id": 22,
-          "name": "Living comedor",
-          "type": 2
-        },
-        {
-          "id": 1573,
-          "name": "Alumbrado público",
-          "type": 1
-        }
-      ],
-      "toilet_amount": 0,
-      "total_area": "0.00",
-      "total_suites": 0,
-      "total_surface": "53.30",
-      "transaction_requirements": "",
-      "tv_rooms": 0,
-      "type": {
-        "code": "AP",
-        "id": 2,
-        "name": "Departamento"
-      },
-      "uncovered_parking_lot": 0,
-      "unroofed_surface": "0.00",
-      "videos": [
-        {
-          "description": "",
-          "id": 711398,
-          "order": 1,
-          "player_url": "https://www.youtube.com/embed/hg0XlxuTCEQ",
-          "provider": "youtube",
-          "provider_id": 2,
-          "title": "Edificio finalizado",
-          "url": "https://www.youtube.com/watch?v=hg0XlxuTCEQ",
-          "video_id": "hg0XlxuTCEQ"
-        }
-      ],
-      "web_price": true,
-      "zip_code": null,
-      "zonification": "",
-      "_last_changed": "2026-12-09T19:46:26.379Z",
-      "enhanced_description": "<h3>Descripción de la Propiedad</h3>\n<p>Excelente departamento de 2 ambientes al contrafrente, ubicado en un importante edificio de San Martín.</p>\n\n<h3>Ambientes</h3>\n<ul>\n<li>Amplio y luminoso living comedor con salida a balcón corrido con parrilla</li>\n<li>Cocina integrada equipada con muebles bajo mesada y alacenas</li>\n<li>Espacio destinado para lavarropas</li>\n<li>Cómodo dormitorio con placard de frente integral y salida a segundo balcón privado</li>\n<li>Baño completo con ducha</li>\n</ul>\n\n<h3>Ubicación</h3>\n<p>Mitre 3565, entre Cerrito y Salguero, San Martín.</p>\n<p>Excelente ubicación, a pocos metros de la plaza y cercano a comercios, medios de transporte y principales puntos de interés de la zona.</p>\n\n<h3>Requisitos de Alquiler</h3>\n<ul>\n<li>Contrato por dos años</li>\n<li>Ajuste trimestral por IPC</li>\n<li>Mascotas: pequeña</li>\n<li>Garantía: fianza</li>\n</ul>"
-    },
-    {
       "address": "Lote al 100",
       "address_complement": "",
       "age": 0,
@@ -27806,7 +27256,7 @@
       "credit_eligible": "No especificado",
       "custom1": "0.00",
       "custom_tags": [],
-      "deleted_at": "2026-11-27T16:04:18",
+      "deleted_at": "2026-12-15T18:28:30",
       "depth_measure": "0.00",
       "description": "                                            DEPARTAMENTO EN VENTA  1° PISO AL FRENTE\nExcelente departamento de 48 m² totales, ubicado en una zona estratégica de San Martín, a pocas cuadras del centro comercial, la estación del Ferrocarril Mitre y la UNSAM.\nA metros de Av. Balbín (Ruta 8), con rápido acceso a General Paz y múltiples líneas de colectivo en las cercanías.\nLa unidad cuenta con:\n* Amplio living comedor con cocina integrada.* Dormitorio con balcón privado al contrafrente.* Baño completo.* Balcón al frente con parrilla.* Excelente luminosidad y distribución.\n\n*- Ubicación estratégica*- Parrilla propia*- Ideal inversor\n\nUna excelente oportunidad para inversores que buscan una propiedad moderna, bien ubicada y con renta asegurada actualmente.\n \n        \n\n            \r\n\r\n            ",
       "development": null,
@@ -27841,7 +27291,7 @@
             "position": ""
           }
         ],
-        "internal_comments": "ES DE LENER- PARA MOSTRAR HABLAR CON LESLEY ELLA NOS ABRE - FALTA PAGAR LA POSESION U$S 2430( GASTOS DE SUBDIVISION ARBA Y MUNICIPAL, DCI (CERTIFICADO QUE SE PIDE PARA QUE LAS BOLETAS VENGAN A NOMBRE DE LAPERSONA QUE TOMA POSESION) FONDO DE RESEERVA,, REVALUOS, CONEXION GRAL, MONTANTES  ETC.-",
+        "internal_comments": "Esta escriturado, para vos Carmen.  Es de Nestor Perez ",
         "key_location": "At Property",
         "legally_checked": 3,
         "legally_checked_text": "",
@@ -28376,7 +27826,7 @@
       "web_price": true,
       "zip_code": null,
       "zonification": "",
-      "_last_changed": "2026-11-30T17:56:27.000Z",
+      "_last_changed": "2026-12-16T01:47:07.074Z",
       "enhanced_description": "<h3>Departamento en Venta</h3>\n\n<p>Excelente departamento de 48 m² totales, ubicado en una zona estratégica de San Martín, a pocas cuadras del centro comercial, la estación del Ferrocarril Mitre y la UNSAM.</p>\n\n<h3>Ubicación</h3>\n\n<p>A metros de Av. Balbín (Ruta 8), con rápido acceso a General Paz y múltiples líneas de colectivo en las cercanías.</p>\n\n<h3>Características</h3>\n\n<ul>\n<li>Amplio living comedor con cocina integrada</li>\n<li>Dormitorio con balcón privado al contrafrente</li>\n<li>Baño completo</li>\n<li>Balcón al frente con parrilla</li>\n<li>Excelente luminosidad y distribución</li>\n</ul>\n\n<h3>Destacados</h3>\n\n<ul>\n<li>Ubicación estratégica</li>\n<li>Parrilla propia</li>\n<li>Ideal inversor</li>\n</ul>\n\n<p>Una excelente oportunidad para inversores que buscan una propiedad moderna, bien ubicada y con renta asegurada actualmente.</p>"
     },
     {
@@ -41418,7 +40868,7 @@
       "enhanced_description": "<h3>Descripción</h3>\n<p>Excelente monoambiente al contrafrente, súper luminoso. Moderna y funcional unidad de 1 ambiente, ubicada al contrafrente, con muy buena entrada de luz natural y una distribución cómoda para aprovechar cada espacio.</p>\n\n<h3>Características</h3>\n<ul>\n<li>Cocina-comedor integrada</li>\n<li>Baño completo con ducha y mampara</li>\n<li>Ambiente amplio y luminoso</li>\n</ul>\n\n<h3>Amenidades del Edificio</h3>\n<p>El edificio ofrece una agradable terraza verde de uso común con solárium y parrilla, ideal para disfrutar momentos al aire libre.</p>\n\n<h3>Estado</h3>\n<p>Actualmente se encuentra alquilado. Consultanos para coordinar una visita.</p>"
     },
     {
-      "address": "Tucumán al 2300 2°",
+      "address": "Tucumán 2366  4° D - San Martin",
       "address_complement": "",
       "age": -1,
       "apartment_door": "",
@@ -41459,7 +40909,7 @@
       "credit_eligible": "No especificado",
       "custom1": "0.00",
       "custom_tags": [],
-      "deleted_at": "2026-11-30T18:28:49",
+      "deleted_at": "2026-12-15T17:37:42",
       "depth_measure": "0.00",
       "description": "                                                                                        ¡TU PRÓXIMO HOGAR TE ESPERA EN SAN MARTÍN!\n*- Tucumán 2366 – Proyecto en construcción.\n\n\nViví en una ubicación privilegiada, con comodidad, conectividad y todo lo que necesitás a pocos minutos.Una ubicación que lo tiene todo:\n* A solo 6 cuadras de Ayacucho.* A 4 cuadras del centro comercial.* A 4 cuadras de Av. Balbín (ex R8), con acceso directo a General Paz.* Cercano a la estación del Tren Mitre.* Rodeado de colegios, clínicas, hospitales, la UNSAM y los Tribunales de San Martín.\n\n\n CONOCÉ ESTA UNIDAD DE 3 AMBIENTES\nUn departamento pensado para disfrutar cada espacio, con ambientes cómodos y excelente luminosidad.\n*- 3 ambientes con balcón y parrilla individual.*- Hermosa cocina con muebles bajo mesada y alacena.*- Living-comedor integrado.*- Ambientes luminosos y funcionales.\n ¡El lugar ideal para dar el primer paso hacia tu hogar propio!\n Escribinos hoy y consultá precios, disponibilidad y formas de pago. ¡No dejes pasar esta oportunidad!\n\n        \n        \n        \n        \r\n\r\n            ",
       "development": {
@@ -41794,7 +41244,7 @@
       "down_payment": "0.00",
       "expenses": 0,
       "extra_attributes": [],
-      "fake_address": "Tucumán al 2300 2°",
+      "fake_address": "Tucumán 2366  4° D - San Martin",
       "files": [],
       "fire_insurance_cost": "0.00",
       "floor": "",
@@ -41862,91 +41312,15 @@
       "livable_area": "0.00",
       "living_amount": 0,
       "location": {
-        "divisions": [
-          {
-            "id": 25015,
-            "name": "B.San Martin",
-            "resource_uri": "/api/v1/location/25015/"
-          },
-          {
-            "id": 25016,
-            "name": "Billinghurst",
-            "resource_uri": "/api/v1/location/25016/"
-          },
-          {
-            "id": 25017,
-            "name": "L.Hermosa",
-            "resource_uri": "/api/v1/location/25017/"
-          },
-          {
-            "id": 25018,
-            "name": "Lourdes",
-            "resource_uri": "/api/v1/location/25018/"
-          },
-          {
-            "id": 25019,
-            "name": "Migueletes",
-            "resource_uri": "/api/v1/location/25019/"
-          },
-          {
-            "id": 25020,
-            "name": "P.Suhr Horeis",
-            "resource_uri": "/api/v1/location/25020/"
-          },
-          {
-            "id": 25021,
-            "name": "S.Andres",
-            "resource_uri": "/api/v1/location/25021/"
-          },
-          {
-            "id": 25022,
-            "name": "S.Martin(Ctro)",
-            "resource_uri": "/api/v1/location/25022/"
-          },
-          {
-            "id": 25023,
-            "name": "Tropezon",
-            "resource_uri": "/api/v1/location/25023/"
-          },
-          {
-            "id": 25024,
-            "name": "V.Bonich",
-            "resource_uri": "/api/v1/location/25024/"
-          },
-          {
-            "id": 25025,
-            "name": "Villa Libertad",
-            "resource_uri": "/api/v1/location/25025/"
-          },
-          {
-            "id": 25026,
-            "name": "V.Lynch",
-            "resource_uri": "/api/v1/location/25026/"
-          },
-          {
-            "id": 25027,
-            "name": "V.Maipu",
-            "resource_uri": "/api/v1/location/25027/"
-          },
-          {
-            "id": 25028,
-            "name": "V.Piaggio",
-            "resource_uri": "/api/v1/location/25028/"
-          },
-          {
-            "id": 25029,
-            "name": "V.Progreso",
-            "resource_uri": "/api/v1/location/25029/"
-          }
-        ],
-        "full_location": "Argentina | G.B.A. Zona Norte | General San Martin | San Martin",
-        "id": 25014,
-        "name": "San Martin",
-        "parent_division": "/api/v1/location/25013/",
-        "short_location": "G.B.A. Zona Norte | General San Martin | San Martin",
+        "divisions": [],
+        "full_location": "Argentina | G.B.A. Zona Norte | General San Martin | General San Martin | S.Martin(Ctro)",
+        "id": 25022,
+        "name": "S.Martin(Ctro)",
+        "parent_division": "/api/v1/location/25014/",
+        "short_location": "General San Martin | General San Martin | S.Martin(Ctro)",
         "state": null,
-        "type": "Localidad",
-        "weight": 1624,
+        "type": "Barrio",
+        "weight": 802,
         "zip_code": null
       },
       "location_level": null,
@@ -42168,7 +41542,7 @@
       "public_url": "https://ficha.info/p/ezEgEddvUmSxxa",
       "publication_title": "Departamento en venta en San Martín",
       "quality_level": null,
-      "real_address": "Tucumán 2366  2° D - San Martin",
+      "real_address": "Tucumán 2366  4° D - San Martin",
       "reference_code": "DAP6073922",
       "rent_price_m2": null,
       "rich_description": "                                                                                        <p><span style=\"font-size: 14px;\">¡TU PRÓXIMO HOGAR TE ESPERA EN SAN MARTÍN!</span></p><div><div><span style=\"font-size: 14px; font-weight: bold;\">*- Tucumán 2366 – Proyecto en construcción.</span></div><div><span style=\"font-size: 14px;\"><br></span></div><div><span style=\"font-size: 14px;\"><br></span></div><div><br></div><div>Viví en una ubicación privilegiada, con comodidad, conectividad y todo lo que necesitás a pocos minutos.</div><div><span style=\"font-size: 14px;\">Una ubicación que lo tiene todo:</span></div><div><br></div><div>* A solo 6 cuadras de Ayacucho.</div><div>* A 4 cuadras del centro comercial.</div><div>* A 4 cuadras de Av. Balbín (ex R8), con acceso directo a General Paz.</div><div>* Cercano a la estación del Tren Mitre.</div><div>* Rodeado de colegios, clínicas, hospitales, la UNSAM y los Tribunales de San Martín.</div><div><br></div><div><br></div><div><br></div><div>&nbsp;CONOCÉ ESTA UNIDAD DE 3 AMBIENTES</div><div><br></div><div>Un departamento pensado para disfrutar cada espacio, con ambientes cómodos y excelente luminosidad.</div><div><br></div><div>*- 3 ambientes con balcón y parrilla individual.</div><div>*- Hermosa cocina con muebles bajo mesada y alacena.</div><div>*- Living-comedor integrado.</div><div>*- Ambientes luminosos y funcionales.</div><div><span style=\"font-weight: bold;\"><br></span></div><div><span style=\"font-weight: bold;\">&nbsp;¡El lugar ideal para dar el primer paso hacia tu hogar propio!</span></div><div><br></div><div>&nbsp;Escribinos hoy y consultá precios, disponibilidad y formas de pago. ¡No dejes pasar esta oportunidad!</div><div><br></div></div><br>        <br>        <br>        <br>        \r\n\r\n            ",
@@ -42266,7 +41640,7 @@
       "web_price": true,
       "zip_code": null,
       "zonification": "",
-      "_last_changed": "2026-12-02T00:49:04.551Z",
+      "_last_changed": "2026-12-16T01:47:07.074Z",
       "enhanced_description": "<h3>Tu próximo hogar te espera en San Martín</h3>\n\n<p>Tucumán 2366 – Proyecto en construcción.</p>\n\n<p>Viví en una ubicación privilegiada, con comodidad, conectividad y todo lo que necesitás a pocos minutos.</p>\n\n<h3>Una ubicación que lo tiene todo</h3>\n\n<ul>\n<li>A solo 6 cuadras de Ayacucho</li>\n<li>A 4 cuadras del centro comercial</li>\n<li>A 4 cuadras de Av. Balbín (ex R8), con acceso directo a General Paz</li>\n<li>Cercano a la estación del Tren Mitre</li>\n<li>Rodeado de colegios, clínicas, hospitales, la UNSAM y los Tribunales de San Martín</li>\n</ul>\n\n<h3>Unidad de 3 ambientes</h3>\n\n<p>Un departamento pensado para disfrutar cada espacio, con ambientes cómodos y excelente luminosidad.</p>\n\n<ul>\n<li>3 ambientes con balcón y parrilla individual</li>\n<li>Hermosa cocina con muebles bajo mesada y alacena</li>\n<li>Living-comedor integrado</li>\n<li>Ambientes luminosos y funcionales</li>\n</ul>\n\n<p>El lugar ideal para dar el primer paso hacia tu hogar propio.</p>\n\n<p>Escribinos hoy y consultá precios, disponibilidad y formas de pago. No dejes pasar esta oportunidad.</p>"
     },
     {
@@ -43389,9 +42763,9 @@
       "credit_eligible": "No especificado",
       "custom1": "0.00",
       "custom_tags": [],
-      "deleted_at": "2026-09-30T15:37:43",
+      "deleted_at": "2026-12-15T17:44:12",
       "depth_measure": "0.00",
-      "description": "                                                Departamento de 2 ambientes en alquiler – San Martín\n\nExcelente departamento de 2 ambientes, amplio, cómodo y muy confortable, ubicado sobre calle Pueyrredón, casi esquina San Lorenzo, en una zona estratégica de San Martín.\n Ubicación privilegiada:\n* A metros del centro comercial.* Cercano a la plaza principal del centro de San Martín.* Gran variedad de líneas de colectivo en la zona.* Excelente acceso a comercios y servicios.\nCaracterísticas\n* Amplio living comedor.* Dormitorio con placard empotrado, con puertas de madera.* Baño completo.* Cocina independiente, equipada con muebles altos y bajo mesada.* Ambientes amplios y funcionales.* Incluye 2 aires acondicionado(Frio/Calor)\nNo dejes de consultar y coordiná tu visita para conocerlo.\nCondiciones\n* Contrato por 2 años.* Ajuste trimestral por ICL.* Garantía: propietaria o fianza.* Presentación de antecedentes personales.* No se aceptan mascotas.\n\n\n\n\n            \n\n            \r\n\r\n            ",
+      "description": "                                                                Departamento de 2 ambientes en alquiler – San Martín\n\nExcelente departamento de 2 ambientes, amplio, cómodo y muy confortable, ubicado sobre calle Pueyrredón, casi esquina San Lorenzo, en una zona estratégica de San Martín.\n Ubicación privilegiada:\n* A metros del centro comercial.* Cercano a la plaza principal del centro de San Martín.* Gran variedad de líneas de colectivo en la zona.* Excelente acceso a comercios y servicios.\nCaracterísticas\n* Amplio living comedor.* Dormitorio con placard empotrado, con puertas de madera.* Baño completo.* Cocina independiente, equipada con muebles altos y bajo mesada.* Ambientes amplios y funcionales.* Incluye 2 aires acondicionado(Frio/Calor)\nNo dejes de consultar y coordiná tu visita para conocerlo.\nCondiciones\n* Contrato por 2 años.* Ajuste trimestral por ICL.* Garantía:  fianza.* Presentación de antecedentes personales.* No se aceptan mascotas.\n\n\n\n\n            \n\n            \n\n            \r\n\r\n            ",
       "development": null,
       "development_excel_extra_data": "[]",
       "dining_room": 0,
@@ -43670,7 +43044,7 @@
       "real_address": "ALQUILER - Pueyrredon  3834 Piso 11 - San Martin",
       "reference_code": "DAP6211694",
       "rent_price_m2": 14130.43,
-      "rich_description": "                                                <p><span style=\"font-weight: bold;\">Departamento de 2 ambientes en alquiler – San Martín</span></p><div><br></div><div>Excelente departamento de 2 ambientes, amplio, cómodo y muy confortable, ubicado sobre calle Pueyrredón, casi esquina San Lorenzo, en una zona estratégica de San Martín.</div><div><br></div><div>&nbsp;Ubicación privilegiada:</div><div><br></div><div>* A metros del centro comercial.</div><div>* Cercano a la plaza principal del centro de San Martín.</div><div>* Gran variedad de líneas de colectivo en la zona.</div><div>* Excelente acceso a comercios y servicios.</div><div><br></div><div>Características</div><div><br></div><div>* Amplio living comedor.</div><div>* Dormitorio con placard empotrado, con puertas de madera.</div><div>* Baño completo.</div><div>* Cocina independiente, equipada con muebles altos y bajo mesada.</div><div>* Ambientes amplios y funcionales.</div><div><span style=\"font-weight: bold;\">* Incluye 2 aires acondicionado(Frio/Calor)</span></div><div><br></div><div>No dejes de consultar y coordiná tu visita para conocerlo.</div><div><br></div><div><span style=\"font-weight: bold;\">Condiciones</span></div><div><br></div><div>* Contrato por 2 años.</div><div>* Ajuste trimestral por ICL.</div><div>* Garantía: propietaria o fianza.</div><div>* Presentación de antecedentes personales.</div><div>* No se aceptan mascotas.</div><div><br></div><p><br></p><br><br>            <br><br>            \r\n\r\n            ",
+      "rich_description": "                                                                <p><span style=\"font-weight: bold;\">Departamento de 2 ambientes en alquiler – San Martín</span></p><div><br></div><div>Excelente departamento de 2 ambientes, amplio, cómodo y muy confortable, ubicado sobre calle Pueyrredón, casi esquina San Lorenzo, en una zona estratégica de San Martín.</div><div><br></div><div>&nbsp;Ubicación privilegiada:</div><div><br></div><div>* A metros del centro comercial.</div><div>* Cercano a la plaza principal del centro de San Martín.</div><div>* Gran variedad de líneas de colectivo en la zona.</div><div>* Excelente acceso a comercios y servicios.</div><div><br></div><div>Características</div><div><br></div><div>* Amplio living comedor.</div><div>* Dormitorio con placard empotrado, con puertas de madera.</div><div>* Baño completo.</div><div>* Cocina independiente, equipada con muebles altos y bajo mesada.</div><div>* Ambientes amplios y funcionales.</div><div><span style=\"font-weight: bold;\">* Incluye 2 aires acondicionado(Frio/Calor)</span></div><div><br></div><div>No dejes de consultar y coordiná tu visita para conocerlo.</div><div><br></div><div><span style=\"font-weight: bold;\">Condiciones</span></div><div><br></div><div>* Contrato por 2 años.</div><div>* Ajuste trimestral por ICL.</div><div>* Garantía:&nbsp; fianza.</div><div>* Presentación de antecedentes personales.</div><div>* No se aceptan mascotas.</div><div><br></div><p><br></p><br><br>            <br><br>            <br><br>            \r\n\r\n            ",
       "roofed_surface": "46.00",
       "room_amount": 2,
       "sale_price_m2": null,
@@ -43757,8 +43131,8 @@
       "web_price": true,
       "zip_code": null,
       "zonification": "",
-      "_last_changed": "2026-11-30T17:56:27.000Z",
-      "enhanced_description": "<h3>Departamento de 2 ambientes en alquiler – San Martín</h3>\n\n<p>Excelente departamento de 2 ambientes, amplio, cómodo y muy confortable, ubicado sobre calle Pueyrredón, casi esquina San Lorenzo, en una zona estratégica de San Martín.</p>\n\n<h3>Ubicación privilegiada</h3>\n\n<ul>\n<li>A metros del centro comercial</li>\n<li>Cercano a la plaza principal del centro de San Martín</li>\n<li>Gran variedad de líneas de colectivo en la zona</li>\n<li>Excelente acceso a comercios y servicios</li>\n</ul>\n\n<h3>Características</h3>\n\n<ul>\n<li>Amplio living comedor</li>\n<li>Dormitorio con placard empotrado, con puertas de madera</li>\n<li>Baño completo</li>\n<li>Cocina independiente, equipada con muebles altos y bajo mesada</li>\n<li>Ambientes amplios y funcionales</li>\n<li>Incluye 2 aires acondicionado (Frío/Calor)</li>\n</ul>\n\n<h3>Condiciones</h3>\n\n<ul>\n<li>Contrato por 2 años</li>\n<li>Ajuste trimestral por ICL</li>\n<li>Garantía: propietaria o fianza</li>\n<li>Presentación de antecedentes personales</li>\n<li>No se aceptan mascotas</li>\n</ul>\n\n<p>No dejes de consultar y coordiná tu visita para conocerlo.</p>"
+      "_last_changed": "2026-12-16T01:47:07.074Z",
+      "enhanced_description": "<h3>Departamento de 2 ambientes en alquiler – San Martín</h3>\n\n<p>Excelente departamento de 2 ambientes, amplio, cómodo y muy confortable, ubicado sobre calle Pueyrredón, casi esquina San Lorenzo, en una zona estratégica de San Martín.</p>\n\n<h3>Ubicación privilegiada</h3>\n<ul>\n<li>A metros del centro comercial</li>\n<li>Cercano a la plaza principal del centro de San Martín</li>\n<li>Gran variedad de líneas de colectivo en la zona</li>\n<li>Excelente acceso a comercios y servicios</li>\n</ul>\n\n<h3>Características</h3>\n<ul>\n<li>Amplio living comedor</li>\n<li>Dormitorio con placard empotrado, con puertas de madera</li>\n<li>Baño completo</li>\n<li>Cocina independiente, equipada con muebles altos y bajo mesada</li>\n<li>Ambientes amplios y funcionales</li>\n<li>Incluye 2 aires acondicionado (Frío/Calor)</li>\n</ul>\n\n<p>No dejes de consultar y coordiná tu visita para conocerlo.</p>\n\n<h3>Condiciones</h3>\n<ul>\n<li>Contrato por 2 años</li>\n<li>Ajuste trimestral por ICL</li>\n<li>Garantía: fianza</li>\n<li>Presentación de antecedentes personales</li>\n<li>No se aceptan mascotas</li>\n</ul>"
     },
     {
       "address": "Almirante Brown al 3600",
@@ -49302,9 +48676,9 @@
       "credit_eligible": "No especificado",
       "custom1": "0.00",
       "custom_tags": [],
-      "deleted_at": "2026-12-14T20:38:22",
+      "deleted_at": "2026-12-15T17:43:47",
       "depth_measure": "0.00",
-      "description": "                                                                                                                                                                                                        Edificio ubicado sobre calle Lincoln 3967,  en el corazón de San Martín, a 2 cuadras de Perdriel, a 4 cuadras del centro comercial, a 2 cuadras de Av. Balbín (ex R8), salida directa a General Paz. Cercanía con la estación del Tren Mitre. Zona de Colegios, UNSAM y Tribunales de San Martín\n\n\nCaracterísticas Principales:\n\n\nUbicación: 1° Piso, disposición al frente\n\nAmbientes: 1 habitación y 1 baño completo\n\nCocina-Living-Comedor: Integrado, con muebles de excelente calidad en alto y bajo mesada\n\n\nVentajas Adicionales:\n\n\nEspacios Modernos y Funcionales: Diseñados para maximizar el confort y la practicidad\n\nExcelente Ubicación: Cercano a transporte público, centros comerciales, colegios y otros puntos de interés\n\nLuminosidad y Amplitud: Grandes ventanales que permiten una excelente entrada de luz natural\n\nCondiciones alquiler :\nContrato: 2 años\nAjuste: Trimestral por IPC \nMascotas: No se aceptan\nGarantía: Propietaria o Fianza\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n        \n        \n        \n        \n        \n        \n            \n            \n            \n\n            \n\n            \n\n            \n\n            \r\n\r\n            ",
+      "description": "                                                                                                                                                                                                                        Edificio ubicado sobre calle Lincoln 3967,  en el corazón de San Martín, a 2 cuadras de Perdriel, a 4 cuadras del centro comercial, a 2 cuadras de Av. Balbín (ex R8), salida directa a General Paz. Cercanía con la estación del Tren Mitre. Zona de Colegios, UNSAM y Tribunales de San Martín\n\n\nCaracterísticas Principales:\n\n\nUbicación: 1° Piso, disposición al frente\n\nAmbientes: 1 habitación y 1 baño completo\n\nCocina-Living-Comedor: Integrado, con muebles de excelente calidad en alto y bajo mesada\n\n\nVentajas Adicionales:\n\n\nEspacios Modernos y Funcionales: Diseñados para maximizar el confort y la practicidad\n\nExcelente Ubicación: Cercano a transporte público, centros comerciales, colegios y otros puntos de interés\n\nLuminosidad y Amplitud: Grandes ventanales que permiten una excelente entrada de luz natural\n\nCondiciones alquiler :\nContrato: 2 años\nAjuste: Trimestral por IPC \nMascotas: No se aceptan\nGarantía: Fianza\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n        \n        \n        \n        \n        \n        \n            \n            \n            \n\n            \n\n            \n\n            \n\n            \n\n            \r\n\r\n            ",
       "development": null,
       "development_excel_extra_data": "[]",
       "dining_room": 0,
@@ -49769,7 +49143,7 @@
       "real_address": "ALQUILER Lincoln 3967  1° B - San Martin",
       "reference_code": "DAP6458708",
       "rent_price_m2": 18518.52,
-      "rich_description": "                                                                                                                                                                                                        <p>Edificio ubicado sobre calle Lincoln 3967,&nbsp; en el corazón de San Martín, a 2 cuadras de Perdriel, a 4 cuadras del centro comercial, a 2 cuadras de Av. Balbín (ex R8), salida directa a General Paz. Cercanía con la estación del Tren Mitre. Zona de Colegios, UNSAM y Tribunales de San Martín</p><p><br></p><p><span style=\"font-weight: bold; text-decoration-line: underline;\">Características Principales:</span></p><p><br></p><p>Ubicación: 1° Piso, disposición al frente<br></p><p>Ambientes: 1 habitación y 1 baño completo<br></p><p>Cocina-Living-Comedor: Integrado, con muebles de excelente calidad en alto y bajo mesada</p><p><br></p><p><span style=\"font-weight: bold; text-decoration-line: underline;\">Ventajas Adicionales:</span></p><p><br></p><p>Espacios Modernos y Funcionales: Diseñados para maximizar el confort y la practicidad<br></p><p>Excelente Ubicación: Cercano a transporte público, centros comerciales, colegios y otros puntos de interés<br></p><p>Luminosidad y Amplitud: Grandes ventanales que permiten una excelente entrada de luz natural</p><div><br></div><p><span style=\"font-weight: bold; text-decoration-line: underline;\">Condiciones alquiler :</span></p><p>Contrato: 2 años</p><p>Ajuste: Trimestral por IPC&nbsp;</p><p><span style=\"font-weight: bold;\">Mascotas: No se aceptan</span></p><p>Garantía: Propietaria o Fianza</p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><br>        <br>        <br>        <br>        <br>        <br>        <br>            <br>            <br>            <br><br>            <br><br>            <br><br>            <br><br>            \r\n\r\n            ",
+      "rich_description": "                                                                                                                                                                                                                        <p>Edificio ubicado sobre calle Lincoln 3967,&nbsp; en el corazón de San Martín, a 2 cuadras de Perdriel, a 4 cuadras del centro comercial, a 2 cuadras de Av. Balbín (ex R8), salida directa a General Paz. Cercanía con la estación del Tren Mitre. Zona de Colegios, UNSAM y Tribunales de San Martín</p><p><br></p><p><span style=\"font-weight: bold; text-decoration-line: underline;\">Características Principales:</span></p><p><br></p><p>Ubicación: 1° Piso, disposición al frente<br></p><p>Ambientes: 1 habitación y 1 baño completo<br></p><p>Cocina-Living-Comedor: Integrado, con muebles de excelente calidad en alto y bajo mesada</p><p><br></p><p><span style=\"font-weight: bold; text-decoration-line: underline;\">Ventajas Adicionales:</span></p><p><br></p><p>Espacios Modernos y Funcionales: Diseñados para maximizar el confort y la practicidad<br></p><p>Excelente Ubicación: Cercano a transporte público, centros comerciales, colegios y otros puntos de interés<br></p><p>Luminosidad y Amplitud: Grandes ventanales que permiten una excelente entrada de luz natural</p><div><br></div><p><span style=\"font-weight: bold; text-decoration-line: underline;\">Condiciones alquiler :</span></p><p>Contrato: 2 años</p><p>Ajuste: Trimestral por IPC&nbsp;</p><p><span style=\"font-weight: bold;\">Mascotas: No se aceptan</span></p><p>Garantía: Fianza</p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><br>        <br>        <br>        <br>        <br>        <br>        <br>            <br>            <br>            <br><br>            <br><br>            <br><br>            <br><br>            <br><br>            \r\n\r\n            ",
       "roofed_surface": "40.50",
       "room_amount": 2,
       "sale_price_m2": null,
@@ -49876,8 +49250,8 @@
       "web_price": true,
       "zip_code": null,
       "zonification": "",
-      "_last_changed": "2026-12-15T00:02:18.316Z",
-      "enhanced_description": "<h3>Ubicación</h3>\n<p>Edificio ubicado sobre calle Lincoln 3967, en el corazón de San Martín, a 2 cuadras de Perdriel, a 4 cuadras del centro comercial, a 2 cuadras de Av. Balbín (ex R8), salida directa a General Paz. Cercanía con la estación del Tren Mitre. Zona de Colegios, UNSAM y Tribunales de San Martín.</p>\n\n<h3>Características Principales</h3>\n<ul>\n<li>Ubicación: 1° Piso, disposición al frente</li>\n<li>Ambientes: 1 habitación y 1 baño completo</li>\n<li>Cocina-Living-Comedor: Integrado, con muebles de excelente calidad en alto y bajo mesada</li>\n</ul>\n\n<h3>Ventajas Adicionales</h3>\n<ul>\n<li>Espacios modernos y funcionales diseñados para maximizar el confort y la practicidad</li>\n<li>Excelente ubicación cercano a transporte público, centros comerciales, colegios y otros puntos de interés</li>\n<li>Luminosidad y amplitud con grandes ventanales que permiten una excelente entrada de luz natural</li>\n</ul>\n\n<h3>Condiciones de Alquiler</h3>\n<ul>\n<li>Contrato: 2 años</li>\n<li>Ajuste: Trimestral por IPC</li>\n<li>Mascotas: No se aceptan</li>\n<li>Garantía: Propietaria o Fianza</li>\n</ul>"
+      "_last_changed": "2026-12-16T01:47:07.074Z",
+      "enhanced_description": "<h3>Ubicación</h3>\n<p>Edificio ubicado sobre calle Lincoln 3967, en el corazón de San Martín, a 2 cuadras de Perdriel, a 4 cuadras del centro comercial, a 2 cuadras de Av. Balbín (ex R8), salida directa a General Paz. Cercanía con la estación del Tren Mitre. Zona de Colegios, UNSAM y Tribunales de San Martín.</p>\n\n<h3>Características Principales</h3>\n<ul>\n<li>Ubicación: 1° Piso, disposición al frente</li>\n<li>Ambientes: 1 habitación y 1 baño completo</li>\n<li>Cocina-Living-Comedor: Integrado, con muebles de excelente calidad en alto y bajo mesada</li>\n</ul>\n\n<h3>Ventajas Adicionales</h3>\n<ul>\n<li>Espacios Modernos y Funcionales: Diseñados para maximizar el confort y la practicidad</li>\n<li>Excelente Ubicación: Cercano a transporte público, centros comerciales, colegios y otros puntos de interés</li>\n<li>Luminosidad y Amplitud: Grandes ventanales que permiten una excelente entrada de luz natural</li>\n</ul>\n\n<h3>Condiciones de Alquiler</h3>\n<ul>\n<li>Contrato: 2 años</li>\n<li>Ajuste: Trimestral por IPC</li>\n<li>Mascotas: No se aceptan</li>\n<li>Garantía: Fianza</li>\n</ul>"
     },
     {
       "address": "ALQUILER - San Lorenzo 2550   1° B",
@@ -49921,9 +49295,9 @@
       "credit_eligible": "No especificado",
       "custom1": "0.00",
       "custom_tags": [],
-      "deleted_at": "2026-10-30T15:32:52",
+      "deleted_at": "2026-12-15T17:43:19",
       "depth_measure": "0.00",
-      "description": "                                                                            DEPARTAMENTO DE 2 AMBIENTES EN ALQUILER\n\n¡Tu próximo hogar te espera!\nModerno y funcional departamento de 2 ambientes, ideal para quienes buscan comodidad, practicidad y un espacio bien distribuido para disfrutar todos los días.\n Características principales:\n* Cocina independiente, equipada con muebles bajo mesada y alacenas.* Amplio living comedor, luminoso y confortable, ideal para relajarse y compartir momentos.* Dormitorio con placard, con práctico espacio de guardado.* Baño completo, funcional y cómodo.* Balcón,* Lavadero integrado, que aporta practicidad al día a día.\nUna excelente opción para quienes buscan un departamento cómodo, moderno y funcional.\n\nREQUISITOS :\n*- Ajuste Trimestral por ICL *- Contrato por 2 años*- NO se permiten Mascotas *- Garantía: Propietaria o Fianza  \n\n¡No dejes pasar esta oportunidad! Contactanos para recibir más información y coordinar una visita.\n\n\n        \n        \r\n\r\n            ",
+      "description": "                                                                                            DEPARTAMENTO DE 2 AMBIENTES EN ALQUILER\n\n¡Tu próximo hogar te espera!\nModerno y funcional departamento de 2 ambientes, ideal para quienes buscan comodidad, practicidad y un espacio bien distribuido para disfrutar todos los días.\n Características principales:\n* Cocina independiente, equipada con muebles bajo mesada y alacenas.* Amplio living comedor, luminoso y confortable, ideal para relajarse y compartir momentos.* Dormitorio con placard, con práctico espacio de guardado.* Baño completo, funcional y cómodo.* Balcón,* Lavadero integrado, que aporta practicidad al día a día.\nUna excelente opción para quienes buscan un departamento cómodo, moderno y funcional.\n\nREQUISITOS :\n*- Ajuste Trimestral por ICL *- Contrato por 2 años*- NO se permiten Mascotas *- Garantía:  Fianza  \n\n¡No dejes pasar esta oportunidad! Contactanos para recibir más información y coordinar una visita.\n\n\n        \n        \n\n            \r\n\r\n            ",
       "development": null,
       "development_excel_extra_data": "[]",
       "dining_room": 0,
@@ -50388,7 +49762,7 @@
       "real_address": "ALQUILER - San Lorenzo 2550   1° B",
       "reference_code": "DAP6528875",
       "rent_price_m2": null,
-      "rich_description": "                                                                            <p>DEPARTAMENTO DE 2 AMBIENTES EN ALQUILER</p><div><br></div><div><span style=\"font-weight: bold;\">¡Tu próximo hogar te espera!</span></div><div><br></div><div>Moderno y funcional departamento de 2 ambientes, ideal para quienes buscan comodidad, practicidad y un espacio bien distribuido para disfrutar todos los días.</div><div><br></div><div>&nbsp;<span style=\"text-decoration-line: underline;\">Características principales:</span></div><div><br></div><div>* Cocina independiente, equipada con muebles bajo mesada y alacenas.</div><div>* Amplio living comedor, luminoso y confortable, ideal para relajarse y compartir momentos.</div><div>* Dormitorio con placard, con práctico espacio de guardado.</div><div>* Baño completo, funcional y cómodo.</div><div>* Balcón,</div><div>* Lavadero integrado, que aporta practicidad al día a día.</div><div><br></div><div>Una excelente opción para quienes buscan un departamento cómodo, moderno y funcional.</div><div><br></div><div><br></div><div>REQUISITOS :</div><div><br></div><div>*- Ajuste Trimestral por ICL&nbsp;</div><div>*- Contrato por 2 años</div><div>*- NO se permiten Mascotas&nbsp;</div><div>*- Garantía: Propietaria o Fianza&nbsp;</div><div>&nbsp;</div><div><br></div><div><br></div><div>¡No dejes pasar esta oportunidad! Contactanos para recibir más información y coordinar una visita.</div><div><br></div><div><br></div><div><br></div>        <br>        \r\n\r\n            ",
+      "rich_description": "                                                                                            <p>DEPARTAMENTO DE 2 AMBIENTES EN ALQUILER</p><div><br></div><div><span style=\"font-weight: bold;\">¡Tu próximo hogar te espera!</span></div><div><br></div><div>Moderno y funcional departamento de 2 ambientes, ideal para quienes buscan comodidad, practicidad y un espacio bien distribuido para disfrutar todos los días.</div><div><br></div><div>&nbsp;<span style=\"text-decoration-line: underline;\">Características principales:</span></div><div><br></div><div>* Cocina independiente, equipada con muebles bajo mesada y alacenas.</div><div>* Amplio living comedor, luminoso y confortable, ideal para relajarse y compartir momentos.</div><div>* Dormitorio con placard, con práctico espacio de guardado.</div><div>* Baño completo, funcional y cómodo.</div><div>* Balcón,</div><div>* Lavadero integrado, que aporta practicidad al día a día.</div><div><br></div><div>Una excelente opción para quienes buscan un departamento cómodo, moderno y funcional.</div><div><br></div><div><br></div><div>REQUISITOS :</div><div><br></div><div>*- Ajuste Trimestral por ICL&nbsp;</div><div>*- Contrato por 2 años</div><div>*- NO se permiten Mascotas&nbsp;</div><div>*- Garantía:&nbsp; Fianza&nbsp;</div><div>&nbsp;</div><div><br></div><div><br></div><div>¡No dejes pasar esta oportunidad! Contactanos para recibir más información y coordinar una visita.</div><div><br></div><div><br></div><div><br></div>        <br>        <br><br>            \r\n\r\n            ",
       "roofed_surface": "47.00",
       "room_amount": 2,
       "sale_price_m2": null,
@@ -50507,8 +49881,8 @@
       "web_price": true,
       "zip_code": null,
       "zonification": "",
-      "_last_changed": "2026-11-30T17:56:27.000Z",
-      "enhanced_description": "<h3>Departamento de 2 Ambientes en Alquiler</h3>\n\n<p>Moderno y funcional departamento de 2 ambientes, ideal para quienes buscan comodidad, practicidad y un espacio bien distribuido para disfrutar todos los días.</p>\n\n<h3>Características Principales</h3>\n\n<ul>\n<li>Cocina independiente, equipada con muebles bajo mesada y alacenas</li>\n<li>Amplio living comedor, luminoso y confortable, ideal para relajarse y compartir momentos</li>\n<li>Dormitorio con placard, con práctico espacio de guardado</li>\n<li>Baño completo, funcional y cómodo</li>\n<li>Balcón</li>\n<li>Lavadero integrado, que aporta practicidad al día a día</li>\n</ul>\n\n<h3>Requisitos</h3>\n\n<ul>\n<li>Ajuste trimestral por ICL</li>\n<li>Contrato por 2 años</li>\n<li>No se permiten mascotas</li>\n<li>Garantía: Propietaria o Fianza</li>\n</ul>\n\n<p>Una excelente opción para quienes buscan un departamento cómodo, moderno y funcional. No dejes pasar esta oportunidad. Contactanos para recibir más información y coordinar una visita.</p>"
+      "_last_changed": "2026-12-16T01:47:07.074Z",
+      "enhanced_description": "<h3>Departamento de 2 ambientes en alquiler</h3>\n\n<p>Moderno y funcional departamento de 2 ambientes, ideal para quienes buscan comodidad, practicidad y un espacio bien distribuido para disfrutar todos los días.</p>\n\n<h3>Características principales</h3>\n<ul>\n<li>Cocina independiente, equipada con muebles bajo mesada y alacenas</li>\n<li>Amplio living comedor, luminoso y confortable, ideal para relajarse y compartir momentos</li>\n<li>Dormitorio con placard, con práctico espacio de guardado</li>\n<li>Baño completo, funcional y cómodo</li>\n<li>Balcón</li>\n<li>Lavadero integrado, que aporta practicidad al día a día</li>\n</ul>\n\n<h3>Requisitos</h3>\n<ul>\n<li>Ajuste trimestral por ICL</li>\n<li>Contrato por 2 años</li>\n<li>No se permiten mascotas</li>\n<li>Garantía: Fianza</li>\n</ul>\n\n<p>Una excelente opción para quienes buscan un departamento cómodo, moderno y funcional. Contactanos para recibir más información y coordinar una visita.</p>"
     },
     {
       "address": "Rivadavia  al 3869 4°",
@@ -75153,389 +74527,6 @@
       "zonification": "",
       "_last_changed": "2026-11-30T17:56:27.000Z",
       "enhanced_description": "<h3>Edificio Yapeyú 1861</h3>\n\n<p>Nuevo edificio en construcción con 8 pisos, 23 departamentos y opción de cocheras. Terraza propia en la última planta.</p>\n\n<h3>Características del Proyecto</h3>\n\n<ul>\n<li>Construcción Premium</li>\n<li>Mamposterías divisorias en ladrillo cerámico hueco</li>\n<li>Muros exteriores con doble muro de ladrillo hueco con estructura de hormigón armado</li>\n<li>Revoque pintado y pintura plástica tipo Tarquini</li>\n<li>Aberturas de doble vidrio (DVH)</li>\n<li>Pisos de porcellanato en todo el departamento</li>\n<li>Porcellanato símil madera en dormitorios</li>\n<li>Balcón interno con pisos cerámicos de primera calidad y zócalo perimetral</li>\n<li>Departamentos con parrilla exclusiva en balcón</li>\n<li>Cielorrasos en yeso armado o aplicado según corresponda</li>\n<li>Paredes interiores con terminación en yeso</li>\n<li>Puertas interiores tipo placa</li>\n</ul>\n\n<h3>Instalaciones y Equipamiento</h3>\n\n<ul>\n<li>Instalación de agua fría y caliente en termofusión</li>\n<li>Termo eléctrico para distribución de agua caliente</li>\n<li>Cocina eléctrica (cambio a gas si la empresa distribuidora provee suministro al edificio)</li>\n<li>En baño: mampara de vidrio, vanitory y accesorios, griferías primera marca, cerámica de piso a techo</li>\n<li>Equipamiento de cocina completo enchapados en melamina</li>\n<li>Mesada de cocina en granito con pileta de acero inoxidable y grifería monocromando FV</li>\n<li>Instalación para aire acondicionado en estar y dormitorio</li>\n<li>Cañerías vacías para instalación de cable y teléfono</li>\n<li>Portero eléctrico con cámara visor</li>\n</ul>\n\n<h3>Ventajas Constructivas</h3>\n\n<ul>\n<li>Doble muro de ladrillo con cámara de aire: doble aislación hidrófuga que conserva la temperatura del ambiente y reduce el consumo eléctrico</li>\n<li>Aberturas de doble vidrio (DVH): ahorro en climatización por su cámara hermética</li>\n</ul>\n\n<h3>Unidades Disponibles</h3>\n\n<ul>\n<li>2 ambientes 42 m² (unidad C)</li>\n<li>2 ambientes 42 m² (unidad B)</li>\n<li>3 ambientes 76,20 m² (unidad A)</li>\n</ul>\n\n<h3>Oportunidad de Inversión</h3>\n\n<p>Departamento de 2 ambientes con balcón. Excelente valor de contado. Consulta tu plan a medida con amplia financiación.</p>"
-    },
-    {
-      "address": "ALQUILER - Yapeyu  1972 8°C - San Martin",
-      "address_complement": "",
-      "age": 0,
-      "apartment_door": "",
-      "appartments_per_floor": 0,
-      "bathroom_amount": 1,
-      "block_number": "",
-      "branch": {
-        "address": "Alte Brown 3295",
-        "alternative_phone": "77170405",
-        "alternative_phone_area": "11",
-        "alternative_phone_country_code": "+549",
-        "alternative_phone_extension": "",
-        "branch_type": "Internal",
-        "contact_time": "De Lun a Vie de 10 a 13  y de 14 a 18.30",
-        "created_date": "2018-11-23T15:14:30",
-        "deleted_at": null,
-        "display_name": "Dinal",
-        "email": "info@dinalpropiedades.com",
-        "geo_lat": "-34.554152901810376",
-        "geo_long": "-58.56033015478516",
-        "gm_location_type": "BY_HAND",
-        "id": 7883,
-        "is_default": false,
-        "logo": "https://static.tokkobroker.com/branch_logos/7883/px%20(1).jpg",
-        "name": "Villa Ballester",
-        "pdf_footer_text": "",
-        "phone": "77170405",
-        "phone_area": "011",
-        "phone_country_code": "",
-        "phone_extension": "",
-        "use_pdf_footer": false
-      },
-      "building": "",
-      "cleaning_tax": "0.00",
-      "common_area": "0.00",
-      "covered_parking_lot": 0,
-      "created_at": "2025-08-13T17:52:45",
-      "credit_eligible": "No especificado",
-      "custom1": "0.00",
-      "custom_tags": [],
-      "deleted_at": "2026-12-14T20:46:38",
-      "depth_measure": "0.00",
-      "description": "                                                                Yapeyú 1972, San Martín\nUbicado en el corazón de San Martín, en una zona de fácil acceso: a solo 6 cuadras de Av. Perón, 8 cuadras de Av. Balbín y del Metrobus, 2 cuadras de Av. 25 de Mayo (con salida directa a Gral. Paz y Autopista 25 de Mayo) y a 4 cuadras de la estación de tren Mitre. Rodeado de comercios, colegios, clínicas, hospitales, UNSAM y Tribunales de San Martín.\nModerno Departamento de 2 Ambientes con Balcón y Parrilla\n¡Tu próximo hogar te espera!\nEste departamento combina confort, estilo y funcionalidad en una ubicación inmejorable.\n\n\nCaracterísticas principales:\n •\tDormitorio: con placard empotrado y A/A frio calor. •\tCocina independiente, equipada con muebles sobre y bajo mesada + spar. •\tLiving-comedor: Con A/A frio calor •\tBalcón propio: con parrilla. •\tBaño: moderno y funcional.\n\n¡No pierdas la oportunidad!Contáctanos para más información y coordinar una visita.\n\nREQUISITOS:\nContrato por dos añosAjuste trimestral por ICL Garantía: Propietaria o Fianza Mascotas: No se permite \nPOSESION DE LA UNIDAD A PARTIR DE NOVIEMBRE 2026 .-\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n            \n\n            \n\n            \r\n\r\n            ",
-      "development": null,
-      "development_excel_extra_data": "[]",
-      "dining_room": 1,
-      "disposition": "Contrafrente",
-      "down_payment": "0.00",
-      "expenses": 0,
-      "extra_attributes": [],
-      "fake_address": "ALQUILER - Yapeyu  1972 8°C - San Martin",
-      "files": [],
-      "fire_insurance_cost": "0.00",
-      "floor": "",
-      "floors_amount": 8,
-      "front_measure": "0.00",
-      "geo_lat": "-34.5605065",
-      "geo_long": "-58.56581",
-      "gm_location_type": "APPROXIMATE",
-      "guests_amount": 0,
-      "has_temporary_rent": false,
-      "id": 7247374,
-      "internal_data": {
-        "commission": "",
-        "cotization_users": [],
-        "internal_comments": "",
-        "key_location": "Unknown",
-        "legally_checked": 3,
-        "legally_checked_text": "",
-        "maintenance_user": "",
-        "network_information": "",
-        "producer_comision": "0.00",
-        "property_owners": [
-          {
-            "birthdate": null,
-            "cellphone": "1567824972",
-            "created_at": "2026-10-27T13:46:35",
-            "document_number": "",
-            "email": "",
-            "id": 76454545,
-            "name": "Perez Medina",
-            "other_email": "",
-            "other_phone": "",
-            "phone": "",
-            "updated_at": "2026-10-27T13:46:36",
-            "work_email": ""
-          }
-        ],
-        "transaction_requirements": ""
-      },
-      "iptu": 0,
-      "iptu_type": "No informado",
-      "is_denounced": false,
-      "is_starred_on_web": false,
-      "lead_receiver_user": {
-        "cellphone": "5491124012673",
-        "email": "belenvitale89@gmail.com",
-        "id": 114098,
-        "name": "Belen Vitale",
-        "phone": "",
-        "picture": "https://static.tokkobroker.com/static/img/user.png",
-        "position": ""
-      },
-      "legally_checked": "Desconocido",
-      "links": [],
-      "livable_area": "0.00",
-      "living_amount": 0,
-      "location": {
-        "divisions": [],
-        "full_location": "Argentina | G.B.A. Zona Norte | General San Martin | General San Martin | S.Martin(Ctro)",
-        "id": 25022,
-        "name": "S.Martin(Ctro)",
-        "parent_division": "/api/v1/location/25014/",
-        "short_location": "General San Martin | General San Martin | S.Martin(Ctro)",
-        "state": null,
-        "type": "Barrio",
-        "weight": 802,
-        "zip_code": null
-      },
-      "location_level": null,
-      "lot_number": "",
-      "occupation": [],
-      "operations": [
-        {
-          "operation_id": 2,
-          "operation_type": "Alquiler",
-          "prices": [
-            {
-              "currency": "ARS",
-              "is_promotional": false,
-              "period": 0,
-              "price": 750000
-            }
-          ]
-        }
-      ],
-      "orientation": null,
-      "parking_lot_amount": 0,
-      "parking_lot_condition": null,
-      "parking_lot_type": null,
-      "photos": [
-        {
-          "description": null,
-          "image": "https://static.tokkobroker.com/pictures/7247374_25182429218331132831379373495080820852281983472879992679041506700814646507569.jpg",
-          "is_blueprint": false,
-          "is_front_cover": true,
-          "order": 3,
-          "original": "https://static.tokkobroker.com/original_pictures/7247374_2518242921833113283137937349508082085228198347287999267904150670081464.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/7247374_25182429218331132831379373495080820852281983472879992679041506700814646507569_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/7247374_25182429218331132831379373495080820852281983472879992679041506700814646507569_thu.jpg"
-        },
-        {
-          "description": null,
-          "image": "https://static.tokkobroker.com/pictures/7247374_59701346549879136104237867709615600135924629131753967514107118885412532010330.jpg",
-          "is_blueprint": false,
-          "is_front_cover": false,
-          "order": 0,
-          "original": "https://static.tokkobroker.com/original_pictures/7247374_5970134654987913610423786770961560013592462913175396751410711888541253.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/7247374_59701346549879136104237867709615600135924629131753967514107118885412532010330_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/7247374_59701346549879136104237867709615600135924629131753967514107118885412532010330_thu.jpg"
-        },
-        {
-          "description": null,
-          "image": "https://static.tokkobroker.com/pictures/7247374_17720655222635229403321543147963519276090688445827734957070597688729610555717.jpg",
-          "is_blueprint": false,
-          "is_front_cover": false,
-          "order": 1,
-          "original": "https://static.tokkobroker.com/original_pictures/7247374_1772065522263522940332154314796351927609068844582773495707059768872961.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/7247374_17720655222635229403321543147963519276090688445827734957070597688729610555717_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/7247374_17720655222635229403321543147963519276090688445827734957070597688729610555717_thu.jpg"
-        },
-        {
-          "description": null,
-          "image": "https://static.tokkobroker.com/pictures/7247374_29437419365569012719781791916253062726168864060312390324165454023072410073246.jpg",
-          "is_blueprint": false,
-          "is_front_cover": false,
-          "order": 2,
-          "original": "https://static.tokkobroker.com/original_pictures/7247374_2943741936556901271978179191625306272616886406031239032416545402307241.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/7247374_29437419365569012719781791916253062726168864060312390324165454023072410073246_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/7247374_29437419365569012719781791916253062726168864060312390324165454023072410073246_thu.jpg"
-        },
-        {
-          "description": null,
-          "image": "https://static.tokkobroker.com/pictures/7247374_45115033545100075145287604966268890176073535125135380923679086048350717930914.jpg",
-          "is_blueprint": false,
-          "is_front_cover": false,
-          "order": 4,
-          "original": "https://static.tokkobroker.com/original_pictures/7247374_4511503354510007514528760496626889017607353512513538092367908604835071.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/7247374_45115033545100075145287604966268890176073535125135380923679086048350717930914_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/7247374_45115033545100075145287604966268890176073535125135380923679086048350717930914_thu.jpg"
-        },
-        {
-          "description": null,
-          "image": "https://static.tokkobroker.com/pictures/7247374_28747127300660910519778375903192432796439437324442210750370620918146619239212.jpg",
-          "is_blueprint": false,
-          "is_front_cover": false,
-          "order": 5,
-          "original": "https://static.tokkobroker.com/original_pictures/7247374_2874712730066091051977837590319243279643943732444221075037062091814661.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/7247374_28747127300660910519778375903192432796439437324442210750370620918146619239212_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/7247374_28747127300660910519778375903192432796439437324442210750370620918146619239212_thu.jpg"
-        },
-        {
-          "description": null,
-          "image": "https://static.tokkobroker.com/pictures/7247374_95470435806406617141012477333879397795217508673185351173630346061018973155980.jpg",
-          "is_blueprint": false,
-          "is_front_cover": false,
-          "order": 6,
-          "original": "https://static.tokkobroker.com/original_pictures/7247374_9547043580640661714101247733387939779521750867318535117363034606101897.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/7247374_95470435806406617141012477333879397795217508673185351173630346061018973155980_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/7247374_95470435806406617141012477333879397795217508673185351173630346061018973155980_thu.jpg"
-        },
-        {
-          "description": null,
-          "image": "https://static.tokkobroker.com/pictures/7247374_25591787986446978588540674426296946040341645703862773097013861794215168509292.jpg",
-          "is_blueprint": false,
-          "is_front_cover": false,
-          "order": 7,
-          "original": "https://static.tokkobroker.com/original_pictures/7247374_2559178798644697858854067442629694604034164570386277309701386179421516.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/7247374_25591787986446978588540674426296946040341645703862773097013861794215168509292_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/7247374_25591787986446978588540674426296946040341645703862773097013861794215168509292_thu.jpg"
-        },
-        {
-          "description": null,
-          "image": "https://static.tokkobroker.com/pictures/7247374_113040679269670176589428754800160516752385900096049291103895672604689962462684.jpg",
-          "is_blueprint": false,
-          "is_front_cover": false,
-          "order": 8,
-          "original": "https://static.tokkobroker.com/original_pictures/7247374_1130406792696701765894287548001605167523859000960492911038956726046899.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/7247374_113040679269670176589428754800160516752385900096049291103895672604689962462684_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/7247374_113040679269670176589428754800160516752385900096049291103895672604689962462684_th.jpg"
-        },
-        {
-          "description": null,
-          "image": "https://static.tokkobroker.com/pictures/7247374_79937225373511622968895279942907893035364995757424394837906483286555854735108.jpg",
-          "is_blueprint": false,
-          "is_front_cover": false,
-          "order": 9,
-          "original": "https://static.tokkobroker.com/original_pictures/7247374_7993722537351162296889527994290789303536499575742439483790648328655585.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/7247374_79937225373511622968895279942907893035364995757424394837906483286555854735108_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/7247374_79937225373511622968895279942907893035364995757424394837906483286555854735108_thu.jpg"
-        },
-        {
-          "description": null,
-          "image": "https://static.tokkobroker.com/pictures/7247374_74610119864352633371437224539729505895426377442213530663918973029479571728088.jpg",
-          "is_blueprint": false,
-          "is_front_cover": false,
-          "order": 10,
-          "original": "https://static.tokkobroker.com/original_pictures/7247374_7461011986435263337143722453972950589542637744221353066391897302947957.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/7247374_74610119864352633371437224539729505895426377442213530663918973029479571728088_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/7247374_74610119864352633371437224539729505895426377442213530663918973029479571728088_thu.jpg"
-        },
-        {
-          "description": null,
-          "image": "https://static.tokkobroker.com/pictures/7247374_62921516071672402351121669101001947170143527908268198540573280095102510971304.jpg",
-          "is_blueprint": false,
-          "is_front_cover": false,
-          "order": 11,
-          "original": "https://static.tokkobroker.com/original_pictures/7247374_6292151607167240235112166910100194717014352790826819854057328009510251.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/7247374_62921516071672402351121669101001947170143527908268198540573280095102510971304_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/7247374_62921516071672402351121669101001947170143527908268198540573280095102510971304_thu.jpg"
-        },
-        {
-          "description": null,
-          "image": "https://static.tokkobroker.com/pictures/7247374_108298101942116986448932683172980258654239646909299203824845620430059511061316.jpg",
-          "is_blueprint": false,
-          "is_front_cover": false,
-          "order": 12,
-          "original": "https://static.tokkobroker.com/original_pictures/7247374_1082981019421169864489326831729802586542396469092992038248456204300595.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/7247374_108298101942116986448932683172980258654239646909299203824845620430059511061316_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/7247374_108298101942116986448932683172980258654239646909299203824845620430059511061316_th.jpg"
-        },
-        {
-          "description": null,
-          "image": "https://static.tokkobroker.com/pictures/7247374_77658287156582874066228657823019524453313189716272390175544303847845568184734.jpg",
-          "is_blueprint": false,
-          "is_front_cover": false,
-          "order": 13,
-          "original": "https://static.tokkobroker.com/original_pictures/7247374_7765828715658287406622865782301952445331318971627239017554430384784556.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/7247374_77658287156582874066228657823019524453313189716272390175544303847845568184734_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/7247374_77658287156582874066228657823019524453313189716272390175544303847845568184734_thu.jpg"
-        }
-      ],
-      "portal_footer": "",
-      "price_m2_currency": null,
-      "private_area": "0.00",
-      "producer": {
-        "cellphone": "5491124012673",
-        "email": "belenvitale89@gmail.com",
-        "id": 114098,
-        "name": "Belen Vitale",
-        "phone": "",
-        "picture": "https://static.tokkobroker.com/static/img/user.png",
-        "position": ""
-      },
-      "property_condition": "---",
-      "public_url": "https://ficha.info/p/eEzxidDQso70Aa",
-      "publication_title": "Departamento en alquiler San Martin",
-      "quality_level": null,
-      "real_address": "ALQUILER - Yapeyu  1972 8°C - San Martin",
-      "reference_code": "DAP7247374",
-      "rent_price_m2": null,
-      "rich_description": "                                                                <div><span style=\"font-weight: bold;\">Yapeyú 1972, San Martín</span></div><div><br></div><div>Ubicado en el corazón de San Martín, en una zona de fácil acceso: a solo 6 cuadras de Av. Perón, 8 cuadras de Av. Balbín y del Metrobus, 2 cuadras de Av. 25 de Mayo (con salida directa a Gral. Paz y Autopista 25 de Mayo) y a 4 cuadras de la estación de tren Mitre. Rodeado de comercios, colegios, clínicas, hospitales, UNSAM y Tribunales de San Martín.</div><div><br></div><div>Moderno Departamento de 2 Ambientes con Balcón y Parrilla</div><div><br></div><div><span style=\"font-weight: bold;\">¡Tu próximo hogar te espera!</span></div><div><span style=\"font-weight: bold;\"><br></span></div><div>Este departamento combina confort, estilo y funcionalidad en una ubicación inmejorable.</div><div><br></div><div><span style=\"text-decoration-line: underline;\"><br></span></div><div><span style=\"text-decoration-line: underline;\"><br></span></div><div><span style=\"text-decoration-line: underline;\">Características principales:</span></div><div><span style=\"text-decoration-line: underline;\"><br></span></div><div>&nbsp;•\tDormitorio: con placard empotrado y A/A frio calor.</div><div>&nbsp;•\tCocina independiente, equipada con muebles sobre y bajo mesada + spar.</div><div>&nbsp;•\tLiving-comedor: Con A/A frio calor</div><div>&nbsp;•\tBalcón propio: con parrilla.</div><div>&nbsp;•\tBaño: moderno y funcional.</div><div><br></div><div><br></div><div>¡No pierdas la oportunidad!</div><div>Contáctanos para más información y coordinar una visita.</div><div><br></div><div><span style=\"font-weight: bold;\"><br></span></div><div><span style=\"font-weight: bold;\">REQUISITOS:</span></div><div><span style=\"font-weight: bold;\"><br></span></div><div>Contrato por dos años</div><div>Ajuste trimestral por ICL&nbsp;</div><div>Garantía: Propietaria o Fianza&nbsp;</div><div>Mascotas: No se permite</div><div>&nbsp;</div><div><br></div><div><span style=\"font-weight: bold;\">POSESION DE LA UNIDAD A PARTIR DE NOVIEMBRE 2026 .-</span></div><div><br></div><div><br></div><div><br></div><div><br></div><div><br></div><div><br></div><div><br></div><div><br></div><div><br></div><div><br></div><div><br></div><div><br></div><div><br></div><div><br></div><div><br></div><div><br></div><br><br>            <br><br>            <br><br>            \r\n\r\n            ",
-      "roofed_surface": "0.00",
-      "room_amount": 2,
-      "sale_price_m2": null,
-      "semiroofed_surface": "0.00",
-      "seo_description": "",
-      "seo_keywords": "",
-      "situation": "---",
-      "status": 2,
-      "suite_amount": 1,
-      "suites_with_closets": 0,
-      "surface": "0.00",
-      "surface_measurement": "M2",
-      "tags": [
-        {
-          "id": 1,
-          "name": "Agua Corriente",
-          "type": 1
-        },
-        {
-          "id": 2,
-          "name": "Cloaca",
-          "type": 1
-        },
-        {
-          "id": 3,
-          "name": "Gas Natural",
-          "type": 1
-        },
-        {
-          "id": 5,
-          "name": "Electricidad",
-          "type": 1
-        },
-        {
-          "id": 10,
-          "name": "Balcón",
-          "type": 2
-        },
-        {
-          "id": 12,
-          "name": "Cocina",
-          "type": 2
-        },
-        {
-          "id": 1443,
-          "name": "Agua Potable",
-          "type": 1
-        },
-        {
-          "id": 1547,
-          "name": "Ascensor",
-          "type": 3
-        },
-        {
-          "id": 1573,
-          "name": "Alumbrado público",
-          "type": 1
-        }
-      ],
-      "toilet_amount": 0,
-      "total_area": "0.00",
-      "total_suites": 0,
-      "total_surface": "53.20",
-      "transaction_requirements": "",
-      "tv_rooms": 0,
-      "type": {
-        "code": "AP",
-        "id": 2,
-        "name": "Departamento"
-      },
-      "uncovered_parking_lot": 0,
-      "unroofed_surface": "0.00",
-      "videos": [],
-      "web_price": true,
-      "zip_code": null,
-      "zonification": "",
-      "_last_changed": "2026-12-15T00:02:18.316Z",
-      "enhanced_description": "<h3>Ubicación</h3>\n<p>Ubicado en el corazón de San Martín, en una zona de fácil acceso: a solo 6 cuadras de Av. Perón, 8 cuadras de Av. Balbín y del Metrobus, 2 cuadras de Av. 25 de Mayo (con salida directa a Gral. Paz y Autopista 25 de Mayo) y a 4 cuadras de la estación de tren Mitre. Rodeado de comercios, colegios, clínicas, hospitales, UNSAM y Tribunales de San Martín.</p>\n\n<h3>Descripción General</h3>\n<p>Moderno departamento de 2 ambientes con balcón y parrilla. Este departamento combina confort, estilo y funcionalidad en una ubicación inmejorable.</p>\n\n<h3>Características Principales</h3>\n<ul>\n<li>Dormitorio: con placard empotrado y A/A frío calor</li>\n<li>Cocina independiente, equipada con muebles sobre y bajo mesada + spar</li>\n<li>Living-comedor: con A/A frío calor</li>\n<li>Balcón propio: con parrilla</li>\n<li>Baño: moderno y funcional</li>\n</ul>\n\n<h3>Requisitos</h3>\n<ul>\n<li>Contrato por dos años</li>\n<li>Ajuste trimestral por ICL</li>\n<li>Garantía: Propietaria o Fianza</li>\n<li>Mascotas: No se permite</li>\n</ul>\n\n<h3>Posesión</h3>\n<p>A partir de noviembre 2026</p>"
     },
     {
       "address": "Tucuman  al 2300 San Martin",
