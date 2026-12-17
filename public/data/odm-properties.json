@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastSync": "2026-12-16T16:31:59.695Z"
+    "lastSync": "2026-12-17T12:09:55.252Z"
   },
   "objects": [
     {
@@ -25044,7 +25044,7 @@
             "other_email": "",
             "other_phone": "",
             "phone": "+54 9 2233 42-4988",
-            "updated_at": "2026-12-10T16:17:17",
+            "updated_at": "2026-12-16T15:18:21",
             "work_email": "obrasdemar@gmail.com"
           }
         ],
@@ -30130,7 +30130,7 @@
             "other_email": "",
             "other_phone": "",
             "phone": "+54 9 2233 42-4988",
-            "updated_at": "2026-12-10T16:17:17",
+            "updated_at": "2026-12-16T17:04:57",
             "work_email": "obrasdemar@gmail.com"
           }
         ],
@@ -31271,7 +31271,7 @@
       "credit_eligible": "No especificado",
       "custom1": "0.00",
       "custom_tags": [],
-      "deleted_at": "2026-12-16T15:25:16",
+      "deleted_at": "2026-12-16T16:54:54",
       "depth_measure": "0.00",
       "description": "",
       "development": {
@@ -31683,10 +31683,10 @@
           "operation_type": "Venta",
           "prices": [
             {
-              "currency": "ARS",
+              "currency": "USD",
               "is_promotional": false,
               "period": 0,
-              "price": 1
+              "price": 125000
             }
           ]
         }
@@ -31813,7 +31813,7 @@
       "public_url": "https://ficha.info/p/fba5YydGcBFm28a",
       "publication_title": "Departamento - Punta Mogotes",
       "quality_level": null,
-      "real_address": "PUNTA DE ARENAS XI - Av. de los trabajadores 2001 8 C",
+      "real_address": "2 Ambientes | Avenida de los Trabajadores 2001 | Piso 8 | Unidad C | Punta de Arenas XI",
       "reference_code": "OBU94568 AP14998568",
       "rent_price_m2": null,
       "rich_description": "",
@@ -31954,6 +31954,648 @@
           "id": 1839,
           "name": "Financiado",
           "type": 9
+        }
+      ],
+      "toilet_amount": 0,
+      "total_area": "0.00",
+      "total_suites": 0,
+      "total_surface": "0.00",
+      "transaction_requirements": "",
+      "tv_rooms": 0,
+      "type": {
+        "code": "AP",
+        "id": 2,
+        "name": "Departamento"
+      },
+      "uncovered_parking_lot": 0,
+      "unroofed_surface": "0.00",
+      "videos": [],
+      "web_price": true,
+      "zip_code": null,
+      "zonification": "",
+      "enhanced_description": ""
+    },
+    {
+      "address": "Punta de Arenas VIII - Catamarca 1457",
+      "address_complement": "",
+      "age": 0,
+      "apartment_door": "A",
+      "appartments_per_floor": 0,
+      "bathroom_amount": 0,
+      "block_number": "",
+      "branch": {
+        "address": "Guemes 2305",
+        "alternative_phone": "3424988",
+        "alternative_phone_area": "223",
+        "alternative_phone_country_code": "+549",
+        "alternative_phone_extension": "",
+        "branch_type": "Internal",
+        "contact_time": "9 am a 18 pm",
+        "created_date": "2024-11-25T18:36:01",
+        "deleted_at": null,
+        "display_name": "obras de mar",
+        "email": "ventas@obrasdemar.com",
+        "geo_lat": "-38.0109258",
+        "geo_long": "-57.53803889999999",
+        "gm_location_type": "ROOFTOP",
+        "id": 79172,
+        "is_default": true,
+        "logo": "https://static.tokkobroker.com/logos/49206/49206_29002193834799897160660037110338092315464097890775023546780372633133923535421.jpg",
+        "name": "Guemes 2305",
+        "pdf_footer_text": "",
+        "phone": "3424988",
+        "phone_area": "223",
+        "phone_country_code": "+54",
+        "phone_extension": null,
+        "use_pdf_footer": false
+      },
+      "building": "",
+      "cleaning_tax": "0.00",
+      "common_area": "0.00",
+      "covered_parking_lot": 0,
+      "created_at": "2026-12-16T17:04:57",
+      "credit_eligible": "No especificado",
+      "custom1": "0.00",
+      "custom_tags": [],
+      "deleted_at": "2026-12-16T17:18:31",
+      "depth_measure": "0.00",
+      "description": "",
+      "development": {
+        "address": "Catamarca 1457",
+        "branch": {
+          "address": "Guemes 2305",
+          "alternative_phone": "3424988",
+          "alternative_phone_area": "223",
+          "alternative_phone_country_code": "+549",
+          "alternative_phone_extension": "",
+          "branch_type": "Internal",
+          "contact_time": "9 am a 18 pm",
+          "created_date": "2024-11-25T18:36:01",
+          "deleted_at": null,
+          "display_name": "obras de mar",
+          "email": "ventas@obrasdemar.com",
+          "geo_lat": "-38.0109258",
+          "geo_long": "-57.53803889999999",
+          "gm_location_type": "ROOFTOP",
+          "id": 79172,
+          "is_default": true,
+          "logo": "https://static.tokkobroker.com/logos/49206/49206_29002193834799897160660037110338092315464097890775023546780372633133923535421.jpg",
+          "name": "Guemes 2305",
+          "pdf_footer_text": "",
+          "phone": "3424988",
+          "phone_area": "223",
+          "phone_country_code": "+54",
+          "phone_extension": null,
+          "use_pdf_footer": false
+        },
+        "construction_date": null,
+        "construction_status": 4,
+        "custom_tags": [],
+        "deleted_at": "2026-11-19T14:43:48",
+        "description": "PUNTA DE ARENAS VIII – DISEÑO Y FUNCIONALIDAD EN EL BARRIO LA PERLA\n\nPunta de Arenas VIII es un edificio en construcción ubicado en Catamarca 1457, en el tradicional barrio La Perla de Mar del Plata, a pocos metros del mar y con excelente conexión con el centro de la ciudad.\n\nEL PROYECTO\n\nEl desarrollo cuenta con plantas residenciales versátiles y un nivel superior destinado a espacios comunes. Ofrece distintas tipologías que van desde departamentos de 2 y 3 ambientes hasta unidades en dúplex, con superficies totales desde 42 m² hasta más de 90 m².\n\nCada unidad fue diseñada para aprovechar al máximo la luz natural, priorizando la comodidad, la funcionalidad y el aprovechamiento de cada espacio.\n\nTodos los departamentos cuentan con balcón e instalación para parrilla individual, incorporando un espacio exterior propio para disfrutar durante todo el año.\n\nCARACTERÍSTICAS Y TERMINACIONES\n\n* ESTRUCTURA Y CERRAMIENTOS\n\nEstructura de hormigón armado y cerramientos exteriores con aislación hidrófuga. Terminaciones exteriores con pintura plástica y látex en paredes y cielorrasos.\n\n* ABERTURAS\n\nAberturas exteriores con Doble Vidrio Hermético (DVH). Puertas de ingreso de primera calidad, reforzadas con mirilla y cerradura de seguridad.\n\n* CLIMATIZACIÓN E INSTALACIONES\n\nInstalación prevista para la colocación de aire acondicionado en estar y dormitorio, con previsión de drenajes. Cañerías para cable e internet e instalación de agua fría y caliente mediante sistema de termofusión.\n\n* PISOS Y REVESTIMIENTOS\n\nPisos de porcelanato en estar-comedor, baño y cocina. En los dormitorios, porcelanatos de primera calidad símil madera. Balcones revestidos con pisos cerámicos.\n\n* COCINAS\n\nEquipamiento completo con muebles altos y bajos, horno y anafe de primera calidad, mesada de cuarzo, bacha doble de acero inoxidable y grifería monocomando.\n\n* BAÑOS\n\nBaños equipados con ducha y mampara, vanitory, accesorios completos, griferías, espejos y revestimientos en porcelanato. Los dormitorios cuentan además con frentes de placard de piso a techo e interiores.\n\n* CONFORT ADICIONAL\n\nPortero eléctrico visor con cámara y parrillas individuales a gas en los balcones.\n\n* ACCESIBILIDAD Y ESPACIOS COMUNES\n\nEl edificio cuenta con cocheras en planta baja y subsuelo, ascensores de última generación y un quincho de uso común con amplia terraza en el último piso, pensado para disfrutar de reuniones y encuentros.\n\nUBICACIÓN Y PROPUESTA\n\nPunta de Arenas VIII combina ubicación, diseño y funcionalidad en un desarrollo actualmente en construcción, ofreciendo alternativas tanto para quienes buscan una vivienda permanente como para quienes desean invertir en una propiedad en una de las zonas tradicionales de Mar del Plata.\n\nUBICACIÓN\n\nCatamarca 1457 – La Perla, Mar del Plata.",
+        "display_on_web": true,
+        "excel_extra_headers": "[]",
+        "fake_address": "",
+        "files": [],
+        "financing_details": "FINANCIACIÓN DIRECTA\n\nEn Dinal ofrecemos distintas alternativas para que puedas acceder a tu unidad según tu disponibilidad y el momento de la obra.\n\nAnticipo + financiación directa en 30, 60 o hasta 120 cuotas.\n\nTambién contamos con condiciones especiales para operaciones de contado, planes cortos y adelanto de cuotas.\n\nCada emprendimiento y cada unidad puede tener distintas alternativas de financiación.\n\nConsultanos y armamos juntos la opción que mejor se adapte a vos.",
+        "geo_lat": "-37.9909401",
+        "geo_long": "-57.5457272",
+        "id": 94561,
+        "is_starred_on_web": false,
+        "links": [],
+        "location": {
+          "divisions": [],
+          "full_location": "Argentina | Costa Atlantica | Mar Del Plata | La Perla",
+          "id": 102435,
+          "name": "La Perla",
+          "parent_division": "/api/v1/location/26624/",
+          "short_location": "Costa Atlantica | Mar Del Plata | La Perla",
+          "state": null,
+          "type": "Barrio",
+          "weight": 559,
+          "zip_code": null
+        },
+        "name": "Punta de Arenas VIII - Catamarca 1457",
+        "photos": [
+          {
+            "description": null,
+            "image": "https://static.tokkobroker.com/dev_pictures/94561_22576074618708429631258403823541112892631498640879436165022752994720530867401.jpg",
+            "is_blueprint": false,
+            "is_front_cover": false,
+            "order": 0,
+            "original": "https://static.tokkobroker.com/dev_original_pictures/94561_22576074618708429631258403823541112892631498640879436165022752994720530867401.jpg",
+            "social_media_url": "https://static.tokkobroker.com/sm_pics/94561_22576074618708429631258403823541112892631498640879436165022752994720530867401_og.jpg",
+            "thumb": "https://static.tokkobroker.com/dev_thumbs/94561_22576074618708429631258403823541112892631498640879436165022752994720530867401_thumb.jpg"
+          },
+          {
+            "description": null,
+            "image": "https://static.tokkobroker.com/dev_pictures/94561_1770387198400288252853806439931232304582732262395789643488972642986353506340.jpg",
+            "is_blueprint": false,
+            "is_front_cover": false,
+            "order": 1,
+            "original": "https://static.tokkobroker.com/dev_original_pictures/94561_1770387198400288252853806439931232304582732262395789643488972642986353506340.jpg",
+            "social_media_url": "https://static.tokkobroker.com/sm_pics/94561_1770387198400288252853806439931232304582732262395789643488972642986353506340_og.jpg",
+            "thumb": "https://static.tokkobroker.com/dev_thumbs/94561_1770387198400288252853806439931232304582732262395789643488972642986353506340_thumb.jpg"
+          },
+          {
+            "description": null,
+            "image": "https://static.tokkobroker.com/dev_pictures/94561_93061734394657851218767638869212464479977493478358110555968039600662078197968.jpg",
+            "is_blueprint": false,
+            "is_front_cover": false,
+            "order": 2,
+            "original": "https://static.tokkobroker.com/dev_original_pictures/94561_93061734394657851218767638869212464479977493478358110555968039600662078197968.jpg",
+            "social_media_url": "https://static.tokkobroker.com/sm_pics/94561_93061734394657851218767638869212464479977493478358110555968039600662078197968_og.jpg",
+            "thumb": "https://static.tokkobroker.com/dev_thumbs/94561_93061734394657851218767638869212464479977493478358110555968039600662078197968_thumb.jpg"
+          },
+          {
+            "description": null,
+            "image": "https://static.tokkobroker.com/dev_pictures/94561_53884575685752388932160016597506836372374474762290899308900062218144831723227.jpg",
+            "is_blueprint": false,
+            "is_front_cover": false,
+            "order": 3,
+            "original": "https://static.tokkobroker.com/dev_original_pictures/94561_53884575685752388932160016597506836372374474762290899308900062218144831723227.jpg",
+            "social_media_url": "https://static.tokkobroker.com/sm_pics/94561_53884575685752388932160016597506836372374474762290899308900062218144831723227_og.jpg",
+            "thumb": "https://static.tokkobroker.com/dev_thumbs/94561_53884575685752388932160016597506836372374474762290899308900062218144831723227_thumb.jpg"
+          },
+          {
+            "description": null,
+            "image": "https://static.tokkobroker.com/dev_pictures/94561_25779579706664093794915699206146123127388711433046037940000050059566086031128.jpg",
+            "is_blueprint": false,
+            "is_front_cover": false,
+            "order": 4,
+            "original": "https://static.tokkobroker.com/dev_original_pictures/94561_25779579706664093794915699206146123127388711433046037940000050059566086031128.jpg",
+            "social_media_url": "https://static.tokkobroker.com/sm_pics/94561_25779579706664093794915699206146123127388711433046037940000050059566086031128_og.jpg",
+            "thumb": "https://static.tokkobroker.com/dev_thumbs/94561_25779579706664093794915699206146123127388711433046037940000050059566086031128_thumb.jpg"
+          },
+          {
+            "description": null,
+            "image": "https://static.tokkobroker.com/dev_pictures/94561_61466720692838629711043198769967733756968811266364685053379230801250028414290.jpg",
+            "is_blueprint": false,
+            "is_front_cover": false,
+            "order": 5,
+            "original": "https://static.tokkobroker.com/dev_original_pictures/94561_61466720692838629711043198769967733756968811266364685053379230801250028414290.jpg",
+            "social_media_url": "https://static.tokkobroker.com/sm_pics/94561_61466720692838629711043198769967733756968811266364685053379230801250028414290_og.jpg",
+            "thumb": "https://static.tokkobroker.com/dev_thumbs/94561_61466720692838629711043198769967733756968811266364685053379230801250028414290_thumb.jpg"
+          },
+          {
+            "description": null,
+            "image": "https://static.tokkobroker.com/dev_pictures/94561_7148633602028586004880954542625063329910082535056556123530922663982904551779.jpg",
+            "is_blueprint": false,
+            "is_front_cover": false,
+            "order": 6,
+            "original": "https://static.tokkobroker.com/dev_original_pictures/94561_7148633602028586004880954542625063329910082535056556123530922663982904551779.jpg",
+            "social_media_url": "https://static.tokkobroker.com/sm_pics/94561_7148633602028586004880954542625063329910082535056556123530922663982904551779_og.jpg",
+            "thumb": "https://static.tokkobroker.com/dev_thumbs/94561_7148633602028586004880954542625063329910082535056556123530922663982904551779_thumb.jpg"
+          },
+          {
+            "description": null,
+            "image": "https://static.tokkobroker.com/dev_pictures/94561_19414676653923864961311162313756738123072375743707620930912701672157567472098.jpg",
+            "is_blueprint": false,
+            "is_front_cover": true,
+            "order": 7,
+            "original": "https://static.tokkobroker.com/dev_original_pictures/94561_19414676653923864961311162313756738123072375743707620930912701672157567472098.jpg",
+            "social_media_url": "https://static.tokkobroker.com/sm_pics/94561_19414676653923864961311162313756738123072375743707620930912701672157567472098_og.jpg",
+            "thumb": "https://static.tokkobroker.com/dev_thumbs/94561_19414676653923864961311162313756738123072375743707620930912701672157567472098_thumb.jpg"
+          },
+          {
+            "description": null,
+            "image": "https://static.tokkobroker.com/dev_pictures/94561_61958771784489984464735067532655623378198836353262188078831881165916505800167.jpg",
+            "is_blueprint": false,
+            "is_front_cover": false,
+            "order": 8,
+            "original": "https://static.tokkobroker.com/dev_original_pictures/94561_61958771784489984464735067532655623378198836353262188078831881165916505800167.jpg",
+            "social_media_url": "https://static.tokkobroker.com/sm_pics/94561_61958771784489984464735067532655623378198836353262188078831881165916505800167_og.jpg",
+            "thumb": "https://static.tokkobroker.com/dev_thumbs/94561_61958771784489984464735067532655623378198836353262188078831881165916505800167_thumb.jpg"
+          },
+          {
+            "description": null,
+            "image": "https://static.tokkobroker.com/dev_pictures/94561_102605515035759044603542983182243198327623915055656221730993315200149744196154.jpg",
+            "is_blueprint": false,
+            "is_front_cover": false,
+            "order": 9,
+            "original": "https://static.tokkobroker.com/dev_original_pictures/94561_102605515035759044603542983182243198327623915055656221730993315200149744196154.jpg",
+            "social_media_url": "https://static.tokkobroker.com/sm_pics/94561_102605515035759044603542983182243198327623915055656221730993315200149744196154_og.jpg",
+            "thumb": "https://static.tokkobroker.com/dev_thumbs/94561_102605515035759044603542983182243198327623915055656221730993315200149744196154_thumb.jpg"
+          }
+        ],
+        "publication_title": "Edificio en La Perla",
+        "reference_code": "OBU94561",
+        "resource_uri": "/api/v1/development/94561/",
+        "tags": [
+          {
+            "id": 1,
+            "name": "Agua Corriente",
+            "type": 1
+          },
+          {
+            "id": 2,
+            "name": "Cloaca",
+            "type": 1
+          },
+          {
+            "id": 3,
+            "name": "Gas Natural",
+            "type": 1
+          },
+          {
+            "id": 4,
+            "name": "Internet",
+            "type": 1
+          },
+          {
+            "id": 5,
+            "name": "Electricidad",
+            "type": 1
+          },
+          {
+            "id": 6,
+            "name": "Pavimento",
+            "type": 1
+          },
+          {
+            "id": 7,
+            "name": "Teléfono",
+            "type": 1
+          },
+          {
+            "id": 8,
+            "name": "Cable",
+            "type": 1
+          },
+          {
+            "id": 31,
+            "name": "Calefacción",
+            "type": 3
+          },
+          {
+            "id": 35,
+            "name": "Parrilla",
+            "type": 3
+          },
+          {
+            "id": 36,
+            "name": "Quincho",
+            "type": 3
+          },
+          {
+            "id": 41,
+            "name": "SUM",
+            "type": 3
+          },
+          {
+            "id": 203,
+            "name": "Preinstalación de aire acondicionado",
+            "type": 3
+          },
+          {
+            "id": 931,
+            "name": "Potencial alto para alquilar",
+            "type": 9
+          },
+          {
+            "id": 1248,
+            "name": "En construcción",
+            "type": 3
+          },
+          {
+            "id": 1390,
+            "name": "Luminoso",
+            "type": 3
+          },
+          {
+            "id": 1443,
+            "name": "Agua Potable",
+            "type": 1
+          },
+          {
+            "id": 1512,
+            "name": "Calefacción individual",
+            "type": 3
+          },
+          {
+            "id": 1514,
+            "name": "Calefacción por radiadores",
+            "type": 3
+          },
+          {
+            "id": 1529,
+            "name": "Venta Directa",
+            "type": 9
+          },
+          {
+            "id": 1573,
+            "name": "Alumbrado público",
+            "type": 1
+          }
+        ],
+        "type": {
+          "code": "BU",
+          "id": 2,
+          "name": "Edificio"
+        },
+        "users_in_charge": {
+          "cellphone": "",
+          "email": "laura@obrasdemar.com",
+          "id": 122960,
+          "name": "Laura Suarez",
+          "phone": "",
+          "picture": "https://static.tokkobroker.com/static/img/user_disabled.png",
+          "position": ""
+        },
+        "videos": [],
+        "web_url": "http://www.dinal.com.ar"
+      },
+      "development_excel_extra_data": "[]",
+      "dining_room": 0,
+      "disposition": null,
+      "down_payment": "0.00",
+      "expenses": 0,
+      "extra_attributes": [],
+      "fake_address": "Punta de Arenas VIII - Catamarca 1457",
+      "files": [],
+      "fire_insurance_cost": "0.00",
+      "floor": "7",
+      "floors_amount": 0,
+      "front_measure": "0.00",
+      "geo_lat": "-37.9909401",
+      "geo_long": "-57.5457272",
+      "gm_location_type": "UNKNOWN",
+      "guests_amount": 0,
+      "has_temporary_rent": false,
+      "id": 14999111,
+      "internal_data": {
+        "commission": "",
+        "cotization_users": [],
+        "internal_comments": "",
+        "key_location": "Unknown",
+        "legally_checked": 3,
+        "legally_checked_text": "",
+        "maintenance_user": "",
+        "network_information": "",
+        "producer_comision": "0.00",
+        "property_owners": [
+          {
+            "birthdate": null,
+            "cellphone": "+54 9 2233 42-4988",
+            "created_at": "2025-02-20T17:03:37",
+            "document_number": "",
+            "email": "obrasdemar@gmail.com",
+            "id": 50627939,
+            "name": "Dinal Obras de Mar",
+            "other_email": "",
+            "other_phone": "",
+            "phone": "+54 9 2233 42-4988",
+            "updated_at": "2026-12-16T17:04:57",
+            "work_email": "obrasdemar@gmail.com"
+          }
+        ],
+        "transaction_requirements": ""
+      },
+      "iptu": 0,
+      "iptu_type": "No informado",
+      "is_denounced": false,
+      "is_starred_on_web": false,
+      "lead_receiver_user": {
+        "cellphone": "",
+        "email": "marketing@obrasdemar.com",
+        "id": 123159,
+        "name": "MARKETING",
+        "phone": "",
+        "picture": "https://static.tokkobroker.com/static/img/user.png",
+        "position": ""
+      },
+      "legally_checked": "Desconocido",
+      "links": [],
+      "livable_area": "0.00",
+      "living_amount": 0,
+      "location": {
+        "divisions": [],
+        "full_location": "Argentina | Costa Atlantica | Mar Del Plata | La Perla",
+        "id": 102435,
+        "name": "La Perla",
+        "parent_division": "/api/v1/location/26624/",
+        "short_location": "Costa Atlantica | Mar Del Plata | La Perla",
+        "state": null,
+        "type": "Barrio",
+        "weight": 559,
+        "zip_code": null
+      },
+      "location_level": null,
+      "lot_number": "",
+      "occupation": [],
+      "operations": [
+        {
+          "operation_id": 1,
+          "operation_type": "Venta",
+          "prices": [
+            {
+              "currency": "ARS",
+              "is_promotional": false,
+              "period": 0,
+              "price": 1
+            },
+            {
+              "currency": "USD",
+              "is_promotional": false,
+              "period": 0,
+              "price": 122000
+            }
+          ]
+        }
+      ],
+      "orientation": null,
+      "parking_lot_amount": 0,
+      "parking_lot_condition": null,
+      "parking_lot_type": null,
+      "photos": [
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/14999111_48000973637663282868567130044033089506366765928192031575057512061469259490383.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 0,
+          "original": "https://static.tokkobroker.com/original_pictures/14999111_480009736376632828685671300440330895063667659281920315750575120614692.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/14999111_48000973637663282868567130044033089506366765928192031575057512061469259490383_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/14999111_48000973637663282868567130044033089506366765928192031575057512061469259490383_th.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/14999111_36490315232548957450546960589084420979360618736185528187250474808714013788263.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 1,
+          "original": "https://static.tokkobroker.com/original_pictures/14999111_364903152325489574505469605890844209793606187361855281872504748087140.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/14999111_36490315232548957450546960589084420979360618736185528187250474808714013788263_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/14999111_36490315232548957450546960589084420979360618736185528187250474808714013788263_th.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/14999111_71584431796970249784825509725929128565250035808739848711815291682041679743901.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 2,
+          "original": "https://static.tokkobroker.com/original_pictures/14999111_715844317969702497848255097259291285652500358087398487118152916820416.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/14999111_71584431796970249784825509725929128565250035808739848711815291682041679743901_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/14999111_71584431796970249784825509725929128565250035808739848711815291682041679743901_th.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/14999111_91521604262556146574883698671176246543156739824148396926985499396840388217816.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 3,
+          "original": "https://static.tokkobroker.com/original_pictures/14999111_915216042625561465748836986711762465431567398241483969269854993968403.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/14999111_91521604262556146574883698671176246543156739824148396926985499396840388217816_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/14999111_91521604262556146574883698671176246543156739824148396926985499396840388217816_th.jpg"
+        }
+      ],
+      "portal_footer": "",
+      "price_m2_currency": null,
+      "private_area": "0.00",
+      "producer": {
+        "cellphone": "",
+        "email": "marketing@obrasdemar.com",
+        "id": 123159,
+        "name": "MARKETING",
+        "phone": "",
+        "picture": "https://static.tokkobroker.com/static/img/user.png",
+        "position": ""
+      },
+      "property_condition": "---",
+      "public_url": "https://ficha.info/p/fba57jdGcBFm7wa",
+      "publication_title": "Departamento - La Perla",
+      "quality_level": null,
+      "real_address": "Catamarca 1457",
+      "reference_code": "OBU94561 AP14999111",
+      "rent_price_m2": null,
+      "rich_description": "",
+      "roofed_surface": "65.00",
+      "room_amount": 0,
+      "sale_price_m2": 1876.92,
+      "semiroofed_surface": "0.00",
+      "seo_description": "",
+      "seo_keywords": "",
+      "situation": "---",
+      "status": 2,
+      "suite_amount": 0,
+      "suites_with_closets": 0,
+      "surface": "0.00",
+      "surface_measurement": "M2",
+      "tags": [
+        {
+          "id": 1,
+          "name": "Agua Corriente",
+          "type": 1
+        },
+        {
+          "id": 2,
+          "name": "Cloaca",
+          "type": 1
+        },
+        {
+          "id": 3,
+          "name": "Gas Natural",
+          "type": 1
+        },
+        {
+          "id": 4,
+          "name": "Internet",
+          "type": 1
+        },
+        {
+          "id": 5,
+          "name": "Electricidad",
+          "type": 1
+        },
+        {
+          "id": 6,
+          "name": "Pavimento",
+          "type": 1
+        },
+        {
+          "id": 7,
+          "name": "Teléfono",
+          "type": 1
+        },
+        {
+          "id": 8,
+          "name": "Cable",
+          "type": 1
+        },
+        {
+          "id": 10,
+          "name": "Balcón",
+          "type": 2
+        },
+        {
+          "id": 12,
+          "name": "Cocina",
+          "type": 2
+        },
+        {
+          "id": 31,
+          "name": "Calefacción",
+          "type": 3
+        },
+        {
+          "id": 35,
+          "name": "Parrilla",
+          "type": 3
+        },
+        {
+          "id": 36,
+          "name": "Quincho",
+          "type": 3
+        },
+        {
+          "id": 41,
+          "name": "SUM",
+          "type": 3
+        },
+        {
+          "id": 203,
+          "name": "Preinstalación de aire acondicionado",
+          "type": 3
+        },
+        {
+          "id": 931,
+          "name": "Potencial alto para alquilar",
+          "type": 9
+        },
+        {
+          "id": 1248,
+          "name": "En construcción",
+          "type": 3
+        },
+        {
+          "id": 1390,
+          "name": "Luminoso",
+          "type": 3
+        },
+        {
+          "id": 1443,
+          "name": "Agua Potable",
+          "type": 1
+        },
+        {
+          "id": 1512,
+          "name": "Calefacción individual",
+          "type": 3
+        },
+        {
+          "id": 1514,
+          "name": "Calefacción por radiadores",
+          "type": 3
+        },
+        {
+          "id": 1529,
+          "name": "Venta Directa",
+          "type": 9
+        },
+        {
+          "id": 1573,
+          "name": "Alumbrado público",
+          "type": 1
         }
       ],
       "toilet_amount": 0,

@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastSync": "2026-12-16T16:31:57.726Z"
+    "lastSync": "2026-12-17T12:09:50.777Z"
   },
   "objects": [
     {
@@ -2634,6 +2634,408 @@
       "zonification": "",
       "_last_changed": "2026-12-02T00:49:04.551Z",
       "enhanced_description": "<h3>Ubicación</h3>\n<ul>\n<li>A 7 cuadras de la Estación Villa Ballester y del centro comercial</li>\n<li>Varias líneas de colectivos en la zona</li>\n</ul>\n\n<h3>Características del departamento</h3>\n<ul>\n<li>Living comedor con cocina integrada, muebles altos y bajos</li>\n<li>Dormitorio principal con frente de placard</li>\n<li>Segundo dormitorio chico</li>\n<li>Baño completo</li>\n<li>Balcón al frente</li>\n<li>Muy luminoso</li>\n</ul>\n\n<h3>Oportunidad</h3>\n<p>Departamento 3 ambientes - 1° piso por escalera. Ideal para inversión.</p>\n\n<h3>Condiciones especiales</h3>\n<p>Escucha ofertas razonables.</p>"
+    },
+    {
+      "address": "ALQUILER - Almirante Brown 3154 6° - Villa Ballester",
+      "address_complement": "",
+      "age": 12,
+      "apartment_door": "",
+      "appartments_per_floor": 0,
+      "bathroom_amount": 1,
+      "block_number": "",
+      "branch": {
+        "address": "Alte Brown 3295",
+        "alternative_phone": "77170405",
+        "alternative_phone_area": "11",
+        "alternative_phone_country_code": "+549",
+        "alternative_phone_extension": "",
+        "branch_type": "Internal",
+        "contact_time": "De Lun a Vie de 10 a 13  y de 14 a 18.30",
+        "created_date": "2018-11-23T15:14:30",
+        "deleted_at": null,
+        "display_name": "Dinal",
+        "email": "info@dinalpropiedades.com",
+        "geo_lat": "-34.554152901810376",
+        "geo_long": "-58.56033015478516",
+        "gm_location_type": "BY_HAND",
+        "id": 7883,
+        "is_default": false,
+        "logo": "https://static.tokkobroker.com/branch_logos/7883/px%20(1).jpg",
+        "name": "Villa Ballester",
+        "pdf_footer_text": "",
+        "phone": "77170405",
+        "phone_area": "011",
+        "phone_country_code": "",
+        "phone_extension": "",
+        "use_pdf_footer": false
+      },
+      "building": "",
+      "cleaning_tax": "0.00",
+      "common_area": "0.00",
+      "covered_parking_lot": 0,
+      "created_at": "2018-12-10T20:08:46",
+      "credit_eligible": "No especificado",
+      "custom1": "0.00",
+      "custom_tags": [],
+      "deleted_at": "2026-12-16T19:13:55",
+      "depth_measure": "0.00",
+      "description": "                                        Excelente Monoambiente en ALQUILER  – 6° Piso al Contrafrente con Vista Abierta\n\nModerno y luminoso monoambiente con hermosa vista, ubicado a pocas cuadras del centro comercial de Villa Ballester y de la estación de tren Línea Mitre. La zona cuenta con múltiples líneas de colectivo que garantizan una excelente conectividad.\nLa unidad dispone de:\t•\tCocina completa con muebles altos y bajos + barra desayunadora.\t•\tAmplio living comedor con salida al balcón.\t•\tBaño completo.\t•\tBalcón al contrafrente con vista despejada.\n\n REQUISITOS:Ajuste : Trimestral por ICL Garantía: FianzaContrato por 24 mesesNo se aceptan mascotas\n\n        \n        \r\n\r\n            ",
+      "development": null,
+      "development_excel_extra_data": "[]",
+      "dining_room": 1,
+      "disposition": "Contrafrente",
+      "down_payment": "0.00",
+      "expenses": 120000,
+      "extra_attributes": [],
+      "fake_address": "ALQUILER - Almirante Brown 3154 6° - Villa Ballester",
+      "files": [],
+      "fire_insurance_cost": "0.00",
+      "floor": "",
+      "floors_amount": 0,
+      "front_measure": "0.00",
+      "geo_lat": "-34.5528903",
+      "geo_long": "-58.5587208",
+      "gm_location_type": "RANGE_INTERPOLATED",
+      "guests_amount": 0,
+      "has_temporary_rent": false,
+      "id": 1247453,
+      "internal_data": {
+        "commission": "",
+        "cotization_users": [
+          {
+            "cellphone": "",
+            "email": "estefania@lenerconstructora.com",
+            "id": 12863,
+            "name": "Estefanía Ruiz",
+            "phone": "5491164361021",
+            "picture": "https://static.tokkobroker.com/static/img/user_disabled.png",
+            "position": ""
+          }
+        ],
+        "internal_comments": "",
+        "key_location": "Unknown",
+        "legally_checked": 3,
+        "legally_checked_text": "",
+        "maintenance_user": {
+          "cellphone": "1126822368",
+          "email": "Micaela@dinalpropiedades.com",
+          "id": 12879,
+          "name": "Micaela Favilla",
+          "phone": "",
+          "picture": "https://static.tokkobroker.com/static/img/user_disabled.png",
+          "position": ""
+        },
+        "network_information": "",
+        "producer_comision": "0.00",
+        "property_owners": [
+          {
+            "birthdate": null,
+            "cellphone": " 54 9 11 6189-4978",
+            "created_at": "2018-12-10T20:07:11",
+            "document_number": "",
+            "email": "",
+            "id": 7567308,
+            "name": "Prote",
+            "other_email": "",
+            "other_phone": "",
+            "phone": "",
+            "updated_at": "2024-11-22T14:22:54",
+            "work_email": ""
+          }
+        ],
+        "transaction_requirements": ""
+      },
+      "iptu": 0,
+      "iptu_type": "No informado",
+      "is_denounced": false,
+      "is_starred_on_web": false,
+      "lead_receiver_user": {
+        "cellphone": "",
+        "email": "estefania@lenerconstructora.com",
+        "id": 12863,
+        "name": "Estefanía Ruiz",
+        "phone": "5491164361021",
+        "picture": "https://static.tokkobroker.com/static/img/user_disabled.png",
+        "position": ""
+      },
+      "legally_checked": "Desconocido",
+      "links": [],
+      "livable_area": "0.00",
+      "living_amount": 0,
+      "location": {
+        "divisions": [
+          {
+            "id": 25035,
+            "name": "Chilavert",
+            "resource_uri": "/api/v1/location/25035/"
+          },
+          {
+            "id": 25036,
+            "name": "Malaver",
+            "resource_uri": "/api/v1/location/25036/"
+          },
+          {
+            "id": 25037,
+            "name": "V.Zagala",
+            "resource_uri": "/api/v1/location/25037/"
+          }
+        ],
+        "full_location": "Argentina | G.B.A. Zona Norte | General San Martin | Villa Ballester",
+        "id": 25034,
+        "name": "Villa Ballester",
+        "parent_division": "/api/v1/location/25013/",
+        "short_location": "G.B.A. Zona Norte | General San Martin | Villa Ballester",
+        "state": null,
+        "type": "Localidad",
+        "weight": 7615,
+        "zip_code": null
+      },
+      "location_level": null,
+      "lot_number": "",
+      "occupation": [],
+      "operations": [
+        {
+          "operation_id": 2,
+          "operation_type": "Alquiler",
+          "prices": [
+            {
+              "currency": "ARS",
+              "is_promotional": false,
+              "period": 0,
+              "price": 640000
+            }
+          ]
+        }
+      ],
+      "orientation": null,
+      "parking_lot_amount": 0,
+      "parking_lot_condition": null,
+      "parking_lot_type": null,
+      "photos": [
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/1247453_47698999582782189645031525610512842128098466059413286369999892502058895174725.jpg",
+          "is_blueprint": false,
+          "is_front_cover": true,
+          "order": 0,
+          "original": "https://static.tokkobroker.com/original_pictures/1247453_47698999582782189645031525610512842128098466059413286369999892502058895174725.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/107101348_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/1247453_47698999582782189645031525610512842128098466059413286369999892502058895174725_thumb.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/49150373480217667463595628975612165257325919222607495833426884939536022598575.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 1,
+          "original": "https://static.tokkobroker.com/original_pictures/49150373480217667463595628975612165257325919222607495833426884939536022598575.jpg",
+          "social_media_url": null,
+          "thumb": "https://static.tokkobroker.com/thumbs/49150373480217667463595628975612165257325919222607495833426884939536022598575_thumb.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/86933541346219384460822074747615219595075205016881926933766334708710577904758.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 2,
+          "original": "https://static.tokkobroker.com/original_pictures/86933541346219384460822074747615219595075205016881926933766334708710577904758.jpg",
+          "social_media_url": null,
+          "thumb": "https://static.tokkobroker.com/thumbs/86933541346219384460822074747615219595075205016881926933766334708710577904758_thumb.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/72470903676246897069884718429325280172911743363972858907260261136923575547139.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 3,
+          "original": "https://static.tokkobroker.com/original_pictures/72470903676246897069884718429325280172911743363972858907260261136923575547139.jpg",
+          "social_media_url": null,
+          "thumb": "https://static.tokkobroker.com/thumbs/72470903676246897069884718429325280172911743363972858907260261136923575547139_thumb.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/53497397538398959358662534827932606567887521863863191142680465624247511213931.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 4,
+          "original": "https://static.tokkobroker.com/original_pictures/53497397538398959358662534827932606567887521863863191142680465624247511213931.jpg",
+          "social_media_url": null,
+          "thumb": "https://static.tokkobroker.com/thumbs/53497397538398959358662534827932606567887521863863191142680465624247511213931_thumb.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/32737934194670712183354396804248049263537839812573631784459716209498619003000.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 5,
+          "original": "https://static.tokkobroker.com/original_pictures/32737934194670712183354396804248049263537839812573631784459716209498619003000.jpg",
+          "social_media_url": null,
+          "thumb": "https://static.tokkobroker.com/thumbs/32737934194670712183354396804248049263537839812573631784459716209498619003000_thumb.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/105356294650186952807936111895297078788027629175746609263724147293848039488552.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 6,
+          "original": "https://static.tokkobroker.com/original_pictures/105356294650186952807936111895297078788027629175746609263724147293848039488552.jpg",
+          "social_media_url": null,
+          "thumb": "https://static.tokkobroker.com/thumbs/105356294650186952807936111895297078788027629175746609263724147293848039488552_thumb.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/21277090378726437281797212372171471966574865263387852400494341022905796686993.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 7,
+          "original": "https://static.tokkobroker.com/original_pictures/21277090378726437281797212372171471966574865263387852400494341022905796686993.jpg",
+          "social_media_url": null,
+          "thumb": "https://static.tokkobroker.com/thumbs/21277090378726437281797212372171471966574865263387852400494341022905796686993_thumb.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/18184562356327325957747040916715666558489625055194453295934733901564892630822.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 8,
+          "original": "https://static.tokkobroker.com/original_pictures/18184562356327325957747040916715666558489625055194453295934733901564892630822.jpg",
+          "social_media_url": null,
+          "thumb": "https://static.tokkobroker.com/thumbs/18184562356327325957747040916715666558489625055194453295934733901564892630822_thumb.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/2522687549049169014635212038150739093641974629033234169270524754173657478372.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 9,
+          "original": "https://static.tokkobroker.com/original_pictures/2522687549049169014635212038150739093641974629033234169270524754173657478372.jpg",
+          "social_media_url": null,
+          "thumb": "https://static.tokkobroker.com/thumbs/2522687549049169014635212038150739093641974629033234169270524754173657478372_thumb.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/38794852451258292171146319784250486670519778495027591476163591604172706172311.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 10,
+          "original": "https://static.tokkobroker.com/original_pictures/38794852451258292171146319784250486670519778495027591476163591604172706172311.jpg",
+          "social_media_url": null,
+          "thumb": "https://static.tokkobroker.com/thumbs/38794852451258292171146319784250486670519778495027591476163591604172706172311_thumb.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/115212150692196160214969553077907930095819008753282192435254580955565938581937.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 11,
+          "original": "https://static.tokkobroker.com/original_pictures/115212150692196160214969553077907930095819008753282192435254580955565938581937.jpg",
+          "social_media_url": null,
+          "thumb": "https://static.tokkobroker.com/thumbs/115212150692196160214969553077907930095819008753282192435254580955565938581937_thumb.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/43153774912208175422937351270116053742675236778775588956185529280838204436321.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 12,
+          "original": "https://static.tokkobroker.com/original_pictures/43153774912208175422937351270116053742675236778775588956185529280838204436321.jpg",
+          "social_media_url": null,
+          "thumb": "https://static.tokkobroker.com/thumbs/43153774912208175422937351270116053742675236778775588956185529280838204436321_thumb.jpg"
+        }
+      ],
+      "portal_footer": "",
+      "price_m2_currency": null,
+      "private_area": "0.00",
+      "producer": {
+        "cellphone": "",
+        "email": "estefania@lenerconstructora.com",
+        "id": 12863,
+        "name": "Estefanía Ruiz",
+        "phone": "5491164361021",
+        "picture": "https://static.tokkobroker.com/static/img/user_disabled.png",
+        "position": ""
+      },
+      "property_condition": "Excelente",
+      "public_url": "https://ficha.info/p/efoGnddvDcKKxa",
+      "publication_title": "Excelente Monoambiente en Villa ballester",
+      "quality_level": null,
+      "real_address": "ALQUILER - Almirante Brown 3154 6° - Villa Ballester",
+      "reference_code": "DAP1247453",
+      "rent_price_m2": null,
+      "rich_description": "                                        <p><span style=\"font-weight: bold;\">Excelente Monoambiente en ALQUILER&nbsp; – 6° Piso al Contrafrente con Vista Abierta</span></p><div><br></div><div>Moderno y luminoso monoambiente con hermosa vista, ubicado a pocas cuadras del centro comercial de Villa Ballester y de la estación de tren Línea Mitre. La zona cuenta con múltiples líneas de colectivo que garantizan una excelente conectividad.</div><div><br></div><div>La unidad dispone de:</div><div>\t•\tCocina completa con muebles altos y bajos + barra desayunadora.</div><div>\t•\tAmplio living comedor con salida al balcón.</div><div>\t•\tBaño completo.</div><div>\t•\tBalcón al contrafrente con vista despejada.</div><div><span style=\"text-decoration-line: underline;\"><br></span></div><div><span style=\"text-decoration-line: underline;\"><br></span></div><div><span style=\"text-decoration-line: underline;\">&nbsp;REQUISITOS:</span></div><div>Ajuste : Trimestral por ICL&nbsp;</div><div>Garantía: Fianza</div><div>Contrato por 24 meses</div><div><span style=\"font-weight: bold;\">No se aceptan mascotas</span></div><div><br></div><br>        <br>        \r\n\r\n            ",
+      "roofed_surface": "31.00",
+      "room_amount": 1,
+      "sale_price_m2": null,
+      "semiroofed_surface": "3.68",
+      "seo_description": "",
+      "seo_keywords": "",
+      "situation": "Vacía ",
+      "status": 2,
+      "suite_amount": 0,
+      "suites_with_closets": 0,
+      "surface": "0.00",
+      "surface_measurement": "M2",
+      "tags": [
+        {
+          "id": 1,
+          "name": "Agua Corriente",
+          "type": 1
+        },
+        {
+          "id": 2,
+          "name": "Cloaca",
+          "type": 1
+        },
+        {
+          "id": 3,
+          "name": "Gas Natural",
+          "type": 1
+        },
+        {
+          "id": 5,
+          "name": "Electricidad",
+          "type": 1
+        },
+        {
+          "id": 6,
+          "name": "Pavimento",
+          "type": 1
+        },
+        {
+          "id": 12,
+          "name": "Cocina",
+          "type": 2
+        },
+        {
+          "id": 1443,
+          "name": "Agua Potable",
+          "type": 1
+        },
+        {
+          "id": 1573,
+          "name": "Alumbrado público",
+          "type": 1
+        }
+      ],
+      "toilet_amount": 0,
+      "total_area": "0.00",
+      "total_suites": 0,
+      "total_surface": "35.00",
+      "transaction_requirements": "",
+      "tv_rooms": 0,
+      "type": {
+        "code": "AP",
+        "id": 2,
+        "name": "Departamento"
+      },
+      "uncovered_parking_lot": 0,
+      "unroofed_surface": "0.00",
+      "videos": [],
+      "web_price": true,
+      "zip_code": null,
+      "zonification": "",
+      "_last_changed": "2018-12-10T20:08:46",
+      "enhanced_description": "<h3>Excelente Monoambiente en Alquiler – 6° Piso al Contrafrente con Vista Abierta</h3>\n\n<p>Moderno y luminoso monoambiente con hermosa vista, ubicado a pocas cuadras del centro comercial de Villa Ballester y de la estación de tren Línea Mitre. La zona cuenta con múltiples líneas de colectivo que garantizan una excelente conectividad.</p>\n\n<h3>Características</h3>\n\n<ul>\n<li>Cocina completa con muebles altos y bajos más barra desayunadora</li>\n<li>Amplio living comedor con salida al balcón</li>\n<li>Baño completo</li>\n<li>Balcón al contrafrente con vista despejada</li>\n</ul>\n\n<h3>Requisitos</h3>\n\n<ul>\n<li>Ajuste trimestral por ICL</li>\n<li>Garantía: Fianza</li>\n<li>Contrato por 24 meses</li>\n<li>No se aceptan mascotas</li>\n</ul>"
     },
     {
       "address": "Intendente Larralde al 1900",
@@ -28706,7 +29108,7 @@
       "credit_eligible": "No especificado",
       "custom1": "0.00",
       "custom_tags": [],
-      "deleted_at": "2026-12-14T21:12:34",
+      "deleted_at": "2026-12-16T18:00:21",
       "depth_measure": "0.00",
       "description": "                                                                                            \nEdificio ubicado sobre calle Cochabamba 2137, Zona de fácil acceso, a cuatro cuadras de Av. Perón, a una cuadra de Av. Ayacucho (salida directa a General Paz y 25 de Mayo). A cuatro cuadras de Est. De Tren Mitre. Muy cerca de Centro Comercial y Colegios\n\n\n\nLa unidad publicada corresponde a un departamento en piso 11 contrafrente. Departamento de 46 m2, muy luminoso, que cuenta con un dormitorio. Tiene cocina con muebles alto y bajo mesada, con living comedor integrado, baño completo con ducha y balcón con parrilla.\n\n\n\nDetalles Generales del Proyecto:\n\n-Mamposterías divisorias unidades en ladrillo cerámico hueco y exteriores con DOBLE muro de ladrillo hueco con estructura HORMIGÓN ARMADO.\n\n-Terminaciones exteriores revoque pintado y/o pintura plástica Tipo Tarquini.\n\n-Aberturas de aluminio DVH (Doble Vidrio Hermético).\n\n-Pisos porcelanato de primera calidad.\n\n-Dormitorio con piso porcelanato símil madera y frente placard 2 puertas piso a techo.\n-Cielorrasos en yeso armado o aplicado según corresponda.\n\n-Paredes interiores con terminación en yeso.\n\n-Puertas interiores placa.\n\n-Instalación de agua fría y caliente en termofusión.\n\n-Termo eléctrico para distribución de agua caliente, cocina eléctrica.\n\n-En baño: mampara de vidrio, vanitory y accesorios, griferías primera marca, cerámica de piso a techo.\n\n-Equipamiento de cocina completo enchapados en melamina.\n\n-Mesada cocina en granito, pileta acero inoxidable y grifería monocomando FV.\n\n-Instalación para la colocación de Aire Acondicionado en estar y dormitorio.\n\n-Cañerías (vacías) para instalación cable y teléfono.\n\n-Portero eléctrico con cámara visor.\n\n\n\n        \n        \n        \n        \n\n            \r\n\r\n            ",
       "development": {
@@ -29261,13 +29663,13 @@
       "photos": [
         {
           "description": null,
-          "image": "https://static.tokkobroker.com/pictures/5730192_74779156799993778120029131447149678413928280347895375189344381769575784973624.jpg",
+          "image": "https://static.tokkobroker.com/pictures/5730192_105263626579412762104022462914925580579849751323475838682289079779055797401956.jpg",
           "is_blueprint": false,
           "is_front_cover": true,
-          "order": 0,
-          "original": "https://static.tokkobroker.com/original_pictures/5730192_7477915679999377812002913144714967841392828034789537518934438176957578.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/5730192_74779156799993778120029131447149678413928280347895375189344381769575784973624_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/5730192_74779156799993778120029131447149678413928280347895375189344381769575784973624_thu.jpg"
+          "order": 26,
+          "original": "https://static.tokkobroker.com/original_pictures/5730192_1052636265794127621040224629149255805798497513234758386822890797790557.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/5730192_105263626579412762104022462914925580579849751323475838682289079779055797401956_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/5730192_105263626579412762104022462914925580579849751323475838682289079779055797401956_th.jpg"
         },
         {
           "description": null,
@@ -29281,10 +29683,20 @@
         },
         {
           "description": null,
-          "image": "https://static.tokkobroker.com/pictures/5730192_110616880950294280304047061747133123120851419148997273501679590742862181690612.jpg",
+          "image": "https://static.tokkobroker.com/pictures/5730192_74779156799993778120029131447149678413928280347895375189344381769575784973624.jpg",
           "is_blueprint": false,
           "is_front_cover": false,
           "order": 1,
+          "original": "https://static.tokkobroker.com/original_pictures/5730192_7477915679999377812002913144714967841392828034789537518934438176957578.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/5730192_74779156799993778120029131447149678413928280347895375189344381769575784973624_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/5730192_74779156799993778120029131447149678413928280347895375189344381769575784973624_thu.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/5730192_110616880950294280304047061747133123120851419148997273501679590742862181690612.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 2,
           "original": "https://static.tokkobroker.com/original_pictures/5730192_110616880950294280304047061747133123120851419148997273501679590742862181690612.jpg",
           "social_media_url": "https://static.tokkobroker.com/sm_pics/5730192_110616880950294280304047061747133123120851419148997273501679590742862181690612_og.jpg",
           "thumb": "https://static.tokkobroker.com/thumbs/5730192_110616880950294280304047061747133123120851419148997273501679590742862181690612_thumb.jpg"
@@ -29294,7 +29706,7 @@
           "image": "https://static.tokkobroker.com/pictures/5730192_35654573059663132020530290232257794451085357030758911513188233507845972676582.jpg",
           "is_blueprint": false,
           "is_front_cover": false,
-          "order": 2,
+          "order": 3,
           "original": "https://static.tokkobroker.com/original_pictures/5730192_35654573059663132020530290232257794451085357030758911513188233507845972676582.jpg",
           "social_media_url": "https://static.tokkobroker.com/sm_pics/5730192_35654573059663132020530290232257794451085357030758911513188233507845972676582_og.jpg",
           "thumb": "https://static.tokkobroker.com/thumbs/5730192_35654573059663132020530290232257794451085357030758911513188233507845972676582_thumb.jpg"
@@ -29304,7 +29716,7 @@
           "image": "https://static.tokkobroker.com/pictures/5730192_106825442865100579473927236204850007683593691688908165639624968843291898546635.jpg",
           "is_blueprint": false,
           "is_front_cover": false,
-          "order": 3,
+          "order": 4,
           "original": "https://static.tokkobroker.com/original_pictures/5730192_106825442865100579473927236204850007683593691688908165639624968843291898546635.jpg",
           "social_media_url": "https://static.tokkobroker.com/sm_pics/108137230_og.jpg",
           "thumb": "https://static.tokkobroker.com/thumbs/5730192_106825442865100579473927236204850007683593691688908165639624968843291898546635_thumb.jpg"
@@ -29314,20 +29726,10 @@
           "image": "https://static.tokkobroker.com/pictures/5730192_33045018751925492393829283649336766352790877625456761793378883523334207389415.jpg",
           "is_blueprint": false,
           "is_front_cover": false,
-          "order": 4,
+          "order": 5,
           "original": "https://static.tokkobroker.com/original_pictures/5730192_33045018751925492393829283649336766352790877625456761793378883523334207389415.jpg",
           "social_media_url": "https://static.tokkobroker.com/sm_pics/95437131_og.jpg",
           "thumb": "https://static.tokkobroker.com/thumbs/5730192_33045018751925492393829283649336766352790877625456761793378883523334207389415_thumb.jpg"
-        },
-        {
-          "description": null,
-          "image": "https://static.tokkobroker.com/pictures/5730192_6792351226383387688635663661735368798641351949994992322386413725289923066883.jpg",
-          "is_blueprint": false,
-          "is_front_cover": false,
-          "order": 5,
-          "original": "https://static.tokkobroker.com/original_pictures/5730192_6792351226383387688635663661735368798641351949994992322386413725289923066883.jpg",
-          "social_media_url": null,
-          "thumb": "https://static.tokkobroker.com/thumbs/5730192_6792351226383387688635663661735368798641351949994992322386413725289923066883_thumb.jpg"
         },
         {
           "description": null,
@@ -29361,93 +29763,313 @@
         },
         {
           "description": null,
-          "image": "https://static.tokkobroker.com/pictures/5730192_158457606509602542393377144266248098615329632617362313171781209025632764007.jpg",
+          "image": "https://static.tokkobroker.com/pictures/5730192_20086474325769559053083320076374834883782652634420172841714583771186658179579.jpg",
           "is_blueprint": false,
           "is_front_cover": false,
           "order": 9,
-          "original": "https://static.tokkobroker.com/original_pictures/5730192_158457606509602542393377144266248098615329632617362313171781209025632764007.jpg",
-          "social_media_url": null,
-          "thumb": "https://static.tokkobroker.com/thumbs/5730192_158457606509602542393377144266248098615329632617362313171781209025632764007_thumb.jpg"
+          "original": "https://static.tokkobroker.com/original_pictures/5730192_2008647432576955905308332007637483488378265263442017284171458377118665.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/5730192_20086474325769559053083320076374834883782652634420172841714583771186658179579_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/5730192_20086474325769559053083320076374834883782652634420172841714583771186658179579_thu.jpg"
         },
         {
           "description": null,
-          "image": "https://static.tokkobroker.com/pictures/5730192_80964133025863425025183640490602098620778336056535312275582983737520739494796.jpg",
+          "image": "https://static.tokkobroker.com/pictures/5730192_30149443475601223272157578561467634793486970487768856698741683710852333997157.jpg",
           "is_blueprint": false,
           "is_front_cover": false,
           "order": 10,
-          "original": "https://static.tokkobroker.com/original_pictures/5730192_80964133025863425025183640490602098620778336056535312275582983737520739494796.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/108137116_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/5730192_80964133025863425025183640490602098620778336056535312275582983737520739494796_thumb.jpg"
+          "original": "https://static.tokkobroker.com/original_pictures/5730192_3014944347560122327215757856146763479348697048776885669874168371085233.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/5730192_30149443475601223272157578561467634793486970487768856698741683710852333997157_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/5730192_30149443475601223272157578561467634793486970487768856698741683710852333997157_thu.jpg"
         },
         {
           "description": null,
-          "image": "https://static.tokkobroker.com/pictures/5730192_30605867806530210709123575165172248537478280641621635816608846558510411041339.jpg",
+          "image": "https://static.tokkobroker.com/pictures/5730192_48964905309979797580058928918331914613201387657587478561181272008463909397582.jpg",
           "is_blueprint": false,
           "is_front_cover": false,
           "order": 11,
-          "original": "https://static.tokkobroker.com/original_pictures/5730192_30605867806530210709123575165172248537478280641621635816608846558510411041339.jpg",
-          "social_media_url": null,
-          "thumb": "https://static.tokkobroker.com/thumbs/5730192_30605867806530210709123575165172248537478280641621635816608846558510411041339_thumb.jpg"
+          "original": "https://static.tokkobroker.com/original_pictures/5730192_4896490530997979758005892891833191461320138765758747856118127200846390.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/5730192_48964905309979797580058928918331914613201387657587478561181272008463909397582_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/5730192_48964905309979797580058928918331914613201387657587478561181272008463909397582_thu.jpg"
         },
         {
           "description": null,
-          "image": "https://static.tokkobroker.com/pictures/5730192_34761588225083094050474612015216919355841606052788402418780736541071340893617.jpg",
+          "image": "https://static.tokkobroker.com/pictures/5730192_82542444450107195136308861020463255025871547951535403733598394846748680872207.jpg",
           "is_blueprint": false,
           "is_front_cover": false,
           "order": 12,
-          "original": "https://static.tokkobroker.com/original_pictures/5730192_34761588225083094050474612015216919355841606052788402418780736541071340893617.jpg",
-          "social_media_url": null,
-          "thumb": "https://static.tokkobroker.com/thumbs/5730192_34761588225083094050474612015216919355841606052788402418780736541071340893617_thumb.jpg"
+          "original": "https://static.tokkobroker.com/original_pictures/5730192_8254244445010719513630886102046325502587154795153540373359839484674868.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/5730192_82542444450107195136308861020463255025871547951535403733598394846748680872207_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/5730192_82542444450107195136308861020463255025871547951535403733598394846748680872207_thu.jpg"
         },
         {
           "description": null,
-          "image": "https://static.tokkobroker.com/pictures/5730192_42621887450252728032979422505590079443441152513583791611446519226246144391823.jpg",
+          "image": "https://static.tokkobroker.com/pictures/5730192_46025601790022099292708112305491410287653587634644161879131894570065620215962.jpg",
           "is_blueprint": false,
           "is_front_cover": false,
           "order": 13,
-          "original": "https://static.tokkobroker.com/original_pictures/5730192_42621887450252728032979422505590079443441152513583791611446519226246144391823.jpg",
-          "social_media_url": null,
-          "thumb": "https://static.tokkobroker.com/thumbs/5730192_42621887450252728032979422505590079443441152513583791611446519226246144391823_thumb.jpg"
+          "original": "https://static.tokkobroker.com/original_pictures/5730192_4602560179002209929270811230549141028765358763464416187913189457006562.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/5730192_46025601790022099292708112305491410287653587634644161879131894570065620215962_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/5730192_46025601790022099292708112305491410287653587634644161879131894570065620215962_thu.jpg"
         },
         {
           "description": null,
-          "image": "https://static.tokkobroker.com/pictures/5730192_110867472767507842283452440404006742273084985636332614310788393474513990098490.jpg",
+          "image": "https://static.tokkobroker.com/pictures/5730192_63329120669724806394154024505844213903151715474865994178724787155890032844989.jpg",
           "is_blueprint": false,
           "is_front_cover": false,
           "order": 14,
-          "original": "https://static.tokkobroker.com/original_pictures/5730192_110867472767507842283452440404006742273084985636332614310788393474513990098490.jpg",
-          "social_media_url": null,
-          "thumb": "https://static.tokkobroker.com/thumbs/5730192_110867472767507842283452440404006742273084985636332614310788393474513990098490_thumb.jpg"
+          "original": "https://static.tokkobroker.com/original_pictures/5730192_6332912066972480639415402450584421390315171547486599417872478715589003.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/5730192_63329120669724806394154024505844213903151715474865994178724787155890032844989_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/5730192_63329120669724806394154024505844213903151715474865994178724787155890032844989_thu.jpg"
         },
         {
           "description": null,
-          "image": "https://static.tokkobroker.com/pictures/5730192_22718848318719827125073545891320442566204099916021713284883785202265712090340.jpg",
+          "image": "https://static.tokkobroker.com/pictures/5730192_35786351277188561238265241808554778717869927418470646959105555421661993653923.jpg",
           "is_blueprint": false,
           "is_front_cover": false,
           "order": 15,
-          "original": "https://static.tokkobroker.com/original_pictures/5730192_22718848318719827125073545891320442566204099916021713284883785202265712090340.jpg",
-          "social_media_url": null,
-          "thumb": "https://static.tokkobroker.com/thumbs/5730192_22718848318719827125073545891320442566204099916021713284883785202265712090340_thumb.jpg"
+          "original": "https://static.tokkobroker.com/original_pictures/5730192_3578635127718856123826524180855477871786992741847064695910555542166199.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/5730192_35786351277188561238265241808554778717869927418470646959105555421661993653923_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/5730192_35786351277188561238265241808554778717869927418470646959105555421661993653923_thu.jpg"
         },
         {
           "description": null,
-          "image": "https://static.tokkobroker.com/pictures/5730192_107386128128789154110107392927166446480043802998975182167648520601644639270534.jpg",
+          "image": "https://static.tokkobroker.com/pictures/5730192_70027775467194076435633216472174463242886621146958136221772662183252510022342.jpg",
           "is_blueprint": false,
           "is_front_cover": false,
           "order": 16,
-          "original": "https://static.tokkobroker.com/original_pictures/5730192_107386128128789154110107392927166446480043802998975182167648520601644639270534.jpg",
-          "social_media_url": null,
-          "thumb": "https://static.tokkobroker.com/thumbs/5730192_107386128128789154110107392927166446480043802998975182167648520601644639270534_thumb.jpg"
+          "original": "https://static.tokkobroker.com/original_pictures/5730192_7002777546719407643563321647217446324288662114695813622177266218325251.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/5730192_70027775467194076435633216472174463242886621146958136221772662183252510022342_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/5730192_70027775467194076435633216472174463242886621146958136221772662183252510022342_thu.jpg"
         },
         {
           "description": null,
-          "image": "https://static.tokkobroker.com/pictures/5730192_80727655798007859610689722223629658947759087503711491439636293666227315657006.jpg",
+          "image": "https://static.tokkobroker.com/pictures/5730192_96830692600846832632448488869738258982917251976423184226528641355281147408030.jpg",
           "is_blueprint": false,
           "is_front_cover": false,
           "order": 17,
-          "original": "https://static.tokkobroker.com/original_pictures/5730192_80727655798007859610689722223629658947759087503711491439636293666227315657006.jpg",
-          "social_media_url": null,
-          "thumb": "https://static.tokkobroker.com/thumbs/5730192_80727655798007859610689722223629658947759087503711491439636293666227315657006_thumb.jpg"
+          "original": "https://static.tokkobroker.com/original_pictures/5730192_9683069260084683263244848886973825898291725197642318422652864135528114.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/5730192_96830692600846832632448488869738258982917251976423184226528641355281147408030_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/5730192_96830692600846832632448488869738258982917251976423184226528641355281147408030_thu.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/5730192_39322799638978887313274838220181465109257540849745832335614216011839412662799.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 18,
+          "original": "https://static.tokkobroker.com/original_pictures/5730192_3932279963897888731327483822018146510925754084974583233561421601183941.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/5730192_39322799638978887313274838220181465109257540849745832335614216011839412662799_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/5730192_39322799638978887313274838220181465109257540849745832335614216011839412662799_thu.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/5730192_17106500238883839427180048080252203516538050037811217577467673022781759684635.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 19,
+          "original": "https://static.tokkobroker.com/original_pictures/5730192_1710650023888383942718004808025220351653805003781121757746767302278175.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/5730192_17106500238883839427180048080252203516538050037811217577467673022781759684635_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/5730192_17106500238883839427180048080252203516538050037811217577467673022781759684635_thu.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/5730192_8742529000752370085213456501660085845296951559281174282170289540400800497164.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 20,
+          "original": "https://static.tokkobroker.com/original_pictures/5730192_8742529000752370085213456501660085845296951559281174282170289540400800.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/5730192_8742529000752370085213456501660085845296951559281174282170289540400800497164_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/5730192_8742529000752370085213456501660085845296951559281174282170289540400800497164_thum.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/5730192_67332652950110385584533965292874041839106214125814497891537560490599133963748.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 21,
+          "original": "https://static.tokkobroker.com/original_pictures/5730192_6733265295011038558453396529287404183910621412581449789153756049059913.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/5730192_67332652950110385584533965292874041839106214125814497891537560490599133963748_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/5730192_67332652950110385584533965292874041839106214125814497891537560490599133963748_thu.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/5730192_106551176486617181096312960402505330698215009077053515908278474665845965557109.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 22,
+          "original": "https://static.tokkobroker.com/original_pictures/5730192_1065511764866171810963129604025053306982150090770535159082784746658459.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/5730192_106551176486617181096312960402505330698215009077053515908278474665845965557109_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/5730192_106551176486617181096312960402505330698215009077053515908278474665845965557109_th.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/5730192_85275096202866463098265758973060703504823830244585616734333260554563295360367.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 23,
+          "original": "https://static.tokkobroker.com/original_pictures/5730192_8527509620286646309826575897306070350482383024458561673433326055456329.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/5730192_85275096202866463098265758973060703504823830244585616734333260554563295360367_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/5730192_85275096202866463098265758973060703504823830244585616734333260554563295360367_thu.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/5730192_40067674534950543551215801185515269359592784735551410012334544236854161188191.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 24,
+          "original": "https://static.tokkobroker.com/original_pictures/5730192_4006767453495054355121580118551526935959278473555141001233454423685416.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/5730192_40067674534950543551215801185515269359592784735551410012334544236854161188191_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/5730192_40067674534950543551215801185515269359592784735551410012334544236854161188191_thu.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/5730192_11102634969240974052494319757317427300041094071800593265722738669586199301721.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 25,
+          "original": "https://static.tokkobroker.com/original_pictures/5730192_1110263496924097405249431975731742730004109407180059326572273866958619.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/5730192_11102634969240974052494319757317427300041094071800593265722738669586199301721_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/5730192_11102634969240974052494319757317427300041094071800593265722738669586199301721_thu.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/5730192_33026339017115301496483190286396537723828814649499828720812938939134431607301.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 28,
+          "original": "https://static.tokkobroker.com/original_pictures/5730192_3302633901711530149648319028639653772382881464949982872081293893913443.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/5730192_33026339017115301496483190286396537723828814649499828720812938939134431607301_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/5730192_33026339017115301496483190286396537723828814649499828720812938939134431607301_thu.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/5730192_88286164423358201813651700835852226247934000964384174412224351729418384505568.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 29,
+          "original": "https://static.tokkobroker.com/original_pictures/5730192_8828616442335820181365170083585222624793400096438417441222435172941838.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/5730192_88286164423358201813651700835852226247934000964384174412224351729418384505568_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/5730192_88286164423358201813651700835852226247934000964384174412224351729418384505568_thu.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/5730192_14763379604814824092747846334074739533993129037235675528846099180557513152386.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 30,
+          "original": "https://static.tokkobroker.com/original_pictures/5730192_1476337960481482409274784633407473953399312903723567552884609918055751.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/5730192_14763379604814824092747846334074739533993129037235675528846099180557513152386_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/5730192_14763379604814824092747846334074739533993129037235675528846099180557513152386_thu.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/5730192_67310437659569142844872235324103130011626236489345698207164104704978450134369.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 31,
+          "original": "https://static.tokkobroker.com/original_pictures/5730192_6731043765956914284487223532410313001162623648934569820716410470497845.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/5730192_67310437659569142844872235324103130011626236489345698207164104704978450134369_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/5730192_67310437659569142844872235324103130011626236489345698207164104704978450134369_thu.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/5730192_37236458235757940371511346405240505256404268172824853277660040828061213256009.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 33,
+          "original": "https://static.tokkobroker.com/original_pictures/5730192_3723645823575794037151134640524050525640426817282485327766004082806121.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/5730192_37236458235757940371511346405240505256404268172824853277660040828061213256009_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/5730192_37236458235757940371511346405240505256404268172824853277660040828061213256009_thu.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/5730192_49116598866873506037767249216501587977951234374216315193707258000512497023866.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 34,
+          "original": "https://static.tokkobroker.com/original_pictures/5730192_4911659886687350603776724921650158797795123437421631519370725800051249.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/5730192_49116598866873506037767249216501587977951234374216315193707258000512497023866_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/5730192_49116598866873506037767249216501587977951234374216315193707258000512497023866_thu.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/5730192_73189445496207495003689979835807635036721229506390180813587252734613729427369.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 35,
+          "original": "https://static.tokkobroker.com/original_pictures/5730192_7318944549620749500368997983580763503672122950639018081358725273461372.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/5730192_73189445496207495003689979835807635036721229506390180813587252734613729427369_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/5730192_73189445496207495003689979835807635036721229506390180813587252734613729427369_thu.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/5730192_86496669211707593109442212367572041192967780461492676845325454380727388712812.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 36,
+          "original": "https://static.tokkobroker.com/original_pictures/5730192_8649666921170759310944221236757204119296778046149267684532545438072738.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/5730192_86496669211707593109442212367572041192967780461492676845325454380727388712812_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/5730192_86496669211707593109442212367572041192967780461492676845325454380727388712812_thu.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/5730192_56359377521715947754577030027944803850832048701515321306323266199169530018010.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 37,
+          "original": "https://static.tokkobroker.com/original_pictures/5730192_5635937752171594775457703002794480385083204870151532130632326619916953.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/5730192_56359377521715947754577030027944803850832048701515321306323266199169530018010_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/5730192_56359377521715947754577030027944803850832048701515321306323266199169530018010_thu.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/5730192_70488454763836905141464362978565557300091509665658271059143066528387321015573.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 38,
+          "original": "https://static.tokkobroker.com/original_pictures/5730192_7048845476383690514146436297856555730009150966565827105914306652838732.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/5730192_70488454763836905141464362978565557300091509665658271059143066528387321015573_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/5730192_70488454763836905141464362978565557300091509665658271059143066528387321015573_thu.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/5730192_4743525661723569543679518772150364666174230628472037982629119600681570285994.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 39,
+          "original": "https://static.tokkobroker.com/original_pictures/5730192_4743525661723569543679518772150364666174230628472037982629119600681570.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/5730192_4743525661723569543679518772150364666174230628472037982629119600681570285994_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/5730192_4743525661723569543679518772150364666174230628472037982629119600681570285994_thum.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/5730192_79875085897716577484572004934160118601994078029456489157184756409796564420771.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 40,
+          "original": "https://static.tokkobroker.com/original_pictures/5730192_7987508589771657748457200493416011860199407802945648915718475640979656.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/5730192_79875085897716577484572004934160118601994078029456489157184756409796564420771_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/5730192_79875085897716577484572004934160118601994078029456489157184756409796564420771_thu.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/5730192_37480713271025932822239341242558806773440915094157089836853393199872113472511.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 41,
+          "original": "https://static.tokkobroker.com/original_pictures/5730192_3748071327102593282223934124255880677344091509415708983685339319987211.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/5730192_37480713271025932822239341242558806773440915094157089836853393199872113472511_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/5730192_37480713271025932822239341242558806773440915094157089836853393199872113472511_thu.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/5730192_99903132923378286099700043537410122272293845552295593308422273826019820984382.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 42,
+          "original": "https://static.tokkobroker.com/original_pictures/5730192_9990313292337828609970004353741012227229384555229559330842227382601982.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/5730192_99903132923378286099700043537410122272293845552295593308422273826019820984382_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/5730192_99903132923378286099700043537410122272293845552295593308422273826019820984382_thu.jpg"
         }
       ],
       "portal_footer": "",
@@ -29568,7 +30190,7 @@
       "web_price": true,
       "zip_code": null,
       "zonification": "",
-      "_last_changed": "2026-12-15T00:02:18.316Z",
+      "_last_changed": "2026-12-17T12:09:50.777Z",
       "enhanced_description": "<h3>Ubicación</h3>\n<p>Edificio ubicado sobre calle Cochabamba 2137, zona de fácil acceso, a cuatro cuadras de Av. Perón, a una cuadra de Av. Ayacucho (salida directa a General Paz y 25 de Mayo). A cuatro cuadras de Estación de Tren Mitre. Muy cerca de Centro Comercial y Colegios.</p>\n\n<h3>La Unidad</h3>\n<p>Departamento en piso 11 contrafrente de 46 m2, muy luminoso, que cuenta con un dormitorio. Tiene cocina con muebles alto y bajo mesada, living comedor integrado, baño completo con ducha y balcón con parrilla.</p>\n\n<h3>Detalles Generales del Proyecto</h3>\n<ul>\n<li>Mamposterías divisorias de unidades en ladrillo cerámico hueco y exteriores con doble muro de ladrillo hueco con estructura hormigón armado</li>\n<li>Terminaciones exteriores revoque pintado y/o pintura plástica Tipo Tarquini</li>\n<li>Aberturas de aluminio DVH (Doble Vidrio Hermético)</li>\n<li>Pisos porcelanato de primera calidad</li>\n<li>Dormitorio con piso porcelanato símil madera y frente placard 2 puertas piso a techo</li>\n<li>Cielorrasos en yeso armado o aplicado según corresponda</li>\n<li>Paredes interiores con terminación en yeso</li>\n<li>Puertas interiores placa</li>\n<li>Instalación de agua fría y caliente en termofusión</li>\n<li>Termo eléctrico para distribución de agua caliente, cocina eléctrica</li>\n<li>En baño: mampara de vidrio, vanitory y accesorios, griferías primera marca, cerámica de piso a techo</li>\n<li>Equipamiento de cocina completo enchapados en melamina</li>\n<li>Mesada cocina en granito, pileta acero inoxidable y grifería monocomando FV</li>\n<li>Instalación para la colocación de Aire Acondicionado en estar y dormitorio</li>\n<li>Cañerías (vacías) para instalación cable y teléfono</li>\n<li>Portero eléctrico con cámara visor</li>\n</ul>"
     },
     {
@@ -50470,7 +51092,7 @@
       "enhanced_description": "<h3>Departamento de 2 ambientes con parrilla</h3>\n\n<p>Descubrí este cómodo y luminoso departamento de 2 ambientes, ideal para quienes buscan confort y funcionalidad.</p>\n\n<h3>Características</h3>\n<ul>\n<li>Cocina equipada con muebles bajo mesada y alacenas</li>\n<li>Baño completo de diseño moderno</li>\n<li>Living-comedor integrado, cómodo y luminoso</li>\n<li>Dormitorio con amplio placard</li>\n<li>Balcón corrido con parrilla propia, ideal para reuniones y momentos de relax</li>\n</ul>\n\n<p>Una excelente opción para quienes buscan un hogar práctico, moderno y bien ubicado.</p>\n\n<h3>Condiciones</h3>\n<ul>\n<li>Contrato por 2 años</li>\n<li>Ajuste trimestral por ICL</li>\n<li>Garantía: fianza</li>\n<li>No se aceptan mascotas</li>\n</ul>\n\n<p>Disponible a partir del 1 de Enero.</p>\n\n<p>Consúltanos para recibir más información y coordinar una visita.</p>"
     },
     {
-      "address": "Yapeyú al 1900 1°",
+      "address": "Yapeyú 1972  1°E - San Martin",
       "address_complement": "",
       "age": -1,
       "apartment_door": "",
@@ -50511,7 +51133,7 @@
       "credit_eligible": "No especificado",
       "custom1": "0.00",
       "custom_tags": [],
-      "deleted_at": "2026-12-14T19:16:49",
+      "deleted_at": "2026-12-16T19:24:01",
       "depth_measure": "0.00",
       "description": " Yapeyú 1972, Ubicado en el corazón de San Martín. Zona de fácil acceso, a 6 cuadras de Av. Perón, a 8 cuadras de Av. Balbín y Metrobus, 2 cuadras de Av. 25 de Mayo (salida directa a General Paz y 25 de Mayo). A 4 cuadras de Est. De Tren Mitre. Muy cerca de Centro Comercial, Colegios, Clínicas y Hospitales, UNSAM y Tribunales de San Martín.\n\n\n\n*- Moderno Departamento de 2 Ambientes con Balcón y Parrilla\n\n\n\nCaracterísticas Principales:\n\n* Dormitorios: 1 dormitorio con placard.\n* Cocina: Completamente equipada, ideal para preparar deliciosas comidas.\n* Living Comedor: Integrado, amplio y luminoso, perfecto para disfrutar en familia o con amigos.\n* Balcón Propio: Con parrilla, ideal para asados y momentos al aire libre.* Baño:  moderno y funcional.\n\n\n¡No dejes pasar esta oportunidad! Contáctanos para más información y coordinar una visita.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n        \n        \n            \r\n\r\n            ",
       "development": {
@@ -50830,7 +51452,7 @@
           "value": ""
         }
       ],
-      "fake_address": "Yapeyú al 1900 1°",
+      "fake_address": "Yapeyú 1972  1°E - San Martin",
       "files": [],
       "fire_insurance_cost": "0.00",
       "floor": "",
@@ -51472,7 +52094,7 @@
       "web_price": true,
       "zip_code": null,
       "zonification": "",
-      "_last_changed": "2026-12-15T00:02:18.316Z",
+      "_last_changed": "2026-12-17T12:09:50.777Z",
       "enhanced_description": "<h3>Ubicación</h3>\n<p>Ubicado en el corazón de San Martín. Zona de fácil acceso, a 6 cuadras de Av. Perón, a 8 cuadras de Av. Balbín y Metrobus, 2 cuadras de Av. 25 de Mayo (salida directa a General Paz y 25 de Mayo). A 4 cuadras de Est. De Tren Mitre. Muy cerca de Centro Comercial, Colegios, Clínicas y Hospitales, UNSAM y Tribunales de San Martín.</p>\n\n<h3>Descripción</h3>\n<p>Moderno Departamento de 2 Ambientes con Balcón y Parrilla</p>\n\n<h3>Características Principales</h3>\n<ul>\n<li>1 dormitorio con placard</li>\n<li>Cocina completamente equipada, ideal para preparar deliciosas comidas</li>\n<li>Living Comedor integrado, amplio y luminoso, perfecto para disfrutar en familia o con amigos</li>\n<li>Balcón propio con parrilla, ideal para asados y momentos al aire libre</li>\n<li>Baño moderno y funcional</li>\n</ul>"
     },
     {
@@ -55234,7 +55856,7 @@
       "enhanced_description": "<h3>Ubicación</h3>\n<p>Avenida 25 de Mayo 1725, San Martín</p>\n\n<h3>Descripción del Proyecto</h3>\n<p>Nuevo edificio a construirse en el corazón de San Martín. Nuestro objetivo es cumplir tus sueños con un sistema flexible: Anticipo + cuotas en Pesos, y el departamento que vos elegís es tuyo.</p>\n\n<h3>El Departamento</h3>\n<p>Moderno departamento de 3 ambientes con balcón y parrilla, que ofrece una combinación perfecta de confort, estilo y funcionalidad.</p>\n\n<h3>Características Principales</h3>\n<ul>\n<li>2 dormitorios con placard</li>\n<li>Cocina completamente equipada, ideal para preparar comidas</li>\n<li>Living comedor integrado, amplio y luminoso, perfecto para disfrutar en familia o con amigos</li>\n<li>Balcón propio con parrilla, ideal para asados y momentos al aire libre</li>\n</ul>\n\n<h3>Amenities del Edificio</h3>\n<ul>\n\n<li>SUM para eventos y reuniones</li>\n</ul>\n\n<h3>Ventajas Adicionales</h3>\n<ul>\n<li>Espacios modernos y funcionales diseñados para maximizar el confort y la practicidad</li>\n<li>Excelente ubicación cercana a transporte público, centros comerciales, colegios y otros puntos de interés</li>\n<li>Edificio con amenities para disfrutar de comodidades sin salir de casa</li>\n</ul>\n\n<h3>Ideal Para</h3>\n<p>Familias que buscan un hogar cómodo y bien ubicado, parejas que desean un espacio moderno, y personas que valoran los espacios al aire libre y las comodidades de un edificio moderno.</p>"
     },
     {
-      "address": "Yapeyú al 1900 6°",
+      "address": "Yapeyú 1972 - 6° C - San Martin",
       "address_complement": "",
       "age": 0,
       "apartment_door": "",
@@ -55275,7 +55897,7 @@
       "credit_eligible": "No especificado",
       "custom1": "0.00",
       "custom_tags": [],
-      "deleted_at": "2026-10-14T15:33:26",
+      "deleted_at": "2026-12-16T19:26:01",
       "depth_measure": "0.00",
       "description": " Yapeyú 1972, Ubicado en el corazón de San Martín. Zona de fácil acceso. A 4 cuadras de Est. De Tren Mitre. Muy cerca de Centro Comercial, Colegios, Clínicas y Hospitales, UNSAM y Tribunales de San Martín.\n\n\nEste departamento de 2 ambientes ofrece una combinación perfecta de confort, estilo y funcionalidad en una ubicación inmejorable.\n\n\n\n\nCaracterísticas Principales:\n\n* Dormitorios: 1 dormitorio con placard.\n* Cocina: Completamente equipada, ideal para preparar deliciosas comidas.\n* Living Comedor: Integrado, amplio y luminoso, perfecto para disfrutar en familia o con amigos.\n* Balcón Propio: Con parrilla, ideal para asados y momentos al aire libre.* Baño:  moderno y funcional.\n\nVentajas Adicionales:\n\n* Espacios Modernos y Funcionales: Diseñados para maximizar el confort y la practicidad.\n* Excelente Ubicación: Cercano a transporte público, centros comerciales, colegios y otros puntos de interés.\n* Disfruta de las comodidades de la terraza verde sin salir de casa.\n* Este departamento es ideal para familias que buscan un hogar cómodo.-\n\n\n¡Descubrí tu nuevo hogar!\n¡No dejes pasar esta oportunidad! Contáctanos para más información y coordinar una visita..\n\n        \n        \n        \n        \n        \n            \r\n\r\n            ",
       "development": {
@@ -55587,7 +56209,7 @@
       "down_payment": "0.00",
       "expenses": 0,
       "extra_attributes": [],
-      "fake_address": "Yapeyú al 1900 6°",
+      "fake_address": "Yapeyú 1972 - 6° C - San Martin",
       "files": [],
       "fire_insurance_cost": "0.00",
       "floor": "",
@@ -56069,7 +56691,7 @@
       "web_price": true,
       "zip_code": null,
       "zonification": "",
-      "_last_changed": "2026-11-30T17:56:27.000Z",
+      "_last_changed": "2026-12-17T12:09:50.777Z",
       "enhanced_description": "<h3>Ubicación</h3>\n<p>Yapeyú 1972, ubicado en el corazón de San Martín. Zona de fácil acceso. A 4 cuadras de Estación de Tren Mitre. Muy cerca de Centro Comercial, Colegios, Clínicas y Hospitales, UNSAM y Tribunales de San Martín.</p>\n\n<h3>Descripción General</h3>\n<p>Este departamento de 2 ambientes ofrece una combinación perfecta de confort, estilo y funcionalidad en una ubicación inmejorable.</p>\n\n<h3>Características Principales</h3>\n<ul>\n<li>1 dormitorio con placard</li>\n<li>Cocina completamente equipada, ideal para preparar deliciosas comidas</li>\n<li>Living Comedor integrado, amplio y luminoso, perfecto para disfrutar en familia o con amigos</li>\n<li>Balcón propio con parrilla, ideal para asados y momentos al aire libre</li>\n<li>Baño moderno y funcional</li>\n</ul>\n\n<h3>Ventajas Adicionales</h3>\n<ul>\n<li>Espacios modernos y funcionales diseñados para maximizar el confort y la practicidad</li>\n<li>Excelente ubicación cercana a transporte público, centros comerciales, colegios y otros puntos de interés</li>\n<li>Disfruta de las comodidades de la terraza verde sin salir de casa</li>\n<li>Ideal para familias que buscan un hogar cómodo</li>\n</ul>\n\n<p>No dejes pasar esta oportunidad. Contáctanos para más información y coordinar una visita.</p>"
     },
     {
@@ -83585,7 +84207,7 @@
       "credit_eligible": "No especificado",
       "custom1": "0.00",
       "custom_tags": [],
-      "deleted_at": "2026-12-14T20:47:59",
+      "deleted_at": "2026-12-16T19:43:18",
       "depth_measure": "0.00",
       "description": "                                                                                        Edificio próximo a entregarse sobre calle 25 de Mayo 1761, Ubicado en el corazón de San Martín. Zona de fácil acceso, salida directa a General Paz y 25 de Mayo. A pocas cuadras de Est. De Tren Mitre. Muy cerca de Centro Comercial, Colegios, Clínicas y Hospitales, UNSAM y Tribunales de San Martín.\n\n\nEste departamento de 2 ambientes ofrece una combinación perfecta de confort, estilo y funcionalidad en una ubicación inmejorable.\n\n\nCaracterísticas Principales:\n* 1 Dormitorio con placard. \n* Cocina: Completamente equipada.\n* Living Comedor: Integrado, amplio y luminoso\n* Balcón Propio: Con parrilla.\n* 1 Baño moderno y funcional.\n\n\n\n\n¡No dejes pasar esta oportunidad! Contáctanos para más información y coordinar una visita.\n¡Descubrí tu nuevo hogar!\n\n\n\n\n\n\n\n\n        \n        \n            \n            \n\n            \r\n\r\n            ",
       "development": {
@@ -84136,13 +84758,13 @@
       "photos": [
         {
           "description": null,
-          "image": "https://static.tokkobroker.com/pictures/7448120_25994843058784811628439547445287363226820629197489642408417187107769239014371.jpg",
+          "image": "https://static.tokkobroker.com/pictures/7448120_100572421023639286706736618925763421309128952868409863199800516023933467686669.jpg",
           "is_blueprint": false,
           "is_front_cover": true,
-          "order": 5,
-          "original": "https://static.tokkobroker.com/original_pictures/7448120_2599484305878481162843954744528736322682062919748964240841718710776923.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/7448120_25994843058784811628439547445287363226820629197489642408417187107769239014371_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/7448120_25994843058784811628439547445287363226820629197489642408417187107769239014371_thu.jpg"
+          "order": 4,
+          "original": "https://static.tokkobroker.com/original_pictures/7448120_1005724210236392867067366189257634213091289528684098631998005160239334.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/7448120_100572421023639286706736618925763421309128952868409863199800516023933467686669_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/7448120_100572421023639286706736618925763421309128952868409863199800516023933467686669_th.jpg"
         },
         {
           "description": null,
@@ -84176,50 +84798,120 @@
         },
         {
           "description": null,
-          "image": "https://static.tokkobroker.com/pictures/7448120_50821842080016335978532367533101590502762943784651285283573936406232858012098.jpg",
+          "image": "https://static.tokkobroker.com/pictures/7448120_1934399568727074483002186778527852050438135886768432655695863747238968066841.jpg",
           "is_blueprint": false,
           "is_front_cover": false,
           "order": 3,
-          "original": "https://static.tokkobroker.com/original_pictures/7448120_5082184208001633597853236753310159050276294378465128528357393640623285.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/7448120_50821842080016335978532367533101590502762943784651285283573936406232858012098_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/7448120_50821842080016335978532367533101590502762943784651285283573936406232858012098_thu.jpg"
+          "original": "https://static.tokkobroker.com/original_pictures/7448120_1934399568727074483002186778527852050438135886768432655695863747238968.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/7448120_1934399568727074483002186778527852050438135886768432655695863747238968066841_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/7448120_1934399568727074483002186778527852050438135886768432655695863747238968066841_thum.jpg"
         },
         {
           "description": null,
-          "image": "https://static.tokkobroker.com/pictures/7448120_100572421023639286706736618925763421309128952868409863199800516023933467686669.jpg",
+          "image": "https://static.tokkobroker.com/pictures/7448120_25994843058784811628439547445287363226820629197489642408417187107769239014371.jpg",
           "is_blueprint": false,
           "is_front_cover": false,
-          "order": 4,
-          "original": "https://static.tokkobroker.com/original_pictures/7448120_1005724210236392867067366189257634213091289528684098631998005160239334.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/7448120_100572421023639286706736618925763421309128952868409863199800516023933467686669_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/7448120_100572421023639286706736618925763421309128952868409863199800516023933467686669_th.jpg"
+          "order": 5,
+          "original": "https://static.tokkobroker.com/original_pictures/7448120_2599484305878481162843954744528736322682062919748964240841718710776923.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/7448120_25994843058784811628439547445287363226820629197489642408417187107769239014371_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/7448120_25994843058784811628439547445287363226820629197489642408417187107769239014371_thu.jpg"
         },
         {
           "description": null,
-          "image": "https://static.tokkobroker.com/pictures/7448120_12029171998382526917545247433686589233338934185195344977542105634371356985273.jpg",
+          "image": "https://static.tokkobroker.com/pictures/7448120_44415397435223684926003970982958735304865086946176863314868225956030111223707.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 6,
+          "original": "https://static.tokkobroker.com/original_pictures/7448120_4441539743522368492600397098295873530486508694617686331486822595603011.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/7448120_44415397435223684926003970982958735304865086946176863314868225956030111223707_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/7448120_44415397435223684926003970982958735304865086946176863314868225956030111223707_thu.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/7448120_97966260599799526609514447290542682202401778367733464682377988685146198299253.jpg",
           "is_blueprint": false,
           "is_front_cover": false,
           "order": 7,
-          "original": "https://static.tokkobroker.com/original_pictures/7448120_1202917199838252691754524743368658923333893418519534497754210563437135.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/7448120_12029171998382526917545247433686589233338934185195344977542105634371356985273_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/7448120_12029171998382526917545247433686589233338934185195344977542105634371356985273_thu.jpg"
+          "original": "https://static.tokkobroker.com/original_pictures/7448120_9796626059979952660951444729054268220240177836773346468237798868514619.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/7448120_97966260599799526609514447290542682202401778367733464682377988685146198299253_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/7448120_97966260599799526609514447290542682202401778367733464682377988685146198299253_thu.jpg"
         },
         {
           "description": null,
-          "image": "https://static.tokkobroker.com/pictures/7448120_108651127354307254632623925683106361664288699135374624200371939106680039730589.jpg",
+          "image": "https://static.tokkobroker.com/pictures/7448120_43993087551674459013995944882078302963826058694548098686153524915246768940581.jpg",
           "is_blueprint": false,
           "is_front_cover": false,
           "order": 8,
-          "original": "https://static.tokkobroker.com/original_pictures/7448120_1086511273543072546326239256831063616642886991353746242003719391066800.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/7448120_108651127354307254632623925683106361664288699135374624200371939106680039730589_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/7448120_108651127354307254632623925683106361664288699135374624200371939106680039730589_th.jpg"
+          "original": "https://static.tokkobroker.com/original_pictures/7448120_4399308755167445901399594488207830296382605869454809868615352491524676.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/7448120_43993087551674459013995944882078302963826058694548098686153524915246768940581_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/7448120_43993087551674459013995944882078302963826058694548098686153524915246768940581_thu.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/7448120_40200505280316846552454468555462046503021609943566619974123902700728662035916.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 9,
+          "original": "https://static.tokkobroker.com/original_pictures/7448120_4020050528031684655245446855546204650302160994356661997412390270072866.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/7448120_40200505280316846552454468555462046503021609943566619974123902700728662035916_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/7448120_40200505280316846552454468555462046503021609943566619974123902700728662035916_thu.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/7448120_61283590923342379596922728101874593224890338594735571058949791917577016559571.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 10,
+          "original": "https://static.tokkobroker.com/original_pictures/7448120_6128359092334237959692272810187459322489033859473557105894979191757701.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/7448120_61283590923342379596922728101874593224890338594735571058949791917577016559571_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/7448120_61283590923342379596922728101874593224890338594735571058949791917577016559571_thu.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/7448120_84445567295587118715830539205282942262526556631807867588434584167831581596848.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 11,
+          "original": "https://static.tokkobroker.com/original_pictures/7448120_8444556729558711871583053920528294226252655663180786758843458416783158.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/7448120_84445567295587118715830539205282942262526556631807867588434584167831581596848_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/7448120_84445567295587118715830539205282942262526556631807867588434584167831581596848_thu.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/7448120_5419050629035853917332274306736937586645101776443400195578696405918612398791.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 12,
+          "original": "https://static.tokkobroker.com/original_pictures/7448120_5419050629035853917332274306736937586645101776443400195578696405918612.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/7448120_5419050629035853917332274306736937586645101776443400195578696405918612398791_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/7448120_5419050629035853917332274306736937586645101776443400195578696405918612398791_thum.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/7448120_36238811755255188549651857639438018076281898164080992081390692938302931000643.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 14,
+          "original": "https://static.tokkobroker.com/original_pictures/7448120_3623881175525518854965185763943801807628189816408099208139069293830293.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/7448120_36238811755255188549651857639438018076281898164080992081390692938302931000643_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/7448120_36238811755255188549651857639438018076281898164080992081390692938302931000643_thu.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/7448120_61565866525055617088516716407635600867345811336935708704442705220834178394522.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 16,
+          "original": "https://static.tokkobroker.com/original_pictures/7448120_6156586652505561708851671640763560086734581133693570870444270522083417.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/7448120_61565866525055617088516716407635600867345811336935708704442705220834178394522_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/7448120_61565866525055617088516716407635600867345811336935708704442705220834178394522_thu.jpg"
         },
         {
           "description": null,
           "image": "https://static.tokkobroker.com/pictures/7448120_40000120212037377556587786835151474037445778986032053940388622697426105200904.jpg",
           "is_blueprint": false,
           "is_front_cover": false,
-          "order": 9,
+          "order": 17,
           "original": "https://static.tokkobroker.com/original_pictures/7448120_40000120212037377556587786835151474037445778986032053940388622697426105200904.jpg",
           "social_media_url": null,
           "thumb": "https://static.tokkobroker.com/thumbs/7448120_40000120212037377556587786835151474037445778986032053940388622697426105200904_thumb.jpg"
@@ -84353,7 +85045,7 @@
       "web_price": true,
       "zip_code": null,
       "zonification": "",
-      "_last_changed": "2026-12-15T00:02:18.316Z",
+      "_last_changed": "2026-12-17T12:09:50.777Z",
       "enhanced_description": "<h3>Ubicación</h3>\n<p>Edificio próximo a entregarse sobre calle 25 de Mayo 1761, ubicado en el corazón de San Martín. Zona de fácil acceso, salida directa a General Paz y 25 de Mayo. A pocas cuadras de Estación de Tren Mitre. Muy cerca de Centro Comercial, Colegios, Clínicas y Hospitales, UNSAM y Tribunales de San Martín.</p>\n\n<h3>Descripción General</h3>\n<p>Este departamento de 2 ambientes ofrece una combinación perfecta de confort, estilo y funcionalidad en una ubicación inmejorable.</p>\n\n<h3>Características Principales</h3>\n<ul>\n<li>1 Dormitorio con placard</li>\n<li>Cocina completamente equipada</li>\n<li>Living Comedor integrado, amplio y luminoso</li>\n<li>Balcón propio con parrilla</li>\n<li>1 Baño moderno y funcional</li>\n</ul>\n\n<p>Contactanos para más información y coordinar una visita. Descubrí tu nuevo hogar.</p>"
     },
     {
@@ -88536,7 +89228,7 @@
       "credit_eligible": "No especificado",
       "custom1": "0.00",
       "custom_tags": [],
-      "deleted_at": "2026-12-14T20:50:07",
+      "deleted_at": "2026-12-16T19:40:25",
       "depth_measure": "0.00",
       "description": "                25 de Mayo 1761 , Ubicado en el corazón de San Martín. Zona de fácil acceso, salida directa a General Paz . A pocas cuadras de la estación del tren Mitre. \nMuy cerca de Centro Comercial, Colegios, Sanatorio, hospitales, UNSAM y tribunales de San Martín.\n\nOportunidad departamento al contrafrente de 2 ambientes\n\n\nCaracterísticas Principales:\n* 1 Dormitorio con placard. \n* Cocina: Completamente equipada.\n* Living Comedor: Integrado, amplio y luminoso.\n* Balcón Propio: Con parrilla.\n* 1 Baño moderno y funcional.\n\n\n¡No dejes pasar esta oportunidad! Contáctanos para más información y coordinar una visita.\n\n\n\n\n\n            \n\n            \r\n\r\n            \n",
       "development": null,
@@ -88639,13 +89331,13 @@
       "photos": [
         {
           "description": null,
-          "image": "https://static.tokkobroker.com/pictures/7643419_54792921554832541389872127677096775361252196705539315118568657392400098100621.jpg",
+          "image": "https://static.tokkobroker.com/pictures/7643419_60897087521855494581616889935711874942919742256538242655832884863998577493069.jpg",
           "is_blueprint": false,
           "is_front_cover": true,
-          "order": 6,
-          "original": "https://static.tokkobroker.com/original_pictures/7643419_5479292155483254138987212767709677536125219670553931511856865739240009.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/7643419_54792921554832541389872127677096775361252196705539315118568657392400098100621_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/7643419_54792921554832541389872127677096775361252196705539315118568657392400098100621_thu.jpg"
+          "order": 5,
+          "original": "https://static.tokkobroker.com/original_pictures/7643419_6089708752185549458161688993571187494291974225653824265583288486399857.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/7643419_60897087521855494581616889935711874942919742256538242655832884863998577493069_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/7643419_60897087521855494581616889935711874942919742256538242655832884863998577493069_thu.jpg"
         },
         {
           "description": null,
@@ -88679,113 +89371,163 @@
         },
         {
           "description": null,
-          "image": "https://static.tokkobroker.com/pictures/7643419_1006497622803513969675410111158025916653091348964892956957446245224586845857.jpg",
+          "image": "https://static.tokkobroker.com/pictures/7643419_93035867836377348678016702797515248206432614102995686316526548365401041516544.jpg",
           "is_blueprint": false,
           "is_front_cover": false,
           "order": 3,
-          "original": "https://static.tokkobroker.com/original_pictures/7643419_1006497622803513969675410111158025916653091348964892956957446245224586.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/7643419_1006497622803513969675410111158025916653091348964892956957446245224586845857_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/7643419_1006497622803513969675410111158025916653091348964892956957446245224586845857_thum.jpg"
+          "original": "https://static.tokkobroker.com/original_pictures/7643419_9303586783637734867801670279751524820643261410299568631652654836540104.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/7643419_93035867836377348678016702797515248206432614102995686316526548365401041516544_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/7643419_93035867836377348678016702797515248206432614102995686316526548365401041516544_thu.jpg"
         },
         {
           "description": null,
-          "image": "https://static.tokkobroker.com/pictures/7643419_50404466955660299043394589709220357237220806148141026678542996137847367811603.jpg",
+          "image": "https://static.tokkobroker.com/pictures/7643419_46685843111609038881617616321202251985701403493742266639170500033630788591292.jpg",
           "is_blueprint": false,
           "is_front_cover": false,
           "order": 4,
-          "original": "https://static.tokkobroker.com/original_pictures/7643419_5040446695566029904339458970922035723722080614814102667854299613784736.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/7643419_50404466955660299043394589709220357237220806148141026678542996137847367811603_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/7643419_50404466955660299043394589709220357237220806148141026678542996137847367811603_thu.jpg"
+          "original": "https://static.tokkobroker.com/original_pictures/7643419_4668584311160903888161761632120225198570140349374226663917050003363078.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/7643419_46685843111609038881617616321202251985701403493742266639170500033630788591292_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/7643419_46685843111609038881617616321202251985701403493742266639170500033630788591292_thu.jpg"
         },
         {
           "description": null,
-          "image": "https://static.tokkobroker.com/pictures/7643419_87627808905804700997821712611453053767418159275882234312988342847932159817250.jpg",
+          "image": "https://static.tokkobroker.com/pictures/7643419_5262148966299583471439505140411225861553089080214875484347115727094425417348.jpg",
           "is_blueprint": false,
           "is_front_cover": false,
-          "order": 5,
-          "original": "https://static.tokkobroker.com/original_pictures/7643419_8762780890580470099782171261145305376741815927588223431298834284793215.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/7643419_87627808905804700997821712611453053767418159275882234312988342847932159817250_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/7643419_87627808905804700997821712611453053767418159275882234312988342847932159817250_thu.jpg"
+          "order": 6,
+          "original": "https://static.tokkobroker.com/original_pictures/7643419_5262148966299583471439505140411225861553089080214875484347115727094425.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/7643419_5262148966299583471439505140411225861553089080214875484347115727094425417348_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/7643419_5262148966299583471439505140411225861553089080214875484347115727094425417348_thum.jpg"
         },
         {
           "description": null,
-          "image": "https://static.tokkobroker.com/pictures/7643419_61434797827839178435679506304696370349680811163701459783651558846501219172840.jpg",
+          "image": "https://static.tokkobroker.com/pictures/7643419_6986567505587541049573892148164477621544095805962259183185619613107901459553.jpg",
           "is_blueprint": false,
           "is_front_cover": false,
           "order": 7,
-          "original": "https://static.tokkobroker.com/original_pictures/7643419_6143479782783917843567950630469637034968081116370145978365155884650121.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/7643419_61434797827839178435679506304696370349680811163701459783651558846501219172840_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/7643419_61434797827839178435679506304696370349680811163701459783651558846501219172840_thu.jpg"
+          "original": "https://static.tokkobroker.com/original_pictures/7643419_6986567505587541049573892148164477621544095805962259183185619613107901.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/7643419_6986567505587541049573892148164477621544095805962259183185619613107901459553_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/7643419_6986567505587541049573892148164477621544095805962259183185619613107901459553_thum.jpg"
         },
         {
           "description": null,
-          "image": "https://static.tokkobroker.com/pictures/7643419_32823626935728694056116350524787175498725190627618080967406095830393760942151.jpg",
+          "image": "https://static.tokkobroker.com/pictures/7643419_35738639642710543568872595937654759292173642311172644421494090957502982494080.jpg",
           "is_blueprint": false,
           "is_front_cover": false,
           "order": 8,
-          "original": "https://static.tokkobroker.com/original_pictures/7643419_3282362693572869405611635052478717549872519062761808096740609583039376.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/7643419_32823626935728694056116350524787175498725190627618080967406095830393760942151_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/7643419_32823626935728694056116350524787175498725190627618080967406095830393760942151_thu.jpg"
+          "original": "https://static.tokkobroker.com/original_pictures/7643419_3573863964271054356887259593765475929217364231117264442149409095750298.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/7643419_35738639642710543568872595937654759292173642311172644421494090957502982494080_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/7643419_35738639642710543568872595937654759292173642311172644421494090957502982494080_thu.jpg"
         },
         {
           "description": null,
-          "image": "https://static.tokkobroker.com/pictures/7643419_98205651151392344368420584204861861932554161486899817374972235217522040795970.jpg",
+          "image": "https://static.tokkobroker.com/pictures/7643419_97386084996264907768045480850811224398187850794126987347306186209937920469625.jpg",
           "is_blueprint": false,
           "is_front_cover": false,
           "order": 9,
-          "original": "https://static.tokkobroker.com/original_pictures/7643419_9820565115139234436842058420486186193255416148689981737497223521752204.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/7643419_98205651151392344368420584204861861932554161486899817374972235217522040795970_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/7643419_98205651151392344368420584204861861932554161486899817374972235217522040795970_thu.jpg"
+          "original": "https://static.tokkobroker.com/original_pictures/7643419_9738608499626490776804548085081122439818785079412698734730618620993792.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/7643419_97386084996264907768045480850811224398187850794126987347306186209937920469625_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/7643419_97386084996264907768045480850811224398187850794126987347306186209937920469625_thu.jpg"
         },
         {
           "description": null,
-          "image": "https://static.tokkobroker.com/pictures/7643419_88132515864002762709725517802603515795774342981532936437973591434934622272117.jpg",
+          "image": "https://static.tokkobroker.com/pictures/7643419_93699216807642878591088830599354550482188299960996177970529739451230240159644.jpg",
           "is_blueprint": false,
           "is_front_cover": false,
           "order": 10,
-          "original": "https://static.tokkobroker.com/original_pictures/7643419_8813251586400276270972551780260351579577434298153293643797359143493462.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/7643419_88132515864002762709725517802603515795774342981532936437973591434934622272117_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/7643419_88132515864002762709725517802603515795774342981532936437973591434934622272117_thu.jpg"
+          "original": "https://static.tokkobroker.com/original_pictures/7643419_9369921680764287859108883059935455048218829996099617797052973945123024.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/7643419_93699216807642878591088830599354550482188299960996177970529739451230240159644_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/7643419_93699216807642878591088830599354550482188299960996177970529739451230240159644_thu.jpg"
         },
         {
           "description": null,
-          "image": "https://static.tokkobroker.com/pictures/7643419_28797307916905176323762532260490138149968914037638699771086793088453850595346.jpg",
+          "image": "https://static.tokkobroker.com/pictures/7643419_75304355545909811655738145275652174924994555703762874616943305483437873502754.jpg",
           "is_blueprint": false,
           "is_front_cover": false,
           "order": 11,
-          "original": "https://static.tokkobroker.com/original_pictures/7643419_2879730791690517632376253226049013814996891403763869977108679308845385.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/7643419_28797307916905176323762532260490138149968914037638699771086793088453850595346_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/7643419_28797307916905176323762532260490138149968914037638699771086793088453850595346_thu.jpg"
+          "original": "https://static.tokkobroker.com/original_pictures/7643419_7530435554590981165573814527565217492499455570376287461694330548343787.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/7643419_75304355545909811655738145275652174924994555703762874616943305483437873502754_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/7643419_75304355545909811655738145275652174924994555703762874616943305483437873502754_thu.jpg"
         },
         {
           "description": null,
-          "image": "https://static.tokkobroker.com/pictures/7643419_113471566198444373607891171429222291342144832818476696125927946353709000987169.jpg",
+          "image": "https://static.tokkobroker.com/pictures/7643419_13945181434282818133889300720585053544618773926940017269396488890099561687345.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 12,
+          "original": "https://static.tokkobroker.com/original_pictures/7643419_1394518143428281813388930072058505354461877392694001726939648889009956.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/7643419_13945181434282818133889300720585053544618773926940017269396488890099561687345_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/7643419_13945181434282818133889300720585053544618773926940017269396488890099561687345_thu.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/7643419_104234730557118749605427506008622156902121355432296005638233782930437471744356.jpg",
           "is_blueprint": false,
           "is_front_cover": false,
           "order": 13,
-          "original": "https://static.tokkobroker.com/original_pictures/7643419_1134715661984443736078911714292222913421448328184766961259279463537090.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/7643419_113471566198444373607891171429222291342144832818476696125927946353709000987169_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/7643419_113471566198444373607891171429222291342144832818476696125927946353709000987169_th.jpg"
+          "original": "https://static.tokkobroker.com/original_pictures/7643419_1042347305571187496054275060086221569021213554322960056382337829304374.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/7643419_104234730557118749605427506008622156902121355432296005638233782930437471744356_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/7643419_104234730557118749605427506008622156902121355432296005638233782930437471744356_th.jpg"
         },
         {
           "description": null,
-          "image": "https://static.tokkobroker.com/pictures/7643419_112620741491216457328156756228212062061620599071402897679543231384069129106163.jpg",
+          "image": "https://static.tokkobroker.com/pictures/7643419_44182376999721971181285131330466205529037822034331511074127800173716326114054.jpg",
           "is_blueprint": false,
           "is_front_cover": false,
           "order": 14,
-          "original": "https://static.tokkobroker.com/original_pictures/7643419_112620741491216457328156756228212062061620599071402897679543231384069129106163.jpg",
-          "social_media_url": null,
-          "thumb": "https://static.tokkobroker.com/thumbs/7643419_112620741491216457328156756228212062061620599071402897679543231384069129106163_thumb.jpg"
+          "original": "https://static.tokkobroker.com/original_pictures/7643419_4418237699972197118128513133046620552903782203433151107412780017371632.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/7643419_44182376999721971181285131330466205529037822034331511074127800173716326114054_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/7643419_44182376999721971181285131330466205529037822034331511074127800173716326114054_thu.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/7643419_45471331000888064347783517775331560743359881275169172438350127925825879417849.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 15,
+          "original": "https://static.tokkobroker.com/original_pictures/7643419_4547133100088806434778351777533156074335988127516917243835012792582587.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/7643419_45471331000888064347783517775331560743359881275169172438350127925825879417849_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/7643419_45471331000888064347783517775331560743359881275169172438350127925825879417849_thu.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/7643419_7490925427210158196031165422571065495310536898536608722253240807880493009097.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 16,
+          "original": "https://static.tokkobroker.com/original_pictures/7643419_7490925427210158196031165422571065495310536898536608722253240807880493.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/7643419_7490925427210158196031165422571065495310536898536608722253240807880493009097_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/7643419_7490925427210158196031165422571065495310536898536608722253240807880493009097_thum.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/7643419_105742399743256946601984562108140426357448595254288663726424605588229873413712.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 17,
+          "original": "https://static.tokkobroker.com/original_pictures/7643419_1057423997432569466019845621081404263574485952542886637264246055882298.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/7643419_105742399743256946601984562108140426357448595254288663726424605588229873413712_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/7643419_105742399743256946601984562108140426357448595254288663726424605588229873413712_th.jpg"
         },
         {
           "description": null,
           "image": "https://static.tokkobroker.com/pictures/7643419_83205287260163494243614972691080618219676793547564108887914592618794074564014.jpg",
           "is_blueprint": false,
           "is_front_cover": false,
-          "order": 15,
+          "order": 18,
           "original": "https://static.tokkobroker.com/original_pictures/7643419_83205287260163494243614972691080618219676793547564108887914592618794074564014.jpg",
           "social_media_url": null,
           "thumb": "https://static.tokkobroker.com/thumbs/7643419_83205287260163494243614972691080618219676793547564108887914592618794074564014_thumb.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/7643419_112620741491216457328156756228212062061620599071402897679543231384069129106163.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 19,
+          "original": "https://static.tokkobroker.com/original_pictures/7643419_112620741491216457328156756228212062061620599071402897679543231384069129106163.jpg",
+          "social_media_url": null,
+          "thumb": "https://static.tokkobroker.com/thumbs/7643419_112620741491216457328156756228212062061620599071402897679543231384069129106163_thumb.jpg"
         }
       ],
       "portal_footer": "",
@@ -88899,7 +89641,7 @@
       "web_price": true,
       "zip_code": null,
       "zonification": "",
-      "_last_changed": "2026-12-15T00:02:18.316Z",
+      "_last_changed": "2026-12-17T12:09:50.777Z",
       "enhanced_description": "<h3>Ubicación</h3>\n<p>25 de Mayo 1761, ubicado en el corazón de San Martín. Zona de fácil acceso, salida directa a General Paz. A pocas cuadras de la estación del tren Mitre.</p>\n<p>Muy cerca de Centro Comercial, Colegios, Sanatorio, hospitales, UNSAM y tribunales de San Martín.</p>\n\n<h3>Descripción</h3>\n<p>Oportunidad departamento al contrafrente de 2 ambientes.</p>\n\n<h3>Características Principales</h3>\n<ul>\n<li>1 Dormitorio con placard</li>\n<li>Cocina completamente equipada</li>\n<li>Living Comedor integrado, amplio y luminoso</li>\n<li>Balcón propio con parrilla</li>\n<li>1 Baño moderno y funcional</li>\n</ul>"
     },
     {
@@ -91041,7 +91783,7 @@
       "credit_eligible": "No especificado",
       "custom1": "0.00",
       "custom_tags": [],
-      "deleted_at": "2026-12-14T20:50:40",
+      "deleted_at": "2026-12-16T19:48:30",
       "depth_measure": "0.00",
       "description": "                                                                                         25 de Mayo 1761, Ubicado en el corazón de San Martín. Zona de fácil acceso, salida directa a General Paz .\n A pocas cuadras de la estación del tren Mitre . Muy cerca de centro comercial, colegios, sanatorios, hospitales, UNSAM y Tribunales de San Martín.\n\n\n\nOportunidad departamento al frente de 3 ambientes 77m2 .- Moderno Departamento de 3 Ambientes con Balcón y Parrilla.-\n\n\nCaracterísticas Principales:\n* 2 dormitorios con placard. El dormitorio principal en suite con vestidor.\n* Cocina: Completamente equipada.\n* Living Comedor: Integrado, amplio y luminoso.\n* Balcón Propio: Con parrilla.\n* 2 baños modernos y funcionales.\n\n\nCochera: Posibilidad de adquirir cochera doble por fuera del valor de publicación. Consultar precio. \n\n\nDescubrí tu próximo hogar \n            \r\n\r\n            ",
       "development": {
@@ -91516,9 +92258,19 @@
       "photos": [
         {
           "description": null,
-          "image": "https://static.tokkobroker.com/pictures/7749443_79351683515436028599429058533189776600310769804565840383771485728730212240137.jpg",
+          "image": "https://static.tokkobroker.com/pictures/7749443_69758234000908414072902750422848594393725966259373178765375470457056279983111.jpg",
           "is_blueprint": false,
           "is_front_cover": true,
+          "order": 12,
+          "original": "https://static.tokkobroker.com/original_pictures/7749443_6975823400090841407290275042284859439372596625937317876537547045705627.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/7749443_69758234000908414072902750422848594393725966259373178765375470457056279983111_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/7749443_69758234000908414072902750422848594393725966259373178765375470457056279983111_thu.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/7749443_79351683515436028599429058533189776600310769804565840383771485728730212240137.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
           "order": 0,
           "original": "https://static.tokkobroker.com/original_pictures/7749443_7935168351543602859942905853318977660031076980456584038377148572873021.jpg",
           "social_media_url": "https://static.tokkobroker.com/sm_pics/7749443_79351683515436028599429058533189776600310769804565840383771485728730212240137_og.jpg",
@@ -91566,113 +92318,293 @@
         },
         {
           "description": null,
-          "image": "https://static.tokkobroker.com/pictures/7749443_23164213394706544684907192755293816030564359885274948889066467786157560326724.jpg",
+          "image": "https://static.tokkobroker.com/pictures/7749443_15684597160313902343816102062284754952035882535939910305993596774618948876469.jpg",
           "is_blueprint": false,
           "is_front_cover": false,
           "order": 5,
-          "original": "https://static.tokkobroker.com/original_pictures/7749443_2316421339470654468490719275529381603056435988527494888906646778615756.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/7749443_23164213394706544684907192755293816030564359885274948889066467786157560326724_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/7749443_23164213394706544684907192755293816030564359885274948889066467786157560326724_thu.jpg"
+          "original": "https://static.tokkobroker.com/original_pictures/7749443_1568459716031390234381610206228475495203588253593991030599359677461894.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/7749443_15684597160313902343816102062284754952035882535939910305993596774618948876469_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/7749443_15684597160313902343816102062284754952035882535939910305993596774618948876469_thu.jpg"
         },
         {
           "description": null,
-          "image": "https://static.tokkobroker.com/pictures/7749443_47456049150335052706946131827400616711493041552128549098999112987512487839935.jpg",
+          "image": "https://static.tokkobroker.com/pictures/7749443_109388340195929720176915705569657370391968746960182382984621274112140008687399.jpg",
           "is_blueprint": false,
           "is_front_cover": false,
           "order": 6,
-          "original": "https://static.tokkobroker.com/original_pictures/7749443_4745604915033505270694613182740061671149304155212854909899911298751248.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/7749443_47456049150335052706946131827400616711493041552128549098999112987512487839935_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/7749443_47456049150335052706946131827400616711493041552128549098999112987512487839935_thu.jpg"
+          "original": "https://static.tokkobroker.com/original_pictures/7749443_1093883401959297201769157055696573703919687469601823829846212741121400.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/7749443_109388340195929720176915705569657370391968746960182382984621274112140008687399_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/7749443_109388340195929720176915705569657370391968746960182382984621274112140008687399_th.jpg"
         },
         {
           "description": null,
-          "image": "https://static.tokkobroker.com/pictures/7749443_39270282762156329777400984730453591094920877904665148162956862051797499592509.jpg",
+          "image": "https://static.tokkobroker.com/pictures/7749443_18884950215431188541870690509536868337138489893826872482126755528121162052911.jpg",
           "is_blueprint": false,
           "is_front_cover": false,
           "order": 7,
-          "original": "https://static.tokkobroker.com/original_pictures/7749443_3927028276215632977740098473045359109492087790466514816295686205179749.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/7749443_39270282762156329777400984730453591094920877904665148162956862051797499592509_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/7749443_39270282762156329777400984730453591094920877904665148162956862051797499592509_thu.jpg"
+          "original": "https://static.tokkobroker.com/original_pictures/7749443_1888495021543118854187069050953686833713848989382687248212675552812116.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/7749443_18884950215431188541870690509536868337138489893826872482126755528121162052911_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/7749443_18884950215431188541870690509536868337138489893826872482126755528121162052911_thu.jpg"
         },
         {
           "description": null,
-          "image": "https://static.tokkobroker.com/pictures/7749443_94609602193416857651730023984830192968695194479742133839500119180002994213457.jpg",
+          "image": "https://static.tokkobroker.com/pictures/7749443_47166054747706966121137897799140936199057566227741349692490604405445682603026.jpg",
           "is_blueprint": false,
           "is_front_cover": false,
           "order": 8,
-          "original": "https://static.tokkobroker.com/original_pictures/7749443_9460960219341685765173002398483019296869519447974213383950011918000299.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/7749443_94609602193416857651730023984830192968695194479742133839500119180002994213457_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/7749443_94609602193416857651730023984830192968695194479742133839500119180002994213457_thu.jpg"
+          "original": "https://static.tokkobroker.com/original_pictures/7749443_4716605474770696612113789779914093619905756622774134969249060440544568.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/7749443_47166054747706966121137897799140936199057566227741349692490604405445682603026_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/7749443_47166054747706966121137897799140936199057566227741349692490604405445682603026_thu.jpg"
         },
         {
           "description": null,
-          "image": "https://static.tokkobroker.com/pictures/7749443_102266180060743075789613990963484067559877994581010073147052752892987990021462.jpg",
+          "image": "https://static.tokkobroker.com/pictures/7749443_105211388942754843605275897030618446883277935658672478892762040634046469641405.jpg",
           "is_blueprint": false,
           "is_front_cover": false,
           "order": 9,
-          "original": "https://static.tokkobroker.com/original_pictures/7749443_1022661800607430757896139909634840675598779945810100731470527528929879.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/7749443_102266180060743075789613990963484067559877994581010073147052752892987990021462_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/7749443_102266180060743075789613990963484067559877994581010073147052752892987990021462_th.jpg"
+          "original": "https://static.tokkobroker.com/original_pictures/7749443_1052113889427548436052758970306184468832779356586724788927620406340464.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/7749443_105211388942754843605275897030618446883277935658672478892762040634046469641405_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/7749443_105211388942754843605275897030618446883277935658672478892762040634046469641405_th.jpg"
         },
         {
           "description": null,
-          "image": "https://static.tokkobroker.com/pictures/7749443_50720952361959970107369747362521664801283293354059552697598189410239550296901.jpg",
+          "image": "https://static.tokkobroker.com/pictures/7749443_22016256526892904439063961105826912954988831152476656807167588895258374476572.jpg",
           "is_blueprint": false,
           "is_front_cover": false,
           "order": 10,
-          "original": "https://static.tokkobroker.com/original_pictures/7749443_5072095236195997010736974736252166480128329335405955269759818941023955.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/7749443_50720952361959970107369747362521664801283293354059552697598189410239550296901_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/7749443_50720952361959970107369747362521664801283293354059552697598189410239550296901_thu.jpg"
+          "original": "https://static.tokkobroker.com/original_pictures/7749443_2201625652689290443906396110582691295498883115247665680716758889525837.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/7749443_22016256526892904439063961105826912954988831152476656807167588895258374476572_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/7749443_22016256526892904439063961105826912954988831152476656807167588895258374476572_thu.jpg"
         },
         {
           "description": null,
-          "image": "https://static.tokkobroker.com/pictures/7749443_105216917754054182774707448137577867414138883783381316330017661933233669044843.jpg",
+          "image": "https://static.tokkobroker.com/pictures/7749443_101376903737743385452577139457631530568735097166593658825485376029419722235397.jpg",
           "is_blueprint": false,
           "is_front_cover": false,
           "order": 11,
-          "original": "https://static.tokkobroker.com/original_pictures/7749443_1052169177540541827747074481375778674141388837833813163300176619332336.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/7749443_105216917754054182774707448137577867414138883783381316330017661933233669044843_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/7749443_105216917754054182774707448137577867414138883783381316330017661933233669044843_th.jpg"
+          "original": "https://static.tokkobroker.com/original_pictures/7749443_1013769037377433854525771394576315305687350971665936588254853760294197.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/7749443_101376903737743385452577139457631530568735097166593658825485376029419722235397_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/7749443_101376903737743385452577139457631530568735097166593658825485376029419722235397_th.jpg"
         },
         {
           "description": null,
-          "image": "https://static.tokkobroker.com/pictures/7749443_20003769586883637627715997904335423078487262747841522461670529018563291085268.jpg",
-          "is_blueprint": false,
-          "is_front_cover": false,
-          "order": 12,
-          "original": "https://static.tokkobroker.com/original_pictures/7749443_2000376958688363762771599790433542307848726274784152246167052901856329.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/7749443_20003769586883637627715997904335423078487262747841522461670529018563291085268_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/7749443_20003769586883637627715997904335423078487262747841522461670529018563291085268_thu.jpg"
-        },
-        {
-          "description": null,
-          "image": "https://static.tokkobroker.com/pictures/7749443_27383196457412150381416414788561081900902780559440973540908647085991656965573.jpg",
+          "image": "https://static.tokkobroker.com/pictures/7749443_112573705165697323366423763048821183670002647758167855506047083299611627740313.jpg",
           "is_blueprint": false,
           "is_front_cover": false,
           "order": 13,
-          "original": "https://static.tokkobroker.com/original_pictures/7749443_2738319645741215038141641478856108190090278055944097354090864708599165.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/7749443_27383196457412150381416414788561081900902780559440973540908647085991656965573_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/7749443_27383196457412150381416414788561081900902780559440973540908647085991656965573_thu.jpg"
+          "original": "https://static.tokkobroker.com/original_pictures/7749443_1125737051656973233664237630488211836700026477581678555060470832996116.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/7749443_112573705165697323366423763048821183670002647758167855506047083299611627740313_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/7749443_112573705165697323366423763048821183670002647758167855506047083299611627740313_th.jpg"
         },
         {
           "description": null,
-          "image": "https://static.tokkobroker.com/pictures/7749443_52074222284568368305856918362256061235327534217935315660230870492590359935796.jpg",
+          "image": "https://static.tokkobroker.com/pictures/7749443_70087769395781385446590453473764802497012570251271665908343541453562374382638.jpg",
           "is_blueprint": false,
           "is_front_cover": false,
           "order": 14,
-          "original": "https://static.tokkobroker.com/original_pictures/7749443_5207422228456836830585691836225606123532753421793531566023087049259035.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/7749443_52074222284568368305856918362256061235327534217935315660230870492590359935796_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/7749443_52074222284568368305856918362256061235327534217935315660230870492590359935796_thu.jpg"
+          "original": "https://static.tokkobroker.com/original_pictures/7749443_7008776939578138544659045347376480249701257025127166590834354145356237.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/7749443_70087769395781385446590453473764802497012570251271665908343541453562374382638_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/7749443_70087769395781385446590453473764802497012570251271665908343541453562374382638_thu.jpg"
         },
         {
           "description": null,
-          "image": "https://static.tokkobroker.com/pictures/7749443_101857921815797025606477176377997741977089670422601566456975854069987449221840.jpg",
+          "image": "https://static.tokkobroker.com/pictures/7749443_5747588258244381556261500967772246864593145431970262802477606607173013819898.jpg",
           "is_blueprint": false,
           "is_front_cover": false,
           "order": 15,
-          "original": "https://static.tokkobroker.com/original_pictures/7749443_1018579218157970256064771763779977419770896704226015664569758540699874.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/7749443_101857921815797025606477176377997741977089670422601566456975854069987449221840_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/7749443_101857921815797025606477176377997741977089670422601566456975854069987449221840_th.jpg"
+          "original": "https://static.tokkobroker.com/original_pictures/7749443_5747588258244381556261500967772246864593145431970262802477606607173013.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/7749443_5747588258244381556261500967772246864593145431970262802477606607173013819898_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/7749443_5747588258244381556261500967772246864593145431970262802477606607173013819898_thum.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/7749443_104654420176379824448845397508085829484572577570196367016498552597909753927578.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 16,
+          "original": "https://static.tokkobroker.com/original_pictures/7749443_1046544201763798244488453975080858294845725775701963670164985525979097.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/7749443_104654420176379824448845397508085829484572577570196367016498552597909753927578_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/7749443_104654420176379824448845397508085829484572577570196367016498552597909753927578_th.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/7749443_48824712104092659819894517838917237171917274522568738355292671640133534586519.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 18,
+          "original": "https://static.tokkobroker.com/original_pictures/7749443_4882471210409265981989451783891723717191727452256873835529267164013353.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/7749443_48824712104092659819894517838917237171917274522568738355292671640133534586519_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/7749443_48824712104092659819894517838917237171917274522568738355292671640133534586519_thu.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/7749443_98447378369648219371547849130116822618586914433801390426986820102237324827573.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 19,
+          "original": "https://static.tokkobroker.com/original_pictures/7749443_9844737836964821937154784913011682261858691443380139042698682010223732.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/7749443_98447378369648219371547849130116822618586914433801390426986820102237324827573_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/7749443_98447378369648219371547849130116822618586914433801390426986820102237324827573_thu.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/7749443_95125958803907786250857685181640954782249506307816410601635609744164755357639.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 20,
+          "original": "https://static.tokkobroker.com/original_pictures/7749443_9512595880390778625085768518164095478224950630781641060163560974416475.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/7749443_95125958803907786250857685181640954782249506307816410601635609744164755357639_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/7749443_95125958803907786250857685181640954782249506307816410601635609744164755357639_thu.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/7749443_102506345622149228348526644303600831710476713855302606296756849140847876194974.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 21,
+          "original": "https://static.tokkobroker.com/original_pictures/7749443_1025063456221492283485266443036008317104767138553026062967568491408478.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/7749443_102506345622149228348526644303600831710476713855302606296756849140847876194974_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/7749443_102506345622149228348526644303600831710476713855302606296756849140847876194974_th.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/7749443_34655440340734408330951348787636368377612152083703526978747657072194015696763.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 22,
+          "original": "https://static.tokkobroker.com/original_pictures/7749443_3465544034073440833095134878763636837761215208370352697874765707219401.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/7749443_34655440340734408330951348787636368377612152083703526978747657072194015696763_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/7749443_34655440340734408330951348787636368377612152083703526978747657072194015696763_thu.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/7749443_82456282913201775948523099271179567709278367311025389807920264189671370800204.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 23,
+          "original": "https://static.tokkobroker.com/original_pictures/7749443_8245628291320177594852309927117956770927836731102538980792026418967137.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/7749443_82456282913201775948523099271179567709278367311025389807920264189671370800204_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/7749443_82456282913201775948523099271179567709278367311025389807920264189671370800204_thu.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/7749443_65849567694148294463366957875159571222998951711631173043537257326771947667780.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 24,
+          "original": "https://static.tokkobroker.com/original_pictures/7749443_6584956769414829446336695787515957122299895171163117304353725732677194.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/7749443_65849567694148294463366957875159571222998951711631173043537257326771947667780_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/7749443_65849567694148294463366957875159571222998951711631173043537257326771947667780_thu.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/7749443_81504430263273133898560155805064358797644589188528550154228282268688432264666.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 25,
+          "original": "https://static.tokkobroker.com/original_pictures/7749443_8150443026327313389856015580506435879764458918852855015422828226868843.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/7749443_81504430263273133898560155805064358797644589188528550154228282268688432264666_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/7749443_81504430263273133898560155805064358797644589188528550154228282268688432264666_thu.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/7749443_89995000922437017655361976346428589773340332030597397249532307757898127627923.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 26,
+          "original": "https://static.tokkobroker.com/original_pictures/7749443_8999500092243701765536197634642858977334033203059739724953230775789812.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/7749443_89995000922437017655361976346428589773340332030597397249532307757898127627923_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/7749443_89995000922437017655361976346428589773340332030597397249532307757898127627923_thu.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/7749443_51152402329681946253769403938803806376569539211308731170212159741172845996985.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 27,
+          "original": "https://static.tokkobroker.com/original_pictures/7749443_5115240232968194625376940393880380637656953921130873117021215974117284.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/7749443_51152402329681946253769403938803806376569539211308731170212159741172845996985_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/7749443_51152402329681946253769403938803806376569539211308731170212159741172845996985_thu.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/7749443_5427321299745679162117680764702708900974286367415090287080808843293330233166.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 28,
+          "original": "https://static.tokkobroker.com/original_pictures/7749443_5427321299745679162117680764702708900974286367415090287080808843293330.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/7749443_5427321299745679162117680764702708900974286367415090287080808843293330233166_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/7749443_5427321299745679162117680764702708900974286367415090287080808843293330233166_thum.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/7749443_77429685855671792661824559963928263506825752432040764328508199836883946962397.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 29,
+          "original": "https://static.tokkobroker.com/original_pictures/7749443_7742968585567179266182455996392826350682575243204076432850819983688394.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/7749443_77429685855671792661824559963928263506825752432040764328508199836883946962397_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/7749443_77429685855671792661824559963928263506825752432040764328508199836883946962397_thu.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/7749443_3983231456695604490871283525067696487601719618671002361189289261228225953647.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 30,
+          "original": "https://static.tokkobroker.com/original_pictures/7749443_3983231456695604490871283525067696487601719618671002361189289261228225.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/7749443_3983231456695604490871283525067696487601719618671002361189289261228225953647_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/7749443_3983231456695604490871283525067696487601719618671002361189289261228225953647_thum.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/7749443_79902484143258194339354559009940407073805691423425221037345406665710221278933.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 31,
+          "original": "https://static.tokkobroker.com/original_pictures/7749443_7990248414325819433935455900994040707380569142342522103734540666571022.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/7749443_79902484143258194339354559009940407073805691423425221037345406665710221278933_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/7749443_79902484143258194339354559009940407073805691423425221037345406665710221278933_thu.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/7749443_97913882794476184896584245283552542816301806227269912520842352193832451452231.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 32,
+          "original": "https://static.tokkobroker.com/original_pictures/7749443_9791388279447618489658424528355254281630180622726991252084235219383245.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/7749443_97913882794476184896584245283552542816301806227269912520842352193832451452231_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/7749443_97913882794476184896584245283552542816301806227269912520842352193832451452231_thu.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/7749443_51898644587778418310329913001629055863913978197588877487358281281830541978584.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 33,
+          "original": "https://static.tokkobroker.com/original_pictures/7749443_5189864458777841831032991300162905586391397819758887748735828128183054.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/7749443_51898644587778418310329913001629055863913978197588877487358281281830541978584_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/7749443_51898644587778418310329913001629055863913978197588877487358281281830541978584_thu.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/7749443_39390669756061457687815670302593297669834306288631616723273347583655940565445.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 34,
+          "original": "https://static.tokkobroker.com/original_pictures/7749443_3939066975606145768781567030259329766983430628863161672327334758365594.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/7749443_39390669756061457687815670302593297669834306288631616723273347583655940565445_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/7749443_39390669756061457687815670302593297669834306288631616723273347583655940565445_thu.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/7749443_86430676409152827332647546178510942571195445277712125207608696223592063924202.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 35,
+          "original": "https://static.tokkobroker.com/original_pictures/7749443_8643067640915282733264754617851094257119544527771212520760869622359206.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/7749443_86430676409152827332647546178510942571195445277712125207608696223592063924202_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/7749443_86430676409152827332647546178510942571195445277712125207608696223592063924202_thu.jpg"
         }
       ],
       "portal_footer": "",
@@ -91828,7 +92760,7 @@
       "web_price": true,
       "zip_code": null,
       "zonification": "",
-      "_last_changed": "2026-12-15T00:02:18.316Z",
+      "_last_changed": "2026-12-17T12:09:50.777Z",
       "enhanced_description": "<h3>Ubicación</h3>\n<p>25 de Mayo 1761, ubicado en el corazón de San Martín. Zona de fácil acceso, salida directa a General Paz. A pocas cuadras de la estación del tren Mitre. Muy cerca de centro comercial, colegios, sanatorios, hospitales, UNSAM y Tribunales de San Martín.</p>\n\n<h3>Descripción General</h3>\n<p>Oportunidad departamento al frente de 3 ambientes 77 m2. Moderno departamento de 3 ambientes con balcón y parrilla.</p>\n\n<h3>Características Principales</h3>\n<ul>\n<li>2 dormitorios con placard. El dormitorio principal en suite con vestidor.</li>\n<li>Cocina completamente equipada.</li>\n<li>Living comedor integrado, amplio y luminoso.</li>\n<li>Balcón propio con parrilla.</li>\n<li>2 baños modernos y funcionales.</li>\n</ul>\n\n<h3>Cochera</h3>\n<p>Posibilidad de adquirir cochera doble por fuera del valor de publicación. Consultar precio.</p>"
     },
     {
@@ -105623,7 +106555,7 @@
       "credit_eligible": "No especificado",
       "custom1": "0.00",
       "custom_tags": [],
-      "deleted_at": "2026-12-14T20:55:50",
+      "deleted_at": "2026-12-16T19:53:58",
       "depth_measure": "0.00",
       "description": "Edificio en construcción próximo a entregarse sobre calle 25 de Mayo 1761, Ubicado en el corazón de San Martín. Zona de fácil acceso, salida directa a General Paz y 25 de Mayo. A pocas cuadras de Est. De Tren Mitre. Muy cerca de Centro Comercial, Colegios, Clínicas y Hospitales, UNSAM y Tribunales de San Martín.\n\nOportunidad departamento de 2 ambientes con cochera .- \n\nCaracterísticas Principales:\n* Dormitorios: 1 dormitorio con placard.\n* Cocina: Completamente equipada, ideal para preparar deliciosas comidas.\n* Living Comedor: Integrado, amplio y luminoso, perfecto para disfrutar en familia o con amigos.\n* Balcón Propio: Con parrilla, ideal para asados y momentos al aire libre.\n* Baños: 1 moderno y funcional.\n* Cochera : 1 \n\n¡No dejes pasar esta oportunidad! Contáctanos para más información y coordinar una visita.\n\nEste Proyecto consta de Departamentos desde 48 m2 hasta 97 m2, Todos los departamentos tendrán importante cocina, con muebles completos, amplio living comedor, baños completos, balcón con piso de deck y parrilla exclusiva. Construidos con materiales PREMIUM.\n\nDetalles generales del edificio:\n• Mamposterías divisorias unidades en ladrillo cerámico hueco y exteriores con DOBLE muro de ladrillo hueco con estructura HORMIGON ARMADO• Terminaciones exteriores revoque pintado y/o pintura plástica Tipo Tarquini• Aberturas de aluminio DVH (Doble Vidrio Hermético)• Pisos porcelanato de primera calidad• Dormitorio con piso porcelanato símil madera y frente placard 2 puertas piso a techo• Balcón interno con pisos cerámicos, primera calidad, con zócalo perimetral• Departamentos con parrilla exclusiva en balcón• Cielorrasos en yeso armado o aplicado según corresponda• Paredes interiores con terminación en yeso• Puertas interiores placa• Instalación de agua fría y caliente en termofusión• Termo eléctrico para distribución de agua caliente, cocina eléctrica. En caso de que la empresa distribuidora de gas natural provea el suministro al edificio, estos mismos serán cambiados por cocina a gas y termo a gas.• En baño: mampara de vidrio, vanitory y accesorios, griferías primera marca, cerámica de piso a techo• Equipamiento de cocina completo enchapados en melamina• Mesada cocina en granito, pileta acero inoxidable y grifería monocomando FV• Instalación para la colocación de Aire Acondicionado en estar y dormitorio• Cañerías (vacías) para instalación cable y teléfono• Portero eléctrico con cámara visor\n                \r\n\r\n            ",
       "development": {
@@ -106081,13 +107013,13 @@
       "photos": [
         {
           "description": null,
-          "image": "https://static.tokkobroker.com/pictures/8098857_60628348120113380719972654988261763452179120209205556322057600006254876843262.jpg",
+          "image": "https://static.tokkobroker.com/pictures/8098857_28199128521449158213155300699788321904178873749646488307398295262982702303844.jpg",
           "is_blueprint": false,
           "is_front_cover": true,
-          "order": 4,
-          "original": "https://static.tokkobroker.com/original_pictures/8098857_6062834812011338071997265498826176345217912020920555632205760000625487.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/8098857_60628348120113380719972654988261763452179120209205556322057600006254876843262_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/8098857_60628348120113380719972654988261763452179120209205556322057600006254876843262_thu.jpg"
+          "order": 3,
+          "original": "https://static.tokkobroker.com/original_pictures/8098857_2819912852144915821315530069978832190417887374964648830739829526298270.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/8098857_28199128521449158213155300699788321904178873749646488307398295262982702303844_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/8098857_28199128521449158213155300699788321904178873749646488307398295262982702303844_thu.jpg"
         },
         {
           "description": null,
@@ -106111,63 +107043,103 @@
         },
         {
           "description": null,
-          "image": "https://static.tokkobroker.com/pictures/8098857_54514223231209305799183394531611724778186586055957953221272698770216207139270.jpg",
+          "image": "https://static.tokkobroker.com/pictures/8098857_11734225937643107933295763485358491766026479342920620087875131221269827710201.jpg",
           "is_blueprint": false,
           "is_front_cover": false,
           "order": 2,
-          "original": "https://static.tokkobroker.com/original_pictures/8098857_5451422323120930579918339453161172477818658605595795322127269877021620.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/8098857_54514223231209305799183394531611724778186586055957953221272698770216207139270_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/8098857_54514223231209305799183394531611724778186586055957953221272698770216207139270_thu.jpg"
+          "original": "https://static.tokkobroker.com/original_pictures/8098857_1173422593764310793329576348535849176602647934292062008787513122126982.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/8098857_11734225937643107933295763485358491766026479342920620087875131221269827710201_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/8098857_11734225937643107933295763485358491766026479342920620087875131221269827710201_thu.jpg"
         },
         {
           "description": null,
-          "image": "https://static.tokkobroker.com/pictures/8098857_90704274918057639845159092155124851236609395350322019968476907786920923701025.jpg",
+          "image": "https://static.tokkobroker.com/pictures/8098857_60628348120113380719972654988261763452179120209205556322057600006254876843262.jpg",
           "is_blueprint": false,
           "is_front_cover": false,
-          "order": 3,
-          "original": "https://static.tokkobroker.com/original_pictures/8098857_9070427491805763984515909215512485123660939535032201996847690778692092.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/8098857_90704274918057639845159092155124851236609395350322019968476907786920923701025_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/8098857_90704274918057639845159092155124851236609395350322019968476907786920923701025_thu.jpg"
+          "order": 4,
+          "original": "https://static.tokkobroker.com/original_pictures/8098857_6062834812011338071997265498826176345217912020920555632205760000625487.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/8098857_60628348120113380719972654988261763452179120209205556322057600006254876843262_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/8098857_60628348120113380719972654988261763452179120209205556322057600006254876843262_thu.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/8098857_60193643834255759937683512678982094768101439374717658185564778204244715552.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 5,
+          "original": "https://static.tokkobroker.com/original_pictures/8098857_6019364383425575993768351267898209476810143937471765818556477820424471.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/8098857_60193643834255759937683512678982094768101439374717658185564778204244715552_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/8098857_60193643834255759937683512678982094768101439374717658185564778204244715552_thumb.jpg"
         },
         {
           "description": null,
           "image": "https://static.tokkobroker.com/pictures/8098857_15075234420963495331121050558275097545435025832141720754353899606540663799567.jpg",
           "is_blueprint": false,
           "is_front_cover": false,
-          "order": 5,
+          "order": 6,
           "original": "https://static.tokkobroker.com/original_pictures/8098857_1507523442096349533112105055827509754543502583214172075435389960654066.jpg",
           "social_media_url": "https://static.tokkobroker.com/sm_pics/8098857_15075234420963495331121050558275097545435025832141720754353899606540663799567_og.jpg",
           "thumb": "https://static.tokkobroker.com/thumbs/8098857_15075234420963495331121050558275097545435025832141720754353899606540663799567_thu.jpg"
         },
         {
           "description": null,
-          "image": "https://static.tokkobroker.com/pictures/8098857_86592923608351483333873597906257401253405071278969005657350164666010715060520.jpg",
-          "is_blueprint": false,
-          "is_front_cover": false,
-          "order": 6,
-          "original": "https://static.tokkobroker.com/original_pictures/8098857_8659292360835148333387359790625740125340507127896900565735016466601071.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/8098857_86592923608351483333873597906257401253405071278969005657350164666010715060520_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/8098857_86592923608351483333873597906257401253405071278969005657350164666010715060520_thu.jpg"
-        },
-        {
-          "description": null,
-          "image": "https://static.tokkobroker.com/pictures/8098857_102170444904642376420791372563582669085243630547097514008295622204956205109880.jpg",
+          "image": "https://static.tokkobroker.com/pictures/8098857_66386300804483012155601350103716334129581155258412819275427834559572022982780.jpg",
           "is_blueprint": false,
           "is_front_cover": false,
           "order": 7,
-          "original": "https://static.tokkobroker.com/original_pictures/8098857_1021704449046423764207913725635826690852436305470975140082956222049562.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/8098857_102170444904642376420791372563582669085243630547097514008295622204956205109880_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/8098857_102170444904642376420791372563582669085243630547097514008295622204956205109880_th.jpg"
+          "original": "https://static.tokkobroker.com/original_pictures/8098857_6638630080448301215560135010371633412958115525841281927542783455957202.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/8098857_66386300804483012155601350103716334129581155258412819275427834559572022982780_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/8098857_66386300804483012155601350103716334129581155258412819275427834559572022982780_thu.jpg"
         },
         {
           "description": null,
-          "image": "https://static.tokkobroker.com/pictures/8098857_114188736535516984202338153903214383010507391056605207145241788467014142406237.jpg",
+          "image": "https://static.tokkobroker.com/pictures/8098857_36487949140006107551972712631417489635866818447450339012059109287612882783391.jpg",
           "is_blueprint": false,
           "is_front_cover": false,
           "order": 8,
-          "original": "https://static.tokkobroker.com/original_pictures/8098857_1141887365355169842023381539032143830105073910566052071452417884670141.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/8098857_114188736535516984202338153903214383010507391056605207145241788467014142406237_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/8098857_114188736535516984202338153903214383010507391056605207145241788467014142406237_th.jpg"
+          "original": "https://static.tokkobroker.com/original_pictures/8098857_3648794914000610755197271263141748963586681844745033901205910928761288.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/8098857_36487949140006107551972712631417489635866818447450339012059109287612882783391_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/8098857_36487949140006107551972712631417489635866818447450339012059109287612882783391_thu.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/8098857_12095341981761681065151132249294322432791108364159311247972344335424695293538.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 9,
+          "original": "https://static.tokkobroker.com/original_pictures/8098857_1209534198176168106515113224929432243279110836415931124797234433542469.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/8098857_12095341981761681065151132249294322432791108364159311247972344335424695293538_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/8098857_12095341981761681065151132249294322432791108364159311247972344335424695293538_thu.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/8098857_78088945845687899731562441492770909625715352055078552450554281635431458419724.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 10,
+          "original": "https://static.tokkobroker.com/original_pictures/8098857_7808894584568789973156244149277090962571535205507855245055428163543145.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/8098857_78088945845687899731562441492770909625715352055078552450554281635431458419724_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/8098857_78088945845687899731562441492770909625715352055078552450554281635431458419724_thu.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/8098857_61415035072812802905296086965838233247603465721718439275216859332891085025341.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 11,
+          "original": "https://static.tokkobroker.com/original_pictures/8098857_6141503507281280290529608696583823324760346572171843927521685933289108.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/8098857_61415035072812802905296086965838233247603465721718439275216859332891085025341_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/8098857_61415035072812802905296086965838233247603465721718439275216859332891085025341_thu.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/8098857_59484106391629457244241666616310953717086322032131219158212201893317432713132.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 12,
+          "original": "https://static.tokkobroker.com/original_pictures/8098857_5948410639162945724424166661631095371708632203213121915821220189331743.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/8098857_59484106391629457244241666616310953717086322032131219158212201893317432713132_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/8098857_59484106391629457244241666616310953717086322032131219158212201893317432713132_thu.jpg"
         }
       ],
       "portal_footer": "",
@@ -106281,7 +107253,7 @@
       "web_price": true,
       "zip_code": null,
       "zonification": "",
-      "_last_changed": "2026-12-15T00:02:18.316Z",
+      "_last_changed": "2026-12-17T12:09:50.777Z",
       "enhanced_description": "<h3>Ubicación</h3>\n<p>Edificio en construcción próximo a entregarse sobre calle 25 de Mayo 1761, ubicado en el corazón de San Martín. Zona de fácil acceso, salida directa a General Paz y 25 de Mayo. A pocas cuadras de Estación de Tren Mitre. Muy cerca de Centro Comercial, Colegios, Clínicas y Hospitales, UNSAM y Tribunales de San Martín.</p>\n\n<h3>Características del Departamento</h3>\n<ul>\n<li>2 ambientes</li>\n<li>1 dormitorio con placard</li>\n<li>Cocina completamente equipada</li>\n<li>Living comedor integrado, amplio y luminoso</li>\n<li>Balcón propio con parrilla</li>\n<li>1 baño moderno y funcional</li>\n<li>1 cochera</li>\n</ul>\n\n<h3>El Proyecto</h3>\n<p>Departamentos desde 48 m2 hasta 97 m2. Todos los departamentos incluyen importante cocina con muebles completos, amplio living comedor, baños completos, balcón con piso de deck y parrilla exclusiva. Construidos con materiales premium.</p>\n\n<h3>Detalles Constructivos</h3>\n<ul>\n<li>Mamposterías divisorias en ladrillo cerámico hueco y exteriores con doble muro de ladrillo hueco con estructura hormigón armado</li>\n<li>Terminaciones exteriores revoque pintado y pintura plástica</li>\n<li>Aberturas de aluminio DVH (Doble Vidrio Hermético)</li>\n<li>Pisos porcelanato de primera calidad</li>\n<li>Dormitorio con piso porcelanato símil madera y frente placard 2 puertas piso a techo</li>\n<li>Balcón interno con pisos cerámicos de primera calidad con zócalo perimetral</li>\n<li>Departamentos con parrilla exclusiva en balcón</li>\n<li>Cielorrasos en yeso armado o aplicado según corresponda</li>\n<li>Paredes interiores con terminación en yeso</li>\n<li>Puertas interiores placa</li>\n<li>Instalación de agua fría y caliente en termofusión</li>\n<li>Termo eléctrico para distribución de agua caliente, cocina eléctrica (o a gas si hay suministro de gas natural disponible)</li>\n<li>Baño con mampara de vidrio, vanitory y accesorios, griferías primera marca, cerámica de piso a techo</li>\n<li>Equipamiento de cocina completo enchapados en melamina</li>\n<li>Mesada cocina en granito, pileta acero inoxidable y grifería monocomando</li>\n<li>Instalación para colocación de aire acondicionado en estar y dormitorio</li>\n<li>Cañerías para instalación de cable y teléfono</li>\n<li>Portero eléctrico con cámara visor</li>\n</ul>"
     },
     {
@@ -106326,7 +107298,7 @@
       "credit_eligible": "No especificado",
       "custom1": "0.00",
       "custom_tags": [],
-      "deleted_at": "2026-12-14T20:58:23",
+      "deleted_at": "2026-12-16T19:52:22",
       "depth_measure": "0.00",
       "description": "Edificio próximo a entregarse sobre calle 25 de Mayo 1761, Ubicado en el corazón de San Martín. Zona de fácil acceso, salida directa a General Paz y 25 de Mayo. A pocas cuadras de Est. De Tren Mitre. Muy cerca de Centro Comercial, Colegios, Clínicas y Hospitales, UNSAM y Tribunales de San Martín.\n\nDepartamento al contrafrente de 2 ambientes con cochera \n\nCaracterísticas Principales:\n* Dormitorios: 1 dormitorios con placard.\n* Cocina: Completamente equipada, ideal para preparar deliciosas comidas.\n* Living Comedor: Integrado, amplio y luminoso, perfecto para disfrutar en familia o con amigos.\n* Balcón Propio: Con parrilla, ideal para asados y momentos al aire libre.\n* Baños: 1 moderno y funcional. * Cochera: 1\n\n\n¡No dejes pasar esta oportunidad! Contáctanos para más información y coordinar una visita.\n\n\n\n\nEste Proyecto consta de Departamentos desde 48 m2 hasta 97 m2, Todos los departamentos tendrán importante cocina, con muebles completos, amplio living comedor, baños completos, balcón con piso de deck y parrilla exclusiva. Construidos con materiales PREMIUM.\n\nDetalles generales del edificio:\n• Mamposterías divisorias unidades en ladrillo cerámico hueco y exteriores con DOBLE muro de ladrillo hueco con estructura HORMIGON ARMADO• Terminaciones exteriores revoque pintado y/o pintura plástica Tipo Tarquini• Aberturas de aluminio DVH (Doble Vidrio Hermético)• Pisos porcelanato de primera calidad• Dormitorio con piso porcelanato símil madera y frente placard 2 puertas piso a techo• Balcón interno con pisos cerámicos, primera calidad, con zócalo perimetral• Departamentos con parrilla exclusiva en balcón• Cielorrasos en yeso armado o aplicado según corresponda• Paredes interiores con terminación en yeso• Puertas interiores placa• Instalación de agua fría y caliente en termofusión• Termo eléctrico para distribución de agua caliente, cocina eléctrica. En caso de que la empresa distribuidora de gas natural provea el suministro al edificio, estos mismos serán cambiados por cocina a gas y termo a gas.• En baño: mampara de vidrio, vanitory y accesorios, griferías primera marca, cerámica de piso a techo• Equipamiento de cocina completo enchapados en melamina• Mesada cocina en granito, pileta acero inoxidable y grifería monocomando FV• Instalación para la colocación de Aire Acondicionado en estar y dormitorio• Cañerías (vacías) para instalación cable y teléfono• Portero eléctrico con cámara visor\n                \r\n\r\n            ",
       "development": null,
@@ -106429,9 +107401,19 @@
       "photos": [
         {
           "description": null,
-          "image": "https://static.tokkobroker.com/pictures/8099018_82317437954162114502343182846524914070423340401238019398917044828226854478298.jpg",
+          "image": "https://static.tokkobroker.com/pictures/8099018_48344297339496198069695989132140888792816722546128914831202431060331394486348.jpg",
           "is_blueprint": false,
           "is_front_cover": true,
+          "order": 7,
+          "original": "https://static.tokkobroker.com/original_pictures/8099018_4834429733949619806969598913214088879281672254612891483120243106033139.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/8099018_48344297339496198069695989132140888792816722546128914831202431060331394486348_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/8099018_48344297339496198069695989132140888792816722546128914831202431060331394486348_thu.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/8099018_82317437954162114502343182846524914070423340401238019398917044828226854478298.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
           "order": 0,
           "original": "https://static.tokkobroker.com/original_pictures/8099018_8231743795416211450234318284652491407042334040123801939891704482822685.jpg",
           "social_media_url": "https://static.tokkobroker.com/sm_pics/8099018_82317437954162114502343182846524914070423340401238019398917044828226854478298_og.jpg",
@@ -106469,63 +107451,153 @@
         },
         {
           "description": null,
-          "image": "https://static.tokkobroker.com/pictures/8099018_3468242302357905848790106280594529894032544600133347743125622108585243877155.jpg",
+          "image": "https://static.tokkobroker.com/pictures/8099018_49178923385380753938972836915194988188863817971631832525914271951928137710740.jpg",
           "is_blueprint": false,
           "is_front_cover": false,
           "order": 4,
-          "original": "https://static.tokkobroker.com/original_pictures/8099018_3468242302357905848790106280594529894032544600133347743125622108585243.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/8099018_3468242302357905848790106280594529894032544600133347743125622108585243877155_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/8099018_3468242302357905848790106280594529894032544600133347743125622108585243877155_thum.jpg"
+          "original": "https://static.tokkobroker.com/original_pictures/8099018_4917892338538075393897283691519498818886381797163183252591427195192813.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/8099018_49178923385380753938972836915194988188863817971631832525914271951928137710740_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/8099018_49178923385380753938972836915194988188863817971631832525914271951928137710740_thu.jpg"
         },
         {
           "description": null,
-          "image": "https://static.tokkobroker.com/pictures/8099018_36419397770069976127533723275642965063267889231318089750669705528110888537135.jpg",
+          "image": "https://static.tokkobroker.com/pictures/8099018_53360079898387390605819396685494810578440335029239644308216742194784652389170.jpg",
           "is_blueprint": false,
           "is_front_cover": false,
           "order": 5,
-          "original": "https://static.tokkobroker.com/original_pictures/8099018_3641939777006997612753372327564296506326788923131808975066970552811088.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/8099018_36419397770069976127533723275642965063267889231318089750669705528110888537135_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/8099018_36419397770069976127533723275642965063267889231318089750669705528110888537135_thu.jpg"
+          "original": "https://static.tokkobroker.com/original_pictures/8099018_5336007989838739060581939668549481057844033502923964430821674219478465.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/8099018_53360079898387390605819396685494810578440335029239644308216742194784652389170_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/8099018_53360079898387390605819396685494810578440335029239644308216742194784652389170_thu.jpg"
         },
         {
           "description": null,
-          "image": "https://static.tokkobroker.com/pictures/8099018_614331753071315883321633392983074848381053887175320920091483910607144399039.jpg",
+          "image": "https://static.tokkobroker.com/pictures/8099018_34168434079908035312375197343171072579945982455637086370417897485763085941077.jpg",
           "is_blueprint": false,
           "is_front_cover": false,
           "order": 6,
-          "original": "https://static.tokkobroker.com/original_pictures/8099018_6143317530713158833216333929830748483810538871753209200914839106071443.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/8099018_614331753071315883321633392983074848381053887175320920091483910607144399039_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/8099018_614331753071315883321633392983074848381053887175320920091483910607144399039_thumb.jpg"
+          "original": "https://static.tokkobroker.com/original_pictures/8099018_3416843407990803531237519734317107257994598245563708637041789748576308.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/8099018_34168434079908035312375197343171072579945982455637086370417897485763085941077_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/8099018_34168434079908035312375197343171072579945982455637086370417897485763085941077_thu.jpg"
         },
         {
           "description": null,
-          "image": "https://static.tokkobroker.com/pictures/8099018_110368342993400886285210688028915846603341556400888993092876800774112386452085.jpg",
-          "is_blueprint": false,
-          "is_front_cover": false,
-          "order": 7,
-          "original": "https://static.tokkobroker.com/original_pictures/8099018_1103683429934008862852106880289158466033415564008889930928768007741123.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/8099018_110368342993400886285210688028915846603341556400888993092876800774112386452085_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/8099018_110368342993400886285210688028915846603341556400888993092876800774112386452085_th.jpg"
-        },
-        {
-          "description": null,
-          "image": "https://static.tokkobroker.com/pictures/8099018_9837460793741897402100804095079286851361335972359173047172288957444393573672.jpg",
+          "image": "https://static.tokkobroker.com/pictures/8099018_109651287614856965810172966546622255893563987538958481212331633172033746061456.jpg",
           "is_blueprint": false,
           "is_front_cover": false,
           "order": 8,
-          "original": "https://static.tokkobroker.com/original_pictures/8099018_9837460793741897402100804095079286851361335972359173047172288957444393.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/8099018_9837460793741897402100804095079286851361335972359173047172288957444393573672_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/8099018_9837460793741897402100804095079286851361335972359173047172288957444393573672_thum.jpg"
+          "original": "https://static.tokkobroker.com/original_pictures/8099018_1096512876148569658101729665466222558935639875389584812123316331720337.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/8099018_109651287614856965810172966546622255893563987538958481212331633172033746061456_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/8099018_109651287614856965810172966546622255893563987538958481212331633172033746061456_th.jpg"
         },
         {
           "description": null,
-          "image": "https://static.tokkobroker.com/pictures/8099018_102837491594749324059044623472672068038324968676669348755764512407223973522144.jpg",
+          "image": "https://static.tokkobroker.com/pictures/8099018_14526624968381150680683159252026572013827131961878035082768240228831693623592.jpg",
           "is_blueprint": false,
           "is_front_cover": false,
           "order": 9,
-          "original": "https://static.tokkobroker.com/original_pictures/8099018_1028374915947493240590446234726720680383249686766693487557645124072239.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/8099018_102837491594749324059044623472672068038324968676669348755764512407223973522144_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/8099018_102837491594749324059044623472672068038324968676669348755764512407223973522144_th.jpg"
+          "original": "https://static.tokkobroker.com/original_pictures/8099018_1452662496838115068068315925202657201382713196187803508276824022883169.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/8099018_14526624968381150680683159252026572013827131961878035082768240228831693623592_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/8099018_14526624968381150680683159252026572013827131961878035082768240228831693623592_thu.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/8099018_31454690898626238878996795941021657388150924423018505286304191622316421139827.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 10,
+          "original": "https://static.tokkobroker.com/original_pictures/8099018_3145469089862623887899679594102165738815092442301850528630419162231642.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/8099018_31454690898626238878996795941021657388150924423018505286304191622316421139827_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/8099018_31454690898626238878996795941021657388150924423018505286304191622316421139827_thu.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/8099018_48567140182254557572540629057032094490855430933226671764290843806938138866282.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 11,
+          "original": "https://static.tokkobroker.com/original_pictures/8099018_4856714018225455757254062905703209449085543093322667176429084380693813.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/8099018_48567140182254557572540629057032094490855430933226671764290843806938138866282_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/8099018_48567140182254557572540629057032094490855430933226671764290843806938138866282_thu.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/8099018_107744542753856828297759472491173700128473521077717712853989709144441153363588.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 12,
+          "original": "https://static.tokkobroker.com/original_pictures/8099018_1077445427538568282977594724911737001284735210777177128539897091444411.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/8099018_107744542753856828297759472491173700128473521077717712853989709144441153363588_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/8099018_107744542753856828297759472491173700128473521077717712853989709144441153363588_th.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/8099018_99087270928813731779218426306095349125765639857210274410438179028323966583539.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 13,
+          "original": "https://static.tokkobroker.com/original_pictures/8099018_9908727092881373177921842630609534912576563985721027441043817902832396.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/8099018_99087270928813731779218426306095349125765639857210274410438179028323966583539_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/8099018_99087270928813731779218426306095349125765639857210274410438179028323966583539_thu.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/8099018_72052479288264781879071898190200808513352497407329435343572143141381291900679.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 14,
+          "original": "https://static.tokkobroker.com/original_pictures/8099018_7205247928826478187907189819020080851335249740732943534357214314138129.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/8099018_72052479288264781879071898190200808513352497407329435343572143141381291900679_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/8099018_72052479288264781879071898190200808513352497407329435343572143141381291900679_thu.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/8099018_45816835786777466293231067934149249905571622605902696895540430711288257795989.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 16,
+          "original": "https://static.tokkobroker.com/original_pictures/8099018_4581683578677746629323106793414924990557162260590269689554043071128825.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/8099018_45816835786777466293231067934149249905571622605902696895540430711288257795989_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/8099018_45816835786777466293231067934149249905571622605902696895540430711288257795989_thu.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/8099018_79944012223494095516854906982683277649935938015039673584658691864632475117873.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 17,
+          "original": "https://static.tokkobroker.com/original_pictures/8099018_7994401222349409551685490698268327764993593801503967358465869186463247.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/8099018_79944012223494095516854906982683277649935938015039673584658691864632475117873_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/8099018_79944012223494095516854906982683277649935938015039673584658691864632475117873_thu.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/8099018_18962136995967201329210293405983635754636514803879157696136820438014937172393.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 18,
+          "original": "https://static.tokkobroker.com/original_pictures/8099018_1896213699596720132921029340598363575463651480387915769613682043801493.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/8099018_18962136995967201329210293405983635754636514803879157696136820438014937172393_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/8099018_18962136995967201329210293405983635754636514803879157696136820438014937172393_thu.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/8099018_59677073738649556251693970463144203772144876469317222979547937071604724703154.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 19,
+          "original": "https://static.tokkobroker.com/original_pictures/8099018_5967707373864955625169397046314420377214487646931722297954793707160472.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/8099018_59677073738649556251693970463144203772144876469317222979547937071604724703154_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/8099018_59677073738649556251693970463144203772144876469317222979547937071604724703154_thu.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/8099018_88451904829260220264798087328508258250985996471962707622870684008937357737671.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 22,
+          "original": "https://static.tokkobroker.com/original_pictures/8099018_8845190482926022026479808732850825825098599647196270762287068400893735.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/8099018_88451904829260220264798087328508258250985996471962707622870684008937357737671_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/8099018_88451904829260220264798087328508258250985996471962707622870684008937357737671_thu.jpg"
         }
       ],
       "portal_footer": "",
@@ -106664,7 +107736,7 @@
       "web_price": true,
       "zip_code": null,
       "zonification": "",
-      "_last_changed": "2026-12-15T00:02:18.316Z",
+      "_last_changed": "2026-12-17T12:09:50.777Z",
       "enhanced_description": "<h3>Ubicación</h3>\n<p>Edificio próximo a entregarse sobre calle 25 de Mayo 1761, ubicado en el corazón de San Martín. Zona de fácil acceso, salida directa a General Paz y 25 de Mayo. A pocas cuadras de Estación de Tren Mitre. Muy cerca de Centro Comercial, Colegios, Clínicas y Hospitales, UNSAM y Tribunales de San Martín.</p>\n\n<h3>Departamento</h3>\n<p>Departamento al contrafrente de 2 ambientes con cochera.</p>\n\n<h3>Características Principales</h3>\n<ul>\n<li>1 dormitorio con placard</li>\n<li>Cocina completamente equipada, ideal para preparar comidas</li>\n<li>Living Comedor integrado, amplio y luminoso</li>\n<li>Balcón propio con parrilla, ideal para asados y momentos al aire libre</li>\n<li>1 baño moderno y funcional</li>\n<li>1 cochera</li>\n</ul>\n\n<h3>El Proyecto</h3>\n<p>Departamentos desde 48 m2 hasta 97 m2. Todos los departamentos contarán con importante cocina con muebles completos, amplio living comedor, baños completos, balcón con piso de deck y parrilla exclusiva. Construidos con materiales premium.</p>\n\n<h3>Detalles Constructivos del Edificio</h3>\n<ul>\n<li>Mamposterías divisorias en ladrillo cerámico hueco y exteriores con doble muro de ladrillo hueco con estructura de hormigón armado</li>\n<li>Terminaciones exteriores con revoque pintado y/o pintura plástica tipo Tarquini</li>\n<li>Aberturas de aluminio DVH (Doble Vidrio Hermético)</li>\n<li>Pisos porcelanato de primera calidad</li>\n<li>Dormitorio con piso porcelanato símil madera y frente placard 2 puertas piso a techo</li>\n<li>Balcón interno con pisos cerámicos de primera calidad con zócalo perimetral</li>\n<li>Departamentos con parrilla exclusiva en balcón</li>\n<li>Cielorrasos en yeso armado o aplicado según corresponda</li>\n<li>Paredes interiores con terminación en yeso</li>\n<li>Puertas interiores placa</li>\n<li>Instalación de agua fría y caliente en termofusión</li>\n<li>Termo eléctrico para distribución de agua caliente, cocina eléctrica. En caso de que la empresa distribuidora de gas natural provea el suministro al edificio, estos mismos serán cambiados por cocina a gas y termo a gas</li>\n<li>En baño: mampara de vidrio, vanitory y accesorios, griferías primera marca, cerámica de piso a techo</li>\n<li>Equipamiento de cocina completo enchapados en melamina</li>\n<li>Mesada cocina en granito, pileta acero inoxidable y grifería monocomando FV</li>\n<li>Instalación para la colocación de Aire Acondicionado en estar y dormitorio</li>\n<li>Cañerías (vacías) para instalación cable y teléfono</li>\n<li>Portero eléctrico con cámara visor</li>\n</ul>"
     },
     {
