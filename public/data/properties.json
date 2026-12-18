@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastSync": "2026-12-17T12:09:50.777Z"
+    "lastSync": "2026-12-18T11:50:04.735Z"
   },
   "objects": [
     {
@@ -935,7 +935,7 @@
       "enhanced_description": "<h3>Edificio en Venta</h3>\n<p>Excelente edificio desarrollado en 5 plantas sobre lote en \"L\", ubicado sobre Rodríguez Peña, a tan solo 100 m de Av. 101 (Iturraspe) y con rápido acceso a Av. General Paz.</p>\n\n<h3>Superficies</h3>\n<ul>\n<li>Lote: 8,66 x 30 m + 8,66 x 9,15 m</li>\n<li>336 m² cubiertos por planta</li>\n<li>Superficie total cubierta: 1.680 m² aprox.</li>\n</ul>\n\n<h3>Características</h3>\n<ul>\n<li>Actualmente funcionando como depósito</li>\n<li>Entrada vehicular</li>\n<li>Ascensor de gran capacidad</li>\n<li>Baños en cada planta</li>\n<li>Terraza accesible</li>\n<li>Instalación de fuerza motriz</li>\n<li>Todos los servicios</li>\n</ul>\n\n<h3>Zonificación y Destinos</h3>\n<p>Zonificación: C.L. (Comercial Local)</p>\n<p>Ideal para logística, depósito, industria liviana o desarrollo comercial.</p>\n\n<h3>Ubicación</h3>\n<p>Ubicación estratégica, con excelente conectividad y cercanía a importantes arterias.</p>"
     },
     {
-      "address": "Corrientes 4400 3°",
+      "address": "APTO CREDITO - Corrientes 4483 3° H - Villa Ballester",
       "address_complement": "",
       "age": 6,
       "apartment_door": "",
@@ -976,7 +976,7 @@
       "credit_eligible": "No especificado",
       "custom1": "0.00",
       "custom_tags": [],
-      "deleted_at": "2026-12-03T20:51:48",
+      "deleted_at": "2026-12-17T14:26:47",
       "depth_measure": "0.00",
       "description": "                                                                        Hermoso Departamento de 3 ambientes  - Villa Ballester\n\nExcelente ubicación sobre Corrientes, entre Pueyrredón y Witcomb, a solo 7 cuadras de la Estación Villa Ballester (Línea Mitre), con cercanía a varias líneas de colectivo, plazas y colegios.\nCaracterísticas del departamento (contrafrente):\n\t•\tAmplio living comedor con salida a balcón con parrilla, deck y cielorraso de madera.\t•\tCocina completa con muebles altos y bajos, barra desayunadora y espacio para lavarropas o lavavajillas.\t•\tSegundo balcón con lavadero, orientación a pulmón de edificio.\t•\tDormitorio principal en suite con piso de madera y placard de piso a techo.\t•\tSegundo dormitorio con pisos de madera, placard y salida a balcón interno.\t•\tBaño completo.\t•\tPisos de porcelanato de primera calidad en los principales ambientes.\nAmenities en planta baja:\n\t•\tQuincho de uso común.\t•\tPiscina.\t•\tParrilla.\n* Propiedad Actualmente alquilada.-.\n        \n        \n            \n            \r\n            ",
       "development": null,
@@ -986,7 +986,7 @@
       "down_payment": "0.00",
       "expenses": 0,
       "extra_attributes": [],
-      "fake_address": "Corrientes 4400 3°",
+      "fake_address": "APTO CREDITO - Corrientes 4483 3° H - Villa Ballester",
       "files": [],
       "fire_insurance_cost": "0.00",
       "floor": "",
@@ -1301,7 +1301,7 @@
       "public_url": "https://ficha.info/p/efhneddvDcG5Xa",
       "publication_title": "3 ambientes en venta Villa Ballester",
       "quality_level": null,
-      "real_address": "Corrientes 4483 3° H - Villa Ballester",
+      "real_address": "APTO CREDITO - Corrientes 4483 3° H - Villa Ballester",
       "reference_code": "ZP-ZP-M-42726291",
       "rent_price_m2": null,
       "rich_description": "                                                                        <p>Hermoso Departamento de 3 ambientes&nbsp; - Villa Ballester</p><div><br></div><div>Excelente ubicación sobre Corrientes, entre Pueyrredón y Witcomb, a solo 7 cuadras de la Estación Villa Ballester (Línea Mitre), con cercanía a varias líneas de colectivo, plazas y colegios.</div><div><br></div><div><span style=\"text-decoration-line: underline;\">Características del departamento (contrafrente):</span></div><div><span style=\"text-decoration-line: underline;\"><br></span></div><div>\t•\tAmplio living comedor con salida a balcón con parrilla, deck y cielorraso de madera.</div><div>\t•\tCocina completa con muebles altos y bajos, barra desayunadora y espacio para lavarropas o lavavajillas.</div><div>\t•\tSegundo balcón con lavadero, orientación a pulmón de edificio.</div><div>\t•\tDormitorio principal en suite con piso de madera y placard de piso a techo.</div><div>\t•\tSegundo dormitorio con pisos de madera, placard y salida a balcón interno.</div><div>\t•\tBaño completo.</div><div>\t•\tPisos de porcelanato de primera calidad en los principales ambientes.</div><div><br></div><div><span style=\"text-decoration-line: underline;\">Amenities en planta baja:</span></div><div><span style=\"text-decoration-line: underline;\"><br></span></div><div>\t•\tQuincho de uso común.</div><div>\t•\tPiscina.</div><div>\t•\tParrilla.</div><div><span style=\"font-weight: bold;\"><br></span></div><div><span style=\"font-weight: bold;\">* Propiedad Actualmente alquilada.-.</span></div><div><br></div>        <br>        <br>            <br>            \r\n            ",
@@ -1427,23 +1427,11 @@
       },
       "uncovered_parking_lot": 0,
       "unroofed_surface": "12.63",
-      "videos": [
-        {
-          "description": "",
-          "id": 28115,
-          "order": 1,
-          "player_url": "https://www.youtube.com/embed/kiV_51zTr28",
-          "provider": "youtube",
-          "provider_id": 2,
-          "title": "Corrientes 4400",
-          "url": "https://www.youtube.com/watch?v=kiV_51zTr28",
-          "video_id": "kiV_51zTr28"
-        }
-      ],
+      "videos": [],
       "web_price": true,
       "zip_code": null,
       "zonification": "",
-      "_last_changed": "2026-12-04T06:39:06.862Z",
+      "_last_changed": "2026-12-18T11:50:04.735Z",
       "enhanced_description": "<h3>Hermoso Departamento de 3 ambientes - Villa Ballester</h3>\n\n<h3>Ubicación</h3>\n<p>Excelente ubicación sobre Corrientes, entre Pueyrredón y Witcomb, a solo 7 cuadras de la Estación Villa Ballester (Línea Mitre), con cercanía a varias líneas de colectivo, plazas y colegios.</p>\n\n<h3>Características del departamento</h3>\n<ul>\n<li>Amplio living comedor con salida a balcón con parrilla, deck y cielorraso de madera</li>\n<li>Cocina completa con muebles altos y bajos, barra desayunadora y espacio para lavarropas o lavavajillas</li>\n<li>Segundo balcón con lavadero, orientación a pulmón de edificio</li>\n<li>Dormitorio principal en suite con piso de madera y placard de piso a techo</li>\n<li>Segundo dormitorio con pisos de madera, placard y salida a balcón interno</li>\n<li>Baño completo</li>\n<li>Pisos de porcelanato de primera calidad en los principales ambientes</li>\n</ul>\n\n<h3>Amenities en planta baja</h3>\n<ul>\n\n<li>Piscina</li>\n<li>Parrilla</li>\n</ul>\n\n<p>Propiedad actualmente alquilada.</p>"
     },
     {
@@ -17138,7 +17126,7 @@
       "credit_eligible": "No especificado",
       "custom1": "0.00",
       "custom_tags": [],
-      "deleted_at": "2026-11-30T18:45:08",
+      "deleted_at": "2026-12-17T19:06:43",
       "depth_measure": "0.00",
       "description": "                                                ¡TU PRÓXIMO HOGAR TE ESPERA EN SAN MARTÍN!\n\n*- Tucumán 2366 – Proyecto en construcción.\n\n\nViví en una ubicación privilegiada, con comodidad, conectividad y todo lo que necesitás a pocos minutos.Una ubicación que lo tiene todo:\n* A solo 6 cuadras de Ayacucho.* A 4 cuadras del centro comercial.* A 4 cuadras de Av. Balbín (ex R8), con acceso directo a General Paz.* Cercano a la estación del Tren Mitre.* Rodeado de colegios, clínicas, hospitales, la UNSAM y los Tribunales de San Martín.\n\n\n CONOCÉ ESTA UNIDAD DE 3 AMBIENTES\nUn departamento pensado para disfrutar cada espacio, con ambientes cómodos y excelente luminosidad.\n*- 3 ambientes con balcón y parrilla individual.*- Hermosa cocina con muebles bajo mesada y alacena.*- Living-comedor integrado.*- Ambientes luminosos y funcionales.\n ¡El lugar ideal para dar el primer paso hacia tu hogar propio!\n Escribinos hoy y consultá precios, disponibilidad y formas de pago. ¡No dejes pasar esta oportunidad!\n            \r\n\r\n            ",
       "development": {
@@ -17825,7 +17813,7 @@
       },
       "property_condition": "---",
       "public_url": "https://ficha.info/p/epAhjddvThQxSa",
-      "publication_title": "Edificio a construirse en San Martín dptos de 1 y 3 ambientes",
+      "publication_title": "Edificio en Venta San Martin",
       "quality_level": null,
       "real_address": "Tucumán 2366 1°D  - San Martín",
       "reference_code": "DAP3675307",
@@ -17939,7 +17927,7 @@
       "web_price": true,
       "zip_code": null,
       "zonification": "",
-      "_last_changed": "2026-12-02T00:49:04.551Z",
+      "_last_changed": "2026-12-18T11:50:04.735Z",
       "enhanced_description": "<h3>Tu próximo hogar te espera en San Martín</h3>\n\n<p>Tucumán 2366 – Proyecto en construcción.</p>\n\n<p>Viví en una ubicación privilegiada, con comodidad, conectividad y todo lo que necesitás a pocos minutos.</p>\n\n<h3>Una ubicación que lo tiene todo</h3>\n\n<ul>\n<li>A solo 6 cuadras de Ayacucho</li>\n<li>A 4 cuadras del centro comercial</li>\n<li>A 4 cuadras de Av. Balbín (ex R8), con acceso directo a General Paz</li>\n<li>Cercano a la estación del Tren Mitre</li>\n<li>Rodeado de colegios, clínicas, hospitales, la UNSAM y los Tribunales de San Martín</li>\n</ul>\n\n<h3>Unidad de 3 ambientes</h3>\n\n<p>Un departamento pensado para disfrutar cada espacio, con ambientes cómodos y excelente luminosidad.</p>\n\n<ul>\n<li>3 ambientes con balcón y parrilla individual</li>\n<li>Hermosa cocina con muebles bajo mesada y alacena</li>\n<li>Living-comedor integrado</li>\n<li>Ambientes luminosos y funcionales</li>\n</ul>\n\n<p>El lugar ideal para dar el primer paso hacia tu hogar propio.</p>\n\n<p>Escribinos hoy y consultá precios, disponibilidad y formas de pago. No dejes pasar esta oportunidad.</p>"
     },
     {
@@ -26560,9 +26548,9 @@
       "credit_eligible": "No especificado",
       "custom1": "0.00",
       "custom_tags": [],
-      "deleted_at": "2026-11-12T15:09:00",
+      "deleted_at": "2026-12-17T15:31:40",
       "depth_measure": "50.00",
-      "description": "                                                                                                Chalet 4 Ambientes – Villa Ballester\n\n Ubicado sobre calle Junín entre Aristóbulo del Valle y Belgrano, a 7 cuadras de la Estación Chilavert (Línea Mitre). Cercanía con el centro comercial de Villa Ballester. Varias líneas de colectivo en la zona.\n Características de la Propiedad:\t•\tJardín al frente con entrada para 2 autos.\t•\tAmplio living comedor con cocina integrada.\t•\tCocina con muebles altos y bajos, gran isla y horno empotrado, con vista al parque.\t•\t3 dormitorios de gran dimensión.\t•\t2 baños completos con antebaño.\t•\tPlayroom en planta alta, muy amplio, con división, vista al parque y salida a terraza.\n \n\nDestacados:\n\n•\tACEPTA PERMUTA por propiedad de menor valor• SE ESCUCHAN OFERTAS RAZONABLES \n\n        \n        \n        \n        \n            \n            \r\n\r\n            ",
+      "description": "                                                                                                                Chalet de 4 Ambientes – Villa Ballester\n\n Ubicado sobre calle Junín entre Aristóbulo del Valle y Belgrano, a 7 cuadras de la Estación Chilavert (Línea Mitre). Cercanía con el centro comercial de Villa Ballester. Varias líneas de colectivo en la zona.\n \nCaracterísticas de la Propiedad:\t•\tJardín al frente con entrada para 2 autos.\t•\tAmplio living comedor con cocina integrada.\t•\tCocina con muebles altos y bajos, gran isla y horno empotrado, con vista al parque.\t•\t3 dormitorios de gran dimensión.\t•\t2 baños completos con antebaño.\t•\tPlayroom en planta alta, muy amplio, con división, vista al parque y salida a terraza.\n\n\nDestacados:\n\n•\tACEPTA PERMUTA por propiedad de menor valor• SE ESCUCHAN OFERTAS RAZONABLES \n\n        \n        \n        \n        \n            \n            \n\n            \r\n\r\n            ",
       "development": null,
       "development_excel_extra_data": "[]",
       "dining_room": 0,
@@ -26595,7 +26583,7 @@
             "position": ""
           }
         ],
-        "internal_comments": "12/11/2026 Es compartida con Mancinni 70/30 . \n02/11/2026 - Bajo el precio a USD 190.000 hasta 180/175 vende. \n26/06/26-  HABLE CON  EL PROPIETARIO POR LA POSIBILIDA DE ACEPTAR  EL DEPTO EN PARTE DE PAGO 6/1/26 DE BALCARCE 2900 DE dIEGO.-\n   el propietario vino a la ofi de Ballester para hablar del valor.- lo bajo a 215.000  es un divorcio, el valor resultante se divide en dos partes, ella se lleva la plata y el tiene que comprar para el y para una hija, Rocío un 2 amb. en caba (Ortuza/Urquiza) lo de el compra sin apuro, tiene donde ir a vivir PARA NO COMPRAR APURADO.-( no habla de emprendimiento.-) \nla otra hija, Carolina ya vino a hablar  conmigo hace un tiempo y quiere un 3 amb- pero no depende de la venta de la casa.- esta juntando .-\n3/12/25  para comprar independientemente de la venta de la casa, le propuse  volver a tocar el valor, me dijo que me avisa y viene a conversar personalmente.-",
+        "internal_comments": "17/12/2026 - Hasta 160.000 baja \n12/11/2026 Es compartida con Mancinni 70/30 . \n02/11/2026 - Bajo el precio a USD 190.000 hasta 180/175 vende. \n26/06/26-  HABLE CON  EL PROPIETARIO POR LA POSIBILIDA DE ACEPTAR  EL DEPTO EN PARTE DE PAGO 6/1/26 DE BALCARCE 2900 DE dIEGO.-\n   el propietario vino a la ofi de Ballester para hablar del valor.- lo bajo a 215.000  es un divorcio, el valor resultante se divide en dos partes, ella se lleva la plata y el tiene que comprar para el y para una hija, Rocío un 2 amb. en caba (Ortuza/Urquiza) lo de el compra sin apuro, tiene donde ir a vivir PARA NO COMPRAR APURADO.-( no habla de emprendimiento.-) \nla otra hija, Carolina ya vino a hablar  conmigo hace un tiempo y quiere un 3 amb- pero no depende de la venta de la casa.- esta juntando .-\n3/12/25  para comprar independientemente de la venta de la casa, le propuse  volver a tocar el valor, me dijo que me avisa y viene a conversar personalmente.-",
         "key_location": "Unknown",
         "legally_checked": 3,
         "legally_checked_text": "",
@@ -27057,7 +27045,7 @@
       "real_address": "Junín 3278 - Villa Ballester ",
       "reference_code": "DHO4959002",
       "rent_price_m2": null,
-      "rich_description": "                                                                                                <p>Chalet 4 Ambientes –&nbsp;<span style=\"font-size: 14px;\">Villa Ballester</span></p><div><br></div><div>&nbsp;Ubicado sobre calle Junín entre Aristóbulo del Valle y Belgrano, a 7 cuadras de la Estación Chilavert (Línea Mitre). Cercanía con el centro comercial de Villa Ballester. Varias líneas de colectivo en la zona.</div><div><br></div><div>&nbsp;<span style=\"font-weight: bold;\">Características de la Propiedad:</span></div><div>\t•\tJardín al frente con entrada para 2 autos.</div><div>\t•\tAmplio living comedor con cocina integrada.</div><div>\t•\tCocina con muebles altos y bajos, gran isla y horno empotrado, con vista al parque.</div><div>\t•\t3 dormitorios de gran dimensión.</div><div>\t•\t2 baños completos con antebaño.</div><div>\t•\tPlayroom en planta alta, muy amplio, con división, vista al parque y salida a terraza.</div><div><br></div><div>&nbsp;</div><div><br></div><div><br></div><div>Destacados:</div><div><br></div><div><br></div><div><span style=\"font-size: 14px;\">•\tACEPTA PERMUTA por propiedad de menor valor</span></div><div>•<span style=\"font-weight: bold;\"> SE ESCUCHAN OFERTAS RAZONABLES&nbsp;</span></div><p></p><br>        <br>        <br>        <br>        <br>            <br>            \r\n\r\n            ",
+      "rich_description": "                                                                                                                <p>Chalet de 4 Ambientes –&nbsp;<span style=\"font-size: 14px;\">Villa Ballester</span></p><div><br></div><div>&nbsp;Ubicado sobre calle Junín entre Aristóbulo del Valle y Belgrano, a 7 cuadras de la Estación Chilavert (Línea Mitre). Cercanía con el centro comercial de Villa Ballester. Varias líneas de colectivo en la zona.</div><div><br></div><div>&nbsp;</div><div><span style=\"font-weight: bold;\"><br></span></div><div><span style=\"font-weight: bold;\">Características de la Propiedad:</span></div><div>\t•\tJardín al frente con entrada para 2 autos.</div><div>\t•\tAmplio living comedor con cocina integrada.</div><div>\t•\tCocina con muebles altos y bajos, gran isla y horno empotrado, con vista al parque.</div><div>\t•\t3 dormitorios de gran dimensión.</div><div>\t•\t2 baños completos con antebaño.</div><div>\t•\tPlayroom en planta alta, muy amplio, con división, vista al parque y salida a terraza.</div><div><br></div><div><br></div><div><br></div><div>Destacados:</div><div><br></div><div><br></div><div><span style=\"font-size: 14px;\">•\tACEPTA PERMUTA por propiedad de menor valor</span></div><div>•<span style=\"font-weight: bold;\"> SE ESCUCHAN OFERTAS RAZONABLES&nbsp;</span></div><p></p><br>        <br>        <br>        <br>        <br>            <br>            <br><br>            \r\n\r\n            ",
       "roofed_surface": "0.00",
       "room_amount": 5,
       "sale_price_m2": null,
@@ -27159,8 +27147,8 @@
       "web_price": true,
       "zip_code": null,
       "zonification": "",
-      "_last_changed": "2026-11-30T17:56:27.000Z",
-      "enhanced_description": "<h3>Ubicación</h3>\n<p>Ubicado sobre calle Junín entre Aristóbulo del Valle y Belgrano, a 7 cuadras de la Estación Chilavert (Línea Mitre). Cercanía con el centro comercial de Villa Ballester. Varias líneas de colectivo en la zona.</p>\n\n<h3>Características de la Propiedad</h3>\n<ul>\n<li>Jardín al frente con entrada para 2 autos</li>\n<li>Amplio living comedor con cocina integrada</li>\n<li>Cocina con muebles altos y bajos, gran isla y horno empotrado, con vista al parque</li>\n<li>3 dormitorios de gran dimensión</li>\n<li>2 baños completos con antebaño</li>\n<li>Playroom en planta alta, muy amplio, con división, vista al parque y salida a terraza</li>\n</ul>\n\n<h3>Destacados</h3>\n<ul>\n<li>Acepta permuta por propiedad de menor valor</li>\n<li>Se escuchan ofertas razonables</li>\n</ul>"
+      "_last_changed": "2026-12-18T11:50:04.735Z",
+      "enhanced_description": "<h3>Chalet de 4 Ambientes – Villa Ballester</h3>\n\n<h3>Ubicación</h3>\n<p>Ubicado sobre calle Junín entre Aristóbulo del Valle y Belgrano, a 7 cuadras de la Estación Chilavert (Línea Mitre). Cercanía con el centro comercial de Villa Ballester. Varias líneas de colectivo en la zona.</p>\n\n<h3>Características de la Propiedad</h3>\n<ul>\n<li>Jardín al frente con entrada para 2 autos</li>\n<li>Amplio living comedor con cocina integrada</li>\n<li>Cocina con muebles altos y bajos, gran isla y horno empotrado, con vista al parque</li>\n<li>3 dormitorios de gran dimensión</li>\n<li>2 baños completos con antebaño</li>\n<li>Playroom en planta alta, muy amplio, con división, vista al parque y salida a terraza</li>\n</ul>\n\n<h3>Destacados</h3>\n<ul>\n<li>Acepta permuta por propiedad de menor valor</li>\n<li>Se escuchan ofertas razonables</li>\n</ul>"
     },
     {
       "address": "Almirante Brown al 3600 2°",
@@ -51133,7 +51121,7 @@
       "credit_eligible": "No especificado",
       "custom1": "0.00",
       "custom_tags": [],
-      "deleted_at": "2026-12-16T19:24:01",
+      "deleted_at": "2026-12-17T19:51:54",
       "depth_measure": "0.00",
       "description": " Yapeyú 1972, Ubicado en el corazón de San Martín. Zona de fácil acceso, a 6 cuadras de Av. Perón, a 8 cuadras de Av. Balbín y Metrobus, 2 cuadras de Av. 25 de Mayo (salida directa a General Paz y 25 de Mayo). A 4 cuadras de Est. De Tren Mitre. Muy cerca de Centro Comercial, Colegios, Clínicas y Hospitales, UNSAM y Tribunales de San Martín.\n\n\n\n*- Moderno Departamento de 2 Ambientes con Balcón y Parrilla\n\n\n\nCaracterísticas Principales:\n\n* Dormitorios: 1 dormitorio con placard.\n* Cocina: Completamente equipada, ideal para preparar deliciosas comidas.\n* Living Comedor: Integrado, amplio y luminoso, perfecto para disfrutar en familia o con amigos.\n* Balcón Propio: Con parrilla, ideal para asados y momentos al aire libre.* Baño:  moderno y funcional.\n\n\n¡No dejes pasar esta oportunidad! Contáctanos para más información y coordinar una visita.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n        \n        \n            \r\n\r\n            ",
       "development": {
@@ -52067,34 +52055,11 @@
       },
       "uncovered_parking_lot": 0,
       "unroofed_surface": "0.00",
-      "videos": [
-        {
-          "description": "",
-          "id": 1266639,
-          "order": 5,
-          "player_url": "https://kuula.co/share/collection/7PXgS",
-          "provider": "kuula Share Collection",
-          "provider_id": 22,
-          "title": "video",
-          "url": "https://kuula.co/share/collection/7PXgS",
-          "video_id": "7PXgS"
-        },
-        {
-          "description": "",
-          "id": 1266640,
-          "order": 5,
-          "player_url": "https://www.youtube.com/embed/w_EXclP3oH8",
-          "provider": "youtube",
-          "provider_id": 2,
-          "title": "Nuestros avances de obra 2024",
-          "url": "https://www.youtube.com/watch?v=w_EXclP3oH8",
-          "video_id": "w_EXclP3oH8"
-        }
-      ],
+      "videos": [],
       "web_price": true,
       "zip_code": null,
       "zonification": "",
-      "_last_changed": "2026-12-17T12:09:50.777Z",
+      "_last_changed": "2026-12-18T11:50:04.735Z",
       "enhanced_description": "<h3>Ubicación</h3>\n<p>Ubicado en el corazón de San Martín. Zona de fácil acceso, a 6 cuadras de Av. Perón, a 8 cuadras de Av. Balbín y Metrobus, 2 cuadras de Av. 25 de Mayo (salida directa a General Paz y 25 de Mayo). A 4 cuadras de Est. De Tren Mitre. Muy cerca de Centro Comercial, Colegios, Clínicas y Hospitales, UNSAM y Tribunales de San Martín.</p>\n\n<h3>Descripción</h3>\n<p>Moderno Departamento de 2 Ambientes con Balcón y Parrilla</p>\n\n<h3>Características Principales</h3>\n<ul>\n<li>1 dormitorio con placard</li>\n<li>Cocina completamente equipada, ideal para preparar deliciosas comidas</li>\n<li>Living Comedor integrado, amplio y luminoso, perfecto para disfrutar en familia o con amigos</li>\n<li>Balcón propio con parrilla, ideal para asados y momentos al aire libre</li>\n<li>Baño moderno y funcional</li>\n</ul>"
     },
     {
@@ -52139,7 +52104,7 @@
       "credit_eligible": "No especificado",
       "custom1": "0.00",
       "custom_tags": [],
-      "deleted_at": "2026-11-17T15:23:11",
+      "deleted_at": "2026-12-17T19:53:05",
       "depth_measure": "0.00",
       "description": "Yapeyú 1972, Ubicado en el corazón de San Martín. Zona de fácil acceso, a 2 cuadras de Av. 25 de Mayo (salida directa a General Paz y 25 de Mayo). A 4 cuadras de estación del tren linea Mitre. Muy cerca de Centro Comercial, Colegios, Clínicas y Hospitales, UNSAM y Tribunales de San Martín.\n\n\n¡Descubre tu nuevo hogar!\n\nEste departamento de 2 ambientes ofrece una combinación perfecta de confort, estilo y funcionalidad en una ubicación inmejorable.\n\n\n\n\n\nCaracterísticas Principales:\n\n* Dormitorios: 1 dormitorio con placard.\n* Cocina: Completamente equipada, ideal para preparar deliciosas comidas.\n* Living Comedor: Integrado, amplio y luminoso, perfecto para disfrutar en familia o con amigos.\n* Terraza Propio.* Baño:  moderno y funcional.\n\nVentajas Adicionales:\n* Espacios Modernos y Funcionales: Diseñados para maximizar el confort y la practicidad.\n* Excelente Ubicación: Cercano a transporte público, centros comerciales, colegios y otros puntos de interés.* Este departamento es ideal para familias que buscan un hogar cómodo y bien ubicado.\n\n\n¡No dejes pasar esta oportunidad! Contáctanos para más información y coordinar una visita.\n\n        \n        \n        \r\n\r\n            ",
       "development": {
@@ -52991,34 +52956,11 @@
       },
       "uncovered_parking_lot": 0,
       "unroofed_surface": "0.00",
-      "videos": [
-        {
-          "description": "",
-          "id": 1266649,
-          "order": 6,
-          "player_url": "https://kuula.co/share/collection/7PXgS",
-          "provider": "kuula Share Collection",
-          "provider_id": 22,
-          "title": "video",
-          "url": "https://kuula.co/share/collection/7PXgS",
-          "video_id": "7PXgS"
-        },
-        {
-          "description": "",
-          "id": 1266650,
-          "order": 6,
-          "player_url": "https://www.youtube.com/embed/w_EXclP3oH8",
-          "provider": "youtube",
-          "provider_id": 2,
-          "title": "Nuestros avances de obra 2024",
-          "url": "https://www.youtube.com/watch?v=w_EXclP3oH8",
-          "video_id": "w_EXclP3oH8"
-        }
-      ],
+      "videos": [],
       "web_price": true,
       "zip_code": null,
       "zonification": "",
-      "_last_changed": "2026-11-30T17:56:27.000Z",
+      "_last_changed": "2026-12-18T11:50:04.735Z",
       "enhanced_description": "<h3>Ubicación</h3>\n<p>Yapeyú 1972, ubicado en el corazón de San Martín. Zona de fácil acceso, a 2 cuadras de Av. 25 de Mayo (salida directa a General Paz y 25 de Mayo). A 4 cuadras de estación del tren línea Mitre. Muy cerca de Centro Comercial, Colegios, Clínicas y Hospitales, UNSAM y Tribunales de San Martín.</p>\n\n<h3>Características Principales</h3>\n<ul>\n<li>Dormitorios: 1 dormitorio con placard</li>\n<li>Cocina: Completamente equipada, ideal para preparar deliciosas comidas</li>\n<li>Living Comedor: Integrado, amplio y luminoso, perfecto para disfrutar en familia o con amigos</li>\n<li>Terraza propia</li>\n<li>Baño: moderno y funcional</li>\n</ul>\n\n<h3>Ventajas Adicionales</h3>\n<ul>\n<li>Espacios Modernos y Funcionales: Diseñados para maximizar el confort y la practicidad</li>\n<li>Excelente Ubicación: Cercano a transporte público, centros comerciales, colegios y otros puntos de interés</li>\n<li>Este departamento es ideal para familias que buscan un hogar cómodo y bien ubicado</li>\n</ul>\n\n<p>No dejes pasar esta oportunidad. Contáctanos para más información y coordinar una visita.</p>"
     },
     {
@@ -55897,7 +55839,7 @@
       "credit_eligible": "No especificado",
       "custom1": "0.00",
       "custom_tags": [],
-      "deleted_at": "2026-12-16T19:26:01",
+      "deleted_at": "2026-12-17T19:52:40",
       "depth_measure": "0.00",
       "description": " Yapeyú 1972, Ubicado en el corazón de San Martín. Zona de fácil acceso. A 4 cuadras de Est. De Tren Mitre. Muy cerca de Centro Comercial, Colegios, Clínicas y Hospitales, UNSAM y Tribunales de San Martín.\n\n\nEste departamento de 2 ambientes ofrece una combinación perfecta de confort, estilo y funcionalidad en una ubicación inmejorable.\n\n\n\n\nCaracterísticas Principales:\n\n* Dormitorios: 1 dormitorio con placard.\n* Cocina: Completamente equipada, ideal para preparar deliciosas comidas.\n* Living Comedor: Integrado, amplio y luminoso, perfecto para disfrutar en familia o con amigos.\n* Balcón Propio: Con parrilla, ideal para asados y momentos al aire libre.* Baño:  moderno y funcional.\n\nVentajas Adicionales:\n\n* Espacios Modernos y Funcionales: Diseñados para maximizar el confort y la practicidad.\n* Excelente Ubicación: Cercano a transporte público, centros comerciales, colegios y otros puntos de interés.\n* Disfruta de las comodidades de la terraza verde sin salir de casa.\n* Este departamento es ideal para familias que buscan un hogar cómodo.-\n\n\n¡Descubrí tu nuevo hogar!\n¡No dejes pasar esta oportunidad! Contáctanos para más información y coordinar una visita..\n\n        \n        \n        \n        \n        \n            \r\n\r\n            ",
       "development": {
@@ -56664,34 +56606,11 @@
       },
       "uncovered_parking_lot": 0,
       "unroofed_surface": "0.00",
-      "videos": [
-        {
-          "description": "",
-          "id": 1507473,
-          "order": 6,
-          "player_url": "https://kuula.co/share/collection/7PXgS",
-          "provider": "kuula Share Collection",
-          "provider_id": 22,
-          "title": "video",
-          "url": "https://kuula.co/share/collection/7PXgS",
-          "video_id": "7PXgS"
-        },
-        {
-          "description": "",
-          "id": 1507474,
-          "order": 6,
-          "player_url": "https://www.youtube.com/embed/w_EXclP3oH8",
-          "provider": "youtube",
-          "provider_id": 2,
-          "title": "Nuestros avances de obra 2024",
-          "url": "https://www.youtube.com/watch?v=w_EXclP3oH8",
-          "video_id": "w_EXclP3oH8"
-        }
-      ],
+      "videos": [],
       "web_price": true,
       "zip_code": null,
       "zonification": "",
-      "_last_changed": "2026-12-17T12:09:50.777Z",
+      "_last_changed": "2026-12-18T11:50:04.735Z",
       "enhanced_description": "<h3>Ubicación</h3>\n<p>Yapeyú 1972, ubicado en el corazón de San Martín. Zona de fácil acceso. A 4 cuadras de Estación de Tren Mitre. Muy cerca de Centro Comercial, Colegios, Clínicas y Hospitales, UNSAM y Tribunales de San Martín.</p>\n\n<h3>Descripción General</h3>\n<p>Este departamento de 2 ambientes ofrece una combinación perfecta de confort, estilo y funcionalidad en una ubicación inmejorable.</p>\n\n<h3>Características Principales</h3>\n<ul>\n<li>1 dormitorio con placard</li>\n<li>Cocina completamente equipada, ideal para preparar deliciosas comidas</li>\n<li>Living Comedor integrado, amplio y luminoso, perfecto para disfrutar en familia o con amigos</li>\n<li>Balcón propio con parrilla, ideal para asados y momentos al aire libre</li>\n<li>Baño moderno y funcional</li>\n</ul>\n\n<h3>Ventajas Adicionales</h3>\n<ul>\n<li>Espacios modernos y funcionales diseñados para maximizar el confort y la practicidad</li>\n<li>Excelente ubicación cercana a transporte público, centros comerciales, colegios y otros puntos de interés</li>\n<li>Disfruta de las comodidades de la terraza verde sin salir de casa</li>\n<li>Ideal para familias que buscan un hogar cómodo</li>\n</ul>\n\n<p>No dejes pasar esta oportunidad. Contáctanos para más información y coordinar una visita.</p>"
     },
     {
@@ -59223,7 +59142,7 @@
       "credit_eligible": "No especificado",
       "custom1": "0.00",
       "custom_tags": [],
-      "deleted_at": "2026-09-01T18:30:12",
+      "deleted_at": "2026-12-17T19:07:37",
       "depth_measure": "0.00",
       "description": "                            Amplio Departamento de 2 Ambientes con Balcón.-\n            \n        \n¡Disfrutá de la comodidad y el diseño que merecés!\nEste departamento de 2 ambientes es la opción ideal para quienes buscan un espacio moderno, funcional y acogedor.\n\n* Características destacadas:\nDormitorio luminoso con placard de piso a techo.\nLiving-comedor amplio, perfecto para relajarte o recibir visitas.\nCocina equipada con muebles modernos y funcionales.\n\n\n* Además:\nPisos de porcelanato de primera calidad.\nBaño completo con cerámicos de piso a techo.\nPreparación para aire acondicionado.\nVentanas de aluminio que garantizan luz natural todo el día.\nUbicado en San Martín, con acceso rápido a la Capital Federal y rodeado de servicios, plazas y una oferta educativa de calidad.\n\n* Contáctanos hoy mismo y vení a conocerlo. ¡Tu futuro hogar te está esperando!\n\n\n\n        \n        \r\n            ",
       "development": {
@@ -59937,7 +59856,7 @@
       },
       "property_condition": "---",
       "public_url": "https://ficha.info/p/eCzifdDQsn7S3a",
-      "publication_title": "Departamento en  ventas en San Martín",
+      "publication_title": "Departamento en  venta en San Martín",
       "quality_level": null,
       "real_address": "Moreno 4062 6°B - San Martin",
       "reference_code": "DBU61862 AP6769785",
@@ -60066,7 +59985,7 @@
       "web_price": true,
       "zip_code": null,
       "zonification": "",
-      "_last_changed": "2026-11-30T17:56:27.000Z",
+      "_last_changed": "2026-12-18T11:50:04.735Z",
       "enhanced_description": "<h3>Amplio Departamento de 2 Ambientes con Balcón</h3>\n\n<p>Disfrutá de la comodidad y el diseño que merecés. Este departamento de 2 ambientes es la opción ideal para quienes buscan un espacio moderno, funcional y acogedor.</p>\n\n<h3>Características destacadas</h3>\n\n<ul>\n<li>Dormitorio luminoso con placard de piso a techo</li>\n<li>Living-comedor amplio, perfecto para relajarte o recibir visitas</li>\n<li>Cocina equipada con muebles modernos y funcionales</li>\n</ul>\n\n<h3>Amenidades</h3>\n\n<ul>\n<li>Pisos de porcelanato de primera calidad</li>\n<li>Baño completo con cerámicos de piso a techo</li>\n<li>Preparación para aire acondicionado</li>\n<li>Ventanas de aluminio que garantizan luz natural todo el día</li>\n</ul>\n\n<h3>Ubicación</h3>\n\n<p>Ubicado en San Martín, con acceso rápido a la Capital Federal y rodeado de servicios, plazas y una oferta educativa de calidad.</p>\n\n<p>Contáctanos hoy mismo y vení a conocerlo. Tu futuro hogar te está esperando.</p>"
     },
     {
@@ -85090,7 +85009,7 @@
       "credit_eligible": "No especificado",
       "custom1": "0.00",
       "custom_tags": [],
-      "deleted_at": "2026-12-14T20:48:36",
+      "deleted_at": "2026-12-17T19:53:45",
       "depth_measure": "0.00",
       "description": "                                MODERNO DEPARTAMENTO DE 3 AMBIENTES CON BALCÓN Y PARRILLA\n¡Tu próximo hogar te espera!\nExcelente departamento de 3 ambientes, que combina comodidad, diseño y funcionalidad, ideal para quienes buscan espacios modernos y confortables.\n\nCaracterísticas principales:\n* Living-comedor: amplio, integrado y muy luminoso.* Cocina independiente: totalmente equipada, con muebles de guardado.* Dos dormitorios: uno con placard empotrado y el segundo en suite.* Dos baños: modernos y funcionales.* Balcón privado: con parrilla, ideal para disfrutar y compartir momentos al aire libre.\nUna excelente propuesta que reúne comodidad, distribución y espacios pensados para disfrutar.\n¡No dejes pasar esta oportunidad!Contactanos para recibir más información y coordinar una visita\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n        \n        \n\n            \n\n            \r\n\r\n            ",
       "development": {
@@ -85748,34 +85667,11 @@
       },
       "uncovered_parking_lot": 0,
       "unroofed_surface": "0.00",
-      "videos": [
-        {
-          "description": "",
-          "id": 2796457,
-          "order": 6,
-          "player_url": "https://kuula.co/share/collection/7PXgS",
-          "provider": "kuula Share Collection",
-          "provider_id": 22,
-          "title": "video",
-          "url": "https://kuula.co/share/collection/7PXgS",
-          "video_id": "7PXgS"
-        },
-        {
-          "description": "",
-          "id": 2796458,
-          "order": 6,
-          "player_url": "https://www.youtube.com/embed/w_EXclP3oH8",
-          "provider": "youtube",
-          "provider_id": 2,
-          "title": "Nuestros avances de obra 2024",
-          "url": "https://www.youtube.com/watch?v=w_EXclP3oH8",
-          "video_id": "w_EXclP3oH8"
-        }
-      ],
+      "videos": [],
       "web_price": true,
       "zip_code": null,
       "zonification": "",
-      "_last_changed": "2026-12-15T00:02:18.316Z",
+      "_last_changed": "2026-12-18T11:50:04.735Z",
       "enhanced_description": "<h3>Moderno Departamento de 3 Ambientes con Balcón y Parrilla</h3>\n\n<p>Excelente departamento de 3 ambientes, que combina comodidad, diseño y funcionalidad, ideal para quienes buscan espacios modernos y confortables.</p>\n\n<h3>Características principales</h3>\n\n<ul>\n<li>Living-comedor: amplio, integrado y muy luminoso.</li>\n<li>Cocina independiente: totalmente equipada, con muebles de guardado.</li>\n<li>Dos dormitorios: uno con placard empotrado y el segundo en suite.</li>\n<li>Dos baños: modernos y funcionales.</li>\n<li>Balcón privado: con parrilla, ideal para disfrutar y compartir momentos al aire libre.</li>\n</ul>\n\n<p>Una excelente propuesta que reúne comodidad, distribución y espacios pensados para disfrutar.</p>\n\n<p>Contactanos para recibir más información y coordinar una visita.</p>"
     },
     {
@@ -114821,7 +114717,7 @@
       "enhanced_description": "<h3>Departamento de 3 ambientes – Cochabamba 2156, 1° A</h3>\n\n<p>Excelente departamento de 3 ambientes ubicado en Cochabamba 2156, 1° A.</p>\n\n<h3>Características</h3>\n\n<ul>\n<li>Amplio living comedor con cocina integrada</li>\n<li>Dos dormitorios con placard</li>\n<li>Dos baños completos con ducha</li>\n<li>Un baño en suite</li>\n<li>Balcón al frente</li>\n<li>Acceso a salón de usos múltiples</li>\n</ul>\n\n<h3>Ubicación</h3>\n\n<p>Cochabamba 2156, 1° A</p>\n\n<h3>Espacios Compartidos</h3>\n\n<p>La propiedad ofrece acceso a un salón de usos múltiples, lo que permite disfrutar de espacios compartidos para reuniones o actividades recreativas.</p>\n\n<h3>Condiciones de Alquiler</h3>\n\n<ul>\n<li>Contrato por 24 meses</li>\n<li>Incremento trimestral por IPC</li>\n<li>Garantía: Fianza</li>\n<li>Mascotas: Sí</li>\n</ul>\n\n<h3>Cochera</h3>\n\n<p>Posibilidad de alquilar cochera: $100.000</p>"
     },
     {
-      "address": "Pueyrredon 4824 - San Martin",
+      "address": "APTO CREDITO - Pueyrredon 4824 - San Martin",
       "address_complement": "",
       "age": 40,
       "apartment_door": "",
@@ -114862,9 +114758,9 @@
       "credit_eligible": "Apto crédito",
       "custom1": "0.00",
       "custom_tags": [],
-      "deleted_at": "2026-12-14T21:01:26",
+      "deleted_at": "2026-12-17T19:17:30",
       "depth_measure": "34.64",
-      "description": "",
+      "description": "NUEVO INGRESO – CASA EN VENTA | SAN MARTÍN\nPueyrredón 4824 – General San Martín\n¡Una excelente oportunidad!\nCasa de 3 ambientes desarrollada sobre un lote de 8,66 x 34,64 metros, con aproximadamente 70 m² cubiertos.\nLa propiedad cuenta con:\n* Living comedor.* Cocina semi integrada.* 2 dormitorios.* Baño completo.* Jardín al frente.* Entrada para 1 o 2 vehículos.* Pasillo lateral.* Fondo libre de aproximadamente 9 metros.\n*- Una propiedad con espacios exteriores, buena distribución y gran potencial para disfrutar en familia.\n APTO CRÉDITO\n\n\n                \r\n\r\n            ",
       "development": null,
       "development_excel_extra_data": "[]",
       "dining_room": 0,
@@ -114872,7 +114768,7 @@
       "down_payment": "0.00",
       "expenses": 0,
       "extra_attributes": [],
-      "fake_address": "Pueyrredon 4824 - San Martin",
+      "fake_address": "APTO CREDITO - Pueyrredon 4824 - San Martin",
       "files": [],
       "fire_insurance_cost": "0.00",
       "floor": "",
@@ -115146,10 +115042,10 @@
       "public_url": "https://ficha.info/p/e0lECdDQsz04fa",
       "publication_title": "Casa en venta San Martin ",
       "quality_level": null,
-      "real_address": "Pueyrredon 4824 - San Martin",
+      "real_address": "APTO CREDITO - Pueyrredon 4824 - San Martin",
       "reference_code": "DHO12437228",
       "rent_price_m2": null,
-      "rich_description": "",
+      "rich_description": "NUEVO INGRESO – CASA EN VENTA | SAN MARTÍN<div><br></div><div><span style=\"font-weight: bold;\">Pueyrredón 4824 – General San Martín</span></div><div><br></div><div>¡Una excelente oportunidad!</div><div><br></div><div>Casa de 3 ambientes desarrollada sobre un lote de 8,66 x 34,64 metros, con aproximadamente 70 m² cubiertos.</div><div><br></div><div>La propiedad cuenta con:</div><div><br></div><div>* Living comedor.</div><div>* Cocina semi integrada.</div><div>* 2 dormitorios.</div><div>* Baño completo.</div><div>* Jardín al frente.</div><div>* Entrada para 1 o 2 vehículos.</div><div>* Pasillo lateral.</div><div>* Fondo libre de aproximadamente 9 metros.</div><div><br></div><div>*- Una propiedad con espacios exteriores, buena distribución y gran potencial para disfrutar en familia.</div><div><br></div><div><span style=\"font-weight: bold;\">&nbsp;APTO CRÉDITO</span></div><div><br></div><div><br></div><div><br></div>                \r\n\r\n            ",
       "roofed_surface": "0.00",
       "room_amount": 3,
       "sale_price_m2": null,
@@ -115206,8 +115102,8 @@
       "web_price": true,
       "zip_code": null,
       "zonification": "",
-      "_last_changed": "2026-12-15T00:02:18.316Z",
-      "enhanced_description": ""
+      "_last_changed": "2026-12-18T11:50:04.735Z",
+      "enhanced_description": "<h3>Descripción General</h3>\n<p>Casa de 3 ambientes desarrollada sobre un lote de 8,66 x 34,64 metros, con aproximadamente 70 m² cubiertos. Una propiedad con espacios exteriores, buena distribución y gran potencial para disfrutar en familia.</p>\n\n<h3>Ambientes</h3>\n<ul>\n<li>Living comedor</li>\n<li>Cocina semi integrada</li>\n<li>2 dormitorios</li>\n<li>Baño completo</li>\n</ul>\n\n<h3>Características</h3>\n<ul>\n<li>Jardín al frente</li>\n<li>Entrada para 1 o 2 vehículos</li>\n<li>Pasillo lateral</li>\n<li>Fondo libre de aproximadamente 9 metros</li>\n</ul>\n\n<h3>Financiación</h3>\n<p>Apto crédito</p>\n\n<h3>Ubicación</h3>\n<p>Pueyrredón 4824 – General San Martín</p>"
     },
     {
       "address": "ALQUILER LOCAL - Av. Ricardo Balbin 1600 - San Martin",

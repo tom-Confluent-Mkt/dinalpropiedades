@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastSync": "2026-12-17T12:09:55.252Z"
+    "lastSync": "2026-12-18T11:50:13.556Z"
   },
   "objects": [
     {
@@ -2275,7 +2275,7 @@
             "other_email": "",
             "other_phone": "",
             "phone": "+54 9 2233 42-4988",
-            "updated_at": "2026-12-16T15:18:21",
+            "updated_at": "2026-12-16T17:04:57",
             "work_email": "obrasdemar@gmail.com"
           }
         ],
@@ -3174,7 +3174,7 @@
             "description": null,
             "image": "https://static.tokkobroker.com/dev_pictures/94561_19414676653923864961311162313756738123072375743707620930912701672157567472098.jpg",
             "is_blueprint": false,
-            "is_front_cover": false,
+            "is_front_cover": true,
             "order": 7,
             "original": "https://static.tokkobroker.com/dev_original_pictures/94561_19414676653923864961311162313756738123072375743707620930912701672157567472098.jpg",
             "social_media_url": "https://static.tokkobroker.com/sm_pics/94561_19414676653923864961311162313756738123072375743707620930912701672157567472098_og.jpg",
@@ -3184,7 +3184,7 @@
             "description": null,
             "image": "https://static.tokkobroker.com/dev_pictures/94561_61958771784489984464735067532655623378198836353262188078831881165916505800167.jpg",
             "is_blueprint": false,
-            "is_front_cover": true,
+            "is_front_cover": false,
             "order": 8,
             "original": "https://static.tokkobroker.com/dev_original_pictures/94561_61958771784489984464735067532655623378198836353262188078831881165916505800167.jpg",
             "social_media_url": "https://static.tokkobroker.com/sm_pics/94561_61958771784489984464735067532655623378198836353262188078831881165916505800167_og.jpg",
@@ -25044,7 +25044,7 @@
             "other_email": "",
             "other_phone": "",
             "phone": "+54 9 2233 42-4988",
-            "updated_at": "2026-12-16T15:18:21",
+            "updated_at": "2026-12-16T17:04:57",
             "work_email": "obrasdemar@gmail.com"
           }
         ],
@@ -29425,7 +29425,7 @@
             "other_email": "",
             "other_phone": "",
             "phone": "+54 9 2233 42-4988",
-            "updated_at": "2026-12-16T15:18:21",
+            "updated_at": "2026-12-16T17:04:57",
             "work_email": "obrasdemar@gmail.com"
           }
         ],
@@ -30873,7 +30873,7 @@
             "other_email": "",
             "other_phone": "",
             "phone": "+54 9 2233 42-4988",
-            "updated_at": "2026-12-16T15:18:21",
+            "updated_at": "2026-12-16T17:04:57",
             "work_email": "obrasdemar@gmail.com"
           }
         ],
@@ -31639,7 +31639,7 @@
             "other_email": "",
             "other_phone": "",
             "phone": "+54 9 2233 42-4988",
-            "updated_at": "2026-12-16T15:18:21",
+            "updated_at": "2026-12-16T17:04:57",
             "work_email": "obrasdemar@gmail.com"
           }
         ],
