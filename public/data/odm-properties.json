@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastSync": "2026-12-18T11:50:13.556Z"
+    "lastSync": "2026-12-19T11:17:41.570Z"
   },
   "objects": [
     {
@@ -31976,7 +31976,7 @@
       "enhanced_description": ""
     },
     {
-      "address": "Punta de Arenas VIII - Catamarca 1457",
+      "address": "Punta de Arenas VIII - Catamarca 1457 7mo A",
       "address_complement": "",
       "age": 0,
       "apartment_door": "A",
@@ -32017,7 +32017,7 @@
       "credit_eligible": "No especificado",
       "custom1": "0.00",
       "custom_tags": [],
-      "deleted_at": "2026-12-16T17:18:31",
+      "deleted_at": "2026-12-18T18:31:02",
       "depth_measure": "0.00",
       "description": "",
       "development": {
@@ -32311,7 +32311,7 @@
       "down_payment": "0.00",
       "expenses": 0,
       "extra_attributes": [],
-      "fake_address": "Punta de Arenas VIII - Catamarca 1457",
+      "fake_address": "Punta de Arenas VIII - Catamarca 1457 7mo A",
       "files": [],
       "fire_insurance_cost": "0.00",
       "floor": "7",
@@ -32388,12 +32388,6 @@
           "operation_id": 1,
           "operation_type": "Venta",
           "prices": [
-            {
-              "currency": "ARS",
-              "is_promotional": false,
-              "period": 0,
-              "price": 1
-            },
             {
               "currency": "USD",
               "is_promotional": false,
