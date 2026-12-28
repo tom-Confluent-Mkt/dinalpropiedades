@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastSync": "2026-12-27T12:26:03.193Z"
+    "lastSync": "2026-12-28T15:15:20.919Z"
   },
   "objects": [
     {
@@ -31651,9 +31651,9 @@
       "credit_eligible": "No especificado",
       "custom1": "0.00",
       "custom_tags": [],
-      "deleted_at": "2026-12-14T20:39:04",
+      "deleted_at": "2026-12-28T14:34:20",
       "depth_measure": "0.00",
-      "description": "                                                                    EDIFICIO PRÓXIMO A ENTREGARSE – RIVADAVIA 3880 ESQUINA TUCUMÁN, SAN MARTÍN\n\nExcelente oportunidad para invertir en un proyecto próximo a entregarse, ubicado en una esquina destacada de San Martín.\n\nEl edificio contará con unidades de entre 55 y 90 m², con opciones ideales tanto para vivienda como para inversión.\n\nSe destaca esta unidad de 2 ambientes de 66 m², que ofrece espacios amplios, funcionales y una excelente entrada de luz natural.\nCuenta con cocina equipada con muebles bajo mesada y alacena, dormitorio con frente de placard y baño completo. Además, dispone de doble balcón, un diferencial que aporta mayor amplitud, ventilación y espacios para disfrutar al aire libre.\n\nUna propuesta que combina comodidad, luminosidad y potencial de valorización.\n\nCOCHERA: Posibilidad de cochera por un valor adicional de USD 15.000.\n\nConsúltanos por disponibilidad, precios y formas de pago.\n        \n\n            \r\n\r\n            ",
+      "description": "                                                                                    EDIFICIO PRÓXIMO A ENTREGARSE – RIVADAVIA 3880 ESQUINA TUCUMÁN, SAN MARTÍN\n\nExcelente oportunidad para invertir en un proyecto próximo a entregarse, ubicado en una esquina destacada de San Martín.\n\nEl edificio contará con unidades de entre 55 y 90 m², con opciones ideales tanto para vivienda como para inversión.\n\nSe destaca esta unidad de 2 ambientes de 66 m², que ofrece espacios amplios, funcionales y una excelente entrada de luz natural.\nCuenta con cocina equipada con muebles bajo mesada y alacena, dormitorio con frente de placard y baño completo. Además, dispone de doble balcón, un diferencial que aporta mayor amplitud, ventilación y espacios para disfrutar al aire libre.\n\nUna propuesta que combina comodidad, luminosidad y potencial de valorización.\n\nCOCHERA: Posibilidad de cochera por un valor adicional de USD 15.000.\nPOSIBILIDAD DE PERMUTA POR INMUEBLE Y/Ó VEHICULO\n\n\n        \n\n            \n\n            \r\n\r\n            ",
       "development": {
         "address": "Rivadavia  3880",
         "branch": {
@@ -32147,7 +32147,7 @@
               "currency": "USD",
               "is_promotional": false,
               "period": 0,
-              "price": 109000
+              "price": 125000
             }
           ]
         }
@@ -32397,10 +32397,10 @@
       "real_address": "Rivadavia 3880  4°D- San Martín",
       "reference_code": "DAP5775863",
       "rent_price_m2": null,
-      "rich_description": "                                                                    <p><span style=\"font-weight: bold;\">EDIFICIO PRÓXIMO A ENTREGARSE – RIVADAVIA 3880 ESQUINA TUCUMÁN, SAN MARTÍN</span></p><div><br></div><div>Excelente oportunidad para invertir en un proyecto próximo a entregarse, ubicado en una esquina destacada de San Martín.</div><div><br></div><div><br></div><div>El edificio contará con unidades de entre 55 y 90 m², con opciones ideales tanto para vivienda como para inversión.</div><div><br></div><div><br></div><div>Se destaca esta unidad de 2 ambientes de 66 m², que ofrece espacios amplios, funcionales y una excelente entrada de luz natural.</div><div><br></div><div>Cuenta con cocina equipada con muebles bajo mesada y alacena, dormitorio con frente de placard y baño completo. Además, dispone de doble balcón, un diferencial que aporta mayor amplitud, ventilación y espacios para disfrutar al aire libre.</div><div><br></div><div><br></div><div>Una propuesta que combina comodidad, luminosidad y potencial de valorización.</div><div><br></div><div><br></div><div><span style=\"font-weight: bold;\">COCHERA: Posibilidad de cochera por un valor adicional de USD 15.000.</span></div><div><br></div><div><br></div><div>Consúltanos por disponibilidad, precios y formas de pago.</div><div><br></div>        <br><br>            \r\n\r\n            ",
+      "rich_description": "                                                                                    <p><span style=\"font-weight: bold;\">EDIFICIO PRÓXIMO A ENTREGARSE – RIVADAVIA 3880 ESQUINA TUCUMÁN, SAN MARTÍN</span></p><div><br></div><div>Excelente oportunidad para invertir en un proyecto próximo a entregarse, ubicado en una esquina destacada de San Martín.</div><div><br></div><div><br></div><div>El edificio contará con unidades de entre 55 y 90 m², con opciones ideales tanto para vivienda como para inversión.</div><div><br></div><div><br></div><div>Se destaca esta unidad de 2 ambientes de 66 m², que ofrece espacios amplios, funcionales y una excelente entrada de luz natural.</div><div><br></div><div>Cuenta con cocina equipada con muebles bajo mesada y alacena, dormitorio con frente de placard y baño completo. Además, dispone de doble balcón, un diferencial que aporta mayor amplitud, ventilación y espacios para disfrutar al aire libre.</div><div><br></div><div><br></div><div>Una propuesta que combina comodidad, luminosidad y potencial de valorización.</div><div><br></div><div><br></div><div><span style=\"font-weight: bold;\">COCHERA: Posibilidad de cochera por un valor adicional de USD 15.000.</span></div><div><span style=\"font-weight: bold;\"><br></span></div><div><span style=\"font-weight: bold;\">POSIBILIDAD DE PERMUTA POR INMUEBLE Y/Ó VEHICULO</span></div><div><br></div><div><br></div><div><br></div>        <br><br>            <br><br>            \r\n\r\n            ",
       "roofed_surface": "50.00",
       "room_amount": 2,
-      "sale_price_m2": 2180,
+      "sale_price_m2": 2500,
       "semiroofed_surface": "16.00",
       "seo_description": "",
       "seo_keywords": "",
@@ -32498,8 +32498,8 @@
       "web_price": true,
       "zip_code": null,
       "zonification": "",
-      "_last_changed": "2026-12-24T13:00:34.099Z",
-      "enhanced_description": "<h3>Edificio Próximo a Entregarse</h3>\n<p>Excelente oportunidad para invertir en un proyecto próximo a entregarse, ubicado en una esquina destacada de San Martín.</p>\n\n<h3>Ubicación</h3>\n<p>Rivadavia 3880 esquina Tucumán, San Martín.</p>\n\n<h3>Características del Edificio</h3>\n<p>El edificio contará con unidades de entre 55 y 90 m², con opciones ideales tanto para vivienda como para inversión.</p>\n\n<h3>Unidad en Oferta</h3>\n<p>Se destaca esta unidad de 2 ambientes de 66 m², que ofrece espacios amplios, funcionales y una excelente entrada de luz natural.</p>\n\n<h3>Detalles de la Unidad</h3>\n<ul>\n<li>Cocina equipada con muebles bajo mesada y alacena</li>\n<li>Dormitorio con frente de placard</li>\n<li>Baño completo</li>\n<li>Doble balcón que aporta mayor amplitud, ventilación y espacios para disfrutar al aire libre</li>\n</ul>\n\n<h3>Cochera</h3>\n<p>Posibilidad de cochera por un valor adicional de USD 15.000.</p>\n\n<h3>Consultas</h3>\n<p>Consúltanos por disponibilidad, precios y formas de pago.</p>"
+      "_last_changed": "2026-12-28T15:15:20.919Z",
+      "enhanced_description": "<h3>Edificio Próximo a Entregarse</h3>\n<p>Excelente oportunidad para invertir en un proyecto próximo a entregarse, ubicado en una esquina destacada de San Martín.</p>\n<p>Ubicación: Rivadavia 3880 esquina Tucumán, San Martín</p>\n\n<h3>Características del Edificio</h3>\n<ul>\n<li>Unidades de entre 55 y 90 m²</li>\n<li>Opciones ideales tanto para vivienda como para inversión</li>\n</ul>\n\n<h3>Unidad Destacada</h3>\n<p>2 ambientes de 66 m² con espacios amplios, funcionales y excelente entrada de luz natural.</p>\n\n<h3>Características de la Unidad</h3>\n<ul>\n<li>Cocina equipada con muebles bajo mesada y alacena</li>\n<li>Dormitorio con frente de placard</li>\n<li>Baño completo</li>\n<li>Doble balcón que aporta mayor amplitud, ventilación y espacios para disfrutar al aire libre</li>\n</ul>\n\n<p>Una propuesta que combina comodidad, luminosidad y potencial de valorización.</p>\n\n<h3>Opcionales</h3>\n<ul>\n<li>Cochera: USD 15.000 (valor adicional)</li>\n</ul>\n\n<h3>Facilidades</h3>\n<ul>\n<li>Posibilidad de permuta por inmueble y/o vehículo</li>\n</ul>"
     },
     {
       "address": "Rivadavia al 3800 2°",
