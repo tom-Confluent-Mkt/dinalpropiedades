@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastSync": "2026-12-29T14:19:17.820Z"
+    "lastSync": "2026-12-30T13:28:44.742Z"
   },
   "objects": [
     {
@@ -2385,7 +2385,7 @@
       "construction_date": "2029-03-01",
       "construction_status": 4,
       "custom_tags": [],
-      "deleted_at": "2026-12-23T15:03:54",
+      "deleted_at": "2026-12-29T16:16:41",
       "description": "COCHABAMBA 2176 – SAN MARTÍN\n\nPresentamos un nuevo proyecto ubicado en una zona estratégica, ideal para vivir y conectarte con todo.\n\n A cuadras de Av. Perón y Av. Balbín\n A 1 cuadra de  Ayacucho (salida directa a General Paz)\n Cercano a Estación Mitre\n Próximo a centro comercial, colegios y universidades\n\n\n\n SE DUEÑO Y ENAMORATE DE TU PRIMER HOGAR\n\n Nuestro objetivo: cumplir tus sueños\n Nuestro método: anticipo + cuotas en pesos\n\nElegís tu departamento y es tuyo\n\n Características del Proyecto\n\t•\t9 pisos\n\t•\t3 departamentos por piso\n\t•\t27 unidades en total\n\t•\tUnidades de 2 ambientes – 56,5 m²\n\n\n Todos los departamentos incluyen\n\n Cocina completa con muebles\n Amplio living comedor\n Baño completo\n Balcón con cerámicos \n Parrilla exclusiva\n\n\n\n\nCALIDAD CONSTRUCTIVA Y TERMINACIONES\n\nLa propiedad se desarrolla con materiales de primera calidad, priorizando el confort, la durabilidad y la eficiencia.\n\nESTRUCTURA Y AISLACIÓN\n\n* Mampostería divisoria entre unidades en ladrillo cerámico hueco.\n* Muros exteriores con aislación térmica equivalente a doble muro.\n* Fachadas con terminación en revoque pintado y revestimiento acrílico de primera calidad.\n\nABERTURAS Y TERMINACIONES\n\n* Aberturas de aluminio con doble vidriado hermético (DVH).\n* Pisos de porcelanato rectificado o de calidad equivalente.\n* Dormitorios con frente de placard.\n* Cielorrasos de yeso armado o aplicado.\n* Paredes interiores con terminación en yeso.\n* Puertas interiores tipo placa de MDF.\n\nCOCINA\n\n* Muebles de cocina en melamina de primera calidad, con cantos de PVC y herrajes de cierre suave.\n* Mesada de granito.\n* Bacha de acero inoxidable y grifería monocomando.\n* Cocina eléctrica.\n\nBAÑOS\n\n* Baños completos con revestimiento de piso a techo.\n* Vanitory, espejo, griferías y accesorios.\n\nINSTALACIONES Y CONFORT\n\n* Instalaciones de agua fría y caliente mediante sistema de termofusión.\n* Termotanque eléctrico para agua caliente.\n* Preinstalación para aire acondicionado en estar y dormitorio.\n* Canalizaciones previstas para TV por cable.\n* Portero eléctrico.\n\nIMPORTANTE\nEn caso de contar con suministro de gas natural, los artefactos eléctricos podrán reemplazarse por sus equivalentes a gas, según las condiciones técnicas del proyecto.\n\n\n\nConsultanos y accedé a tu próximo departamento",
       "display_on_web": true,
       "excel_extra_headers": "[]",
@@ -2395,7 +2395,7 @@
       "geo_lat": "-34.5738805",
       "geo_long": "-58.5364134",
       "id": 62259,
-      "is_starred_on_web": false,
+      "is_starred_on_web": true,
       "links": [],
       "location": {
         "divisions": [
@@ -2509,19 +2509,19 @@
         },
         {
           "description": null,
-          "image": "https://static.tokkobroker.com/dev_pictures/62259_91484789667859683941370130541823193116665583749935224619491770397659161273234.jpg",
+          "image": "https://static.tokkobroker.com/dev_pictures/62259_94443990307659931902795811224934682313355426280914897012272597261650895302669.jpg",
           "is_blueprint": false,
-          "is_front_cover": false,
+          "is_front_cover": true,
           "order": 2,
-          "original": "https://static.tokkobroker.com/dev_original_pictures/62259_91484789667859683941370130541823193116665583749935224619491770397659.jpg",
+          "original": "https://static.tokkobroker.com/dev_original_pictures/62259_94443990307659931902795811224934682313355426280914897012272597261650.jpg",
           "social_media_url": "https://static.tokkobroker.com/sm_pics/62259_91484789667859683941370130541823193116665583749935224619491770397659161273234_og.jpg",
-          "thumb": "https://static.tokkobroker.com/dev_thumbs/62259_91484789667859683941370130541823193116665583749935224619491770397659161273234_t.jpg"
+          "thumb": "https://static.tokkobroker.com/dev_thumbs/62259_94443990307659931902795811224934682313355426280914897012272597261650895302669_t.jpg"
         },
         {
           "description": null,
           "image": "https://static.tokkobroker.com/dev_pictures/62259_60460558231926760679340360365683906416231890540447681229474430712296253287896.jpg",
           "is_blueprint": false,
-          "is_front_cover": true,
+          "is_front_cover": false,
           "order": 3,
           "original": "https://static.tokkobroker.com/dev_original_pictures/62259_60460558231926760679340360365683906416231890540447681229474430712296.jpg",
           "social_media_url": "https://static.tokkobroker.com/sm_pics/62259_60460558231926760679340360365683906416231890540447681229474430712296253287896_og.jpg",
@@ -2912,7 +2912,7 @@
       "construction_date": "2027-02-01",
       "construction_status": 4,
       "custom_tags": [],
-      "deleted_at": "2026-12-23T15:09:34",
+      "deleted_at": "2026-12-29T16:15:37",
       "description": "RIVADAVIA 3880 – SAN MARTÍN\n\nEdificio en construcción, ubicado en el corazón de San Martín. Un proyecto pensado para vivir con confort, diseño, calidad y excelentes terminaciones.\n\nEl emprendimiento cuenta con 8 pisos y unidades de 2 y 3 ambientes, con superficies desde 56 m² hasta 90 m², todas pensadas para ofrecer ambientes funcionales, excelente distribución y espacios exteriores.\n\nLas unidades cuentan con balcón y parrilla, ideales para disfrutar y aprovechar al máximo cada ambiente.\n\nSE DUEÑO Y ENAMORATE DE TU PRIMER HOGAR\n\nNuestro objetivo: cumplir tus sueños.\nNuestro método: anticipo + cuotas en pesos.\n\n* Anticipo + cuotas en pesos, ajustadas por CAC.\n* Planes de financiación personalizados.\n* Unidades de 2 y 3 ambientes.\n* Superficies desde 56 m² hasta 90 m².\n* Balcón y parrilla.\n\n\n\nCALIDAD CONSTRUCTIVA Y TERMINACIONES\n\nLa propiedad se desarrolla con materiales de primera calidad, priorizando el confort, la durabilidad y la eficiencia.\n\nESTRUCTURA Y AISLACIÓN\n\n* Mampostería divisoria entre unidades en ladrillo cerámico hueco.\n* Muros exteriores con aislación térmica equivalente a doble muro.\n* Fachadas con terminación en revoque pintado y revestimiento acrílico de primera calidad.\n\nABERTURAS Y TERMINACIONES\n\n* Aberturas de aluminio con doble vidriado hermético (DVH).\n* Pisos de porcelanato rectificado o de calidad equivalente.\n* Dormitorios con frente de placard.\n* Cielorrasos de yeso armado o aplicado.\n* Paredes interiores con terminación en yeso.\n* Puertas interiores tipo placa de MDF.\n\nCOCINA\n\n* Muebles de cocina en melamina de primera calidad, con cantos de PVC y herrajes de cierre suave.\n* Mesada de granito.\n* Bacha de acero inoxidable con grifería monocomando.\n* Cocina eléctrica.\n\nBAÑOS\n\n* Baños completos con revestimiento de piso a techo.\n* Vanitory, espejo, griferías y accesorios.\n\nINSTALACIONES Y CONFORT\n\n* Instalaciones de agua fría y caliente mediante sistema de termofusión.\n* Termotanque eléctrico para agua caliente.\n* Preinstalación para aire acondicionado en estar y dormitorio.\n* Canalizaciones previstas para TV por cable.\n* Portero eléctrico.\n\nIMPORTANTE\n\nEn caso de contar con suministro de gas natural, los artefactos eléctricos podrán reemplazarse por sus equivalentes a gas, según las condiciones técnicas del proyecto.\n\n\n\n¡ÚLTIMAS UNIDADES DISPONIBLES!\n\nConsultanos y asegurá tu lugar en Rivadavia 3880, San Martín.",
       "display_on_web": true,
       "excel_extra_headers": "[]",
@@ -2922,7 +2922,7 @@
       "geo_lat": "-34.6115574",
       "geo_long": "-58.4206742",
       "id": 62326,
-      "is_starred_on_web": false,
+      "is_starred_on_web": true,
       "links": [],
       "location": {
         "divisions": [
@@ -4831,7 +4831,7 @@
       "construction_date": "2029-12-01",
       "construction_status": 3,
       "custom_tags": [],
-      "deleted_at": "2026-10-01T18:25:03",
+      "deleted_at": "2026-12-29T16:15:19",
       "description": "Nuevo lanzamiento en San Martín \n  Cerrito 2278, entre Pueyrredón y Matheu – Centro de San Martín\n\nPresentamos un moderno edificio torre de 9 pisos, con unidades de excelente calidad constructiva y diseño contemporáneo, ubicado en una zona estratégica de la ciudad.\n\n Tipologías disponibles : \n\n• 3 ambientes – 76 m²\n• 2 ambientes – 45 m²\n\n\n Características de las unidades\n\n• Dormitorios luminosos con placard de piso a techo\n• Living-comedor amplio, ideal para el confort diario\n• Cocina equipada, moderna y funcional\n• Balcón con parrilla privada, para disfrutar al aire libre\n\n Cercanías destacadas\n\n* UNSAM\n* Estación San Martín – Tren Mitre\n* Sanatorio Anchorena\n* Municipalidad, bancos y zona comercial\n\n\n\n\nCALIDAD CONSTRUCTIVA Y TERMINACIONES\n\nLa propiedad se desarrolla con materiales de primera calidad, priorizando el confort, la durabilidad y la eficiencia.\n\nESTRUCTURA Y AISLACIÓN\n\n* Mampostería divisoria entre unidades en ladrillo cerámico hueco.\n* Muros exteriores con aislación térmica equivalente a doble muro.\n* Fachadas con terminación en revoque pintado y revestimiento acrílico de primera calidad.\n\nABERTURAS Y TERMINACIONES\n\n* Aberturas de aluminio con doble vidriado hermético (DVH).\n* Pisos de porcelanato rectificado o de calidad equivalente.\n* Dormitorios con frente de placard.\n* Cielorrasos de yeso armado o aplicado.\n* Paredes interiores con terminación en yeso.\n* Puertas interiores tipo placa de MDF.\n\nCOCINA\n\n* Muebles de cocina en melamina de primera calidad, con cantos de PVC y herrajes de cierre suave.\n* Mesada de granito.\n* Bacha de acero inoxidable y grifería monocomando.\n* Cocina eléctrica.\n\nBAÑOS\n\n* Baños completos con revestimiento de piso a techo.\n* Vanitory, espejo, griferías y accesorios.\n\nINSTALACIONES Y CONFORT\n\n* Instalaciones de agua fría y caliente mediante sistema de termofusión.\n* Termotanque eléctrico para agua caliente.\n* Preinstalación para aire acondicionado en estar y dormitorio.\n* Canalizaciones previstas para TV por cable.\n* Portero eléctrico.\n\nIMPORTANTE\nEn caso de contar con suministro de gas natural, los artefactos eléctricos podrán reemplazarse por sus equivalentes a gas, según las condiciones técnicas del proyecto.\n\n\n\n Consultanos y armamos un plan de pago a medida de tus necesidades.\nUna excelente oportunidad para vivir o invertir en pleno San Martín.",
       "display_on_web": true,
       "excel_extra_headers": "[]",
@@ -4841,7 +4841,7 @@
       "geo_lat": "-34.574828",
       "geo_long": "-58.5367764",
       "id": 94196,
-      "is_starred_on_web": false,
+      "is_starred_on_web": true,
       "links": [],
       "location": {
         "divisions": [
